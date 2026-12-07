@@ -1,0 +1,834 @@
+{
+  "kota-kinabalu-central-market": {
+    "en": {
+      "background": "The waterfront municipal market brings fish, spices and produce into the daily shopping circuit of central Kota Kinabalu.",
+      "observe": "Look at how the covered aisles separate dry goods from wet stalls, and how vendors display catch by size.",
+      "walk": "Enter from Jalan Tun Fuad Stephens, cross the produce aisle, then follow the seafood rows towards the waterfront side.",
+      "photo": "Frame the market frontage from the pedestrian side of the street. For interiors, photograph along an aisle without standing in the flow of buyers.",
+      "question": "How do I combine the two waterfront markets?",
+      "answer": "Start at the Central Market for ingredients. Continue on foot to Anjung Kinabalu for textiles and crafts."
+    },
+    "ms": {
+      "background": "Pasar perbandaran di pesisir ini menghimpunkan ikan, rempah dan hasil tani untuk belian harian penduduk pusat bandar.",
+      "observe": "Perhatikan bagaimana lorong berbumbung memisahkan barangan kering dan gerai basah serta cara ikan disusun mengikut saiz.",
+      "walk": "Masuk dari Jalan Tun Fuad Stephens, lintasi lorong hasil tani dan ikut deretan makanan laut ke arah pesisir.",
+      "photo": "Rakam hadapan pasar dari laluan pejalan kaki. Di dalam, ambil gambar sepanjang lorong tanpa menghalang pembeli.",
+      "question": "Bagaimana menggabungkan kedua-dua pasar pesisir?",
+      "answer": "Mulakan di Pasar Besar untuk bahan masakan, kemudian berjalan ke Anjung Kinabalu untuk tekstil dan kraf."
+    },
+    "zh": {
+      "background": "这座临海的市政市场集中了鲜鱼、香料和蔬果，至今仍是亚庇市中心居民采购食材的地方。",
+      "observe": "留意有顶棚的通道如何分隔干货和湿货，也可以对比鱼贩按个头摆放渔获的方式。",
+      "walk": "从 Jalan Tun Fuad Stephens 一侧进入，穿过蔬果区，再顺着海鲜摊往靠海的一侧走。",
+      "photo": "在沿街人行道拍市场正面。进入后可沿一条通道纵向取景，让开采购和搬货的人流。",
+      "question": "两个海滨市场怎么逛？",
+      "answer": "先到中央市场看食材，再步行去 Anjung Kinabalu 看纺织品和手工艺品。"
+    }
+  },
+  "handicraft-market": {
+    "en": {
+      "background": "The craft stalls are part of the wider Anjung Kinabalu market area. Here small trading units bring together locally sold textiles, pearls and woven goods.",
+      "observe": "Compare the weave of baskets and the edges of printed sarongs at adjacent stalls. Ask sellers which items they sourced in Sabah.",
+      "walk": "Enter the covered craft section from the seafront road, follow the textile aisle, then return by the jewellery and gift stalls.",
+      "photo": "Photograph layered prints from the aisle with permission. Keep the shop entrance visible in a wide frame to show how closely the stalls sit together.",
+      "question": "Should I buy at the first stall?",
+      "answer": "Compare the same material and size at two stalls, then ask the seller about the origin and care of the item."
+    },
+    "ms": {
+      "background": "Gerai kraf merupakan sebahagian daripada kawasan pasar Anjung Kinabalu. Deretan unit kecil menghimpunkan tekstil, mutiara dan hasil anyaman yang dijual di sini.",
+      "observe": "Bandingkan jalinan bakul dan tepi sarung bercetak di gerai bersebelahan. Tanya peniaga barangan mana yang diperoleh di Sabah.",
+      "walk": "Masuk ke bahagian kraf berbumbung dari jalan pesisir, ikut lorong tekstil dan kembali melalui gerai barang kemas serta cenderamata.",
+      "photo": "Minta izin untuk merakam susunan kain dari lorong. Masukkan pintu gerai dalam bingkai luas untuk menunjukkan susun atur pasar.",
+      "question": "Patutkah saya membeli di gerai pertama?",
+      "answer": "Bandingkan bahan dan saiz yang sama di dua gerai, kemudian tanya asal dan cara menjaga barang itu."
+    },
+    "zh": {
+      "background": "手工艺摊区是 Anjung Kinabalu 市场的一部分，小铺密集排列，经营纺织品、珍珠饰品和编织物。",
+      "observe": "比较相邻摊位的篮筐编法和印花纱笼的收边，并请店家介绍哪些货品来自沙巴。",
+      "walk": "从滨海道一侧进入室内手工艺区，沿纺织品摊往里走，再从首饰和纪念品摊折返。",
+      "photo": "征得摊主同意后，从通道拍层叠的布料。拍广角时把店铺入口纳入画面，可以看清摊位之间的距离。",
+      "question": "第一家摊位就可以买么？",
+      "answer": "先在两家比较同材质、同尺寸的商品，再询问产地和保养方式。"
+    }
+  },
+  "jesselton-point-waterfront": {
+    "en": {
+      "background": "The former Kota Kinabalu Ferry Terminal took the city’s earlier name, Jesselton. Suria Bumiria operates the ferry service, which uses South Jetty during the original terminal’s upgrade.",
+      "observe": "At the original waterfront, look for the old terminal entrance and compare the landside waiting area with the line of the quay.",
+      "walk": "Walk north from Gaya Street to the original frontage via Jalan Haji Saman. For boats, go directly to South Jetty at Kota Kinabalu Port as advised by the operator.",
+      "photo": "From an open public area, frame the terminal signage with the quay. Keep the boarding lane and restricted port areas clear.",
+      "question": "Where should a driver drop me off for an island boat?",
+      "answer": "Tell the driver South Jetty at Kota Kinabalu Port and check the boarding instructions on your booking."
+    },
+    "ms": {
+      "background": "Bekas Terminal Feri Kota Kinabalu menggunakan nama lama bandar, Jesselton. Suria Bumiria mengendalikan perkhidmatan feri yang menggunakan Jeti Selatan ketika terminal asal dinaik taraf.",
+      "observe": "Di pesisir asal, cari pintu terminal lama dan bandingkan ruang menunggu di darat dengan jajaran jeti.",
+      "walk": "Berjalan ke utara dari Jalan Gaya melalui Jalan Haji Saman. Untuk bot, terus ke Jeti Selatan di Pelabuhan Kota Kinabalu mengikut arahan pengendali.",
+      "photo": "Rakam papan tanda terminal bersama jeti dari kawasan awam yang dibuka. Jauhi laluan menaiki bot dan kawasan larangan pelabuhan.",
+      "question": "Di manakah patut saya turun untuk menaiki bot ke pulau?",
+      "answer": "Beritahu pemandu Jeti Selatan di Pelabuhan Kota Kinabalu dan semak arahan menaiki bot pada tempahan."
+    },
+    "zh": {
+      "background": "哲斯顿码头前身是亚庇渡轮站，沿用了城市旧称 Jesselton。Suria Bumiria 负责渡轮运营，旧码头升级期间客运迁至亚庇港 South Jetty。",
+      "observe": "在原址的开放区域找旧客运站入口，观察陆侧候船区和海侧登船岸线的布局。",
+      "walk": "从加雅街向北，经 Jalan Haji Saman 步行到旧码头外。要乘船则按运营方指引直接前往亚庇港 South Jetty。",
+      "photo": "从开放的公共区域把客运站标识和码头纳入同一画面，给登船通道让路，避开港区限制区域。",
+      "question": "去跳岛时，打车应该在哪里下？",
+      "answer": "告诉司机去亚庇港 South Jetty，最后以订单写明的报到与登船指引为准。"
+    }
+  },
+  "kk-esplanade": {
+    "en": {
+      "background": "The city esplanade gives pedestrians a place to stop on a waterfront otherwise lined with roads, terminals and commercial buildings.",
+      "observe": "Use the dolphin sculpture to orient yourself. Compare the street-facing benches with the open-water view from the platform.",
+      "walk": "Approach from Wisma Merdeka, pass the dolphin sculptures, then walk out to the viewing platform and return along the promenade.",
+      "photo": "From the platform edge, use the railing to lead the eye towards the islands. Keep the sculpture in a separate frame from the busy road.",
+      "question": "Is this a restaurant strip?",
+      "answer": "This stop is for the public promenade and sea views. Continue south to The Waterfront if you want a sit-down meal."
+    },
+    "ms": {
+      "background": "Esplanad bandar ini menyediakan ruang untuk pejalan kaki berhenti di pesisir yang turut dipenuhi jalan raya, terminal dan bangunan komersial.",
+      "observe": "Jadikan arca lumba-lumba sebagai tanda arah. Bandingkan bangku menghadap jalan dengan panorama laut dari pelantar.",
+      "walk": "Datang dari Wisma Merdeka, lewati arca lumba-lumba, terus ke pelantar tinjau dan kembali melalui laluan pesisir.",
+      "photo": "Dari tepi pelantar, gunakan susur untuk mengarahkan pandangan ke pulau. Ambil gambar arca secara berasingan daripada jalan yang sibuk.",
+      "question": "Adakah ini deretan restoran?",
+      "answer": "Persinggahan ini sesuai untuk berjalan dan melihat laut. Teruskan ke selatan ke The Waterfront jika mahu makan di restoran."
+    },
+    "zh": {
+      "background": "海滨步道为穿行于道路、客运站与商业建筑之间的行人留出一段亲水空间。",
+      "observe": "用海豚雕塑辨认方向，留意临街长椅和伸向海面的观景台带来两种不同视角。",
+      "walk": "从 Wisma Merdeka 一侧走近，经过海豚雕塑，走到观景台，再沿海滨步道折返。",
+      "photo": "在平台侧边把栏杆当作引导线，远处带入离岸岛屿。拍雕塑时可单独取景，避开背后的车流。",
+      "question": "这里就是海滨餐厅街吗？",
+      "answer": "这里适合散步和看海。想坐下来吃饭，可继续往南走到 The Waterfront 餐饮区。"
+    }
+  },
+  "the-waterfront": {
+    "en": {
+      "background": "The Waterfront concentrates evening dining on a seafront strip, where restaurants and bars open onto the same west-facing shoreline.",
+      "observe": "Notice the contrast between the street entrances and terraces facing the sea. Open seating gives a wider sky view but less shelter from rain.",
+      "walk": "Walk down Jalan Tun Fuad Stephens to the dining frontage, browse menus from the pedestrian side and move to the seafront walkway before choosing a table.",
+      "photo": "Photograph the bay from the public walkway before sunset. Later, frame the lights along the row of terraces from the end of the strip.",
+      "question": "Can I still see the water without booking a table?",
+      "answer": "Use the public walkway to look along the coast. Ask individual businesses about seating and reservations if you plan to eat."
+    },
+    "ms": {
+      "background": "The Waterfront menghimpunkan kedai makan malam di pesisir, dengan restoran dan bar menghadap garis pantai di sebelah barat.",
+      "observe": "Perhatikan perbezaan antara pintu masuk dari jalan dan teres yang menghadap laut. Tempat duduk terbuka memberi pandangan langit yang luas dengan kurang perlindungan hujan.",
+      "walk": "Susuri Jalan Tun Fuad Stephens ke deretan restoran, bandingkan menu dari laluan pejalan kaki dan lihat laluan pesisir sebelum memilih meja.",
+      "photo": "Rakam teluk dari laluan awam sebelum senja. Selepas itu, rakam lampu sepanjang deretan teres dari hujung kawasan.",
+      "question": "Bolehkah saya melihat laut tanpa menempah meja?",
+      "answer": "Gunakan laluan awam untuk menikmati pesisir. Jika mahu makan, tanya restoran masing-masing tentang tempat duduk dan tempahan."
+    },
+    "zh": {
+      "background": "The Waterfront 把亚庇的傍晚餐饮集中在一段朝西的岸线上，餐厅和酒吧的海侧露台面向同一片水域。",
+      "observe": "留意餐厅的临街入口与面海露台。无顶座位更容易看到开阔的天空，下雨时有顶桌位更实用。",
+      "walk": "沿 Jalan Tun Fuad Stephens 走到餐厅一排，从人行道看菜单，先到临海步道看看视野再选座。",
+      "photo": "日落前在公共步道拍海湾，天黑后从餐饮区一端顺着露台拍灯光。",
+      "question": "不订桌能看到海吗？",
+      "answer": "可走公共步道看海。想用餐时，再向各家餐厅询问座位和预订。"
+    }
+  },
+  "kota-kinabalu-wetlands": {
+    "en": {
+      "background": "This surviving Likas mangrove is a Ramsar wetland and was formerly known as the Kota Kinabalu City Bird Sanctuary. The conservation society manages visitor access and education.",
+      "observe": "Raised boards make the tidal forest accessible. At exposed mud, look for upright aerial roots, then scan the trunks and branches for different kinds of wildlife.",
+      "walk": "Start at the Upper Bukit Bendera entrance, follow the raised boardwalk into the mangroves, pause at wider points and return to the visitor centre.",
+      "photo": "Hold the camera low over the boardwalk railing for roots and mud, or use a longer lens for birds without leaving the boards.",
+      "question": "What changes between high and low tide?",
+      "answer": "At low tide more mud and roots are visible. At high tide, watch the water reach into channels below the walkway."
+    },
+    "ms": {
+      "background": "Bakau yang masih kekal di Likas ini ialah tapak Ramsar dan dahulu dikenali sebagai Santuari Burung Bandar Kota Kinabalu. Persatuan pemuliharaan mengurus lawatan dan pendidikan.",
+      "observe": "Laluan papan tinggi memudahkan akses ke hutan pasang surut. Lihat akar udara di lumpur terdedah, kemudian perhatikan batang dan dahan untuk hidupan liar.",
+      "walk": "Bermula di pintu Jalan Bukit Bendera Upper, ikut laluan papan ke bakau, berhenti di ruang yang lebih luas dan kembali ke pusat pelawat.",
+      "photo": "Rakam akar dan lumpur dari paras rendah di sisi susur. Gunakan lensa panjang untuk burung tanpa meninggalkan laluan.",
+      "question": "Apakah beza ketika air pasang dan surut?",
+      "answer": "Ketika surut, lebih banyak lumpur dan akar kelihatan. Ketika pasang, lihat air memenuhi alur di bawah laluan."
+    },
+    "zh": {
+      "background": "里卡士保存下来的这片红树林是《拉姆萨尔公约》湿地，过去称为亚庇市鸟类保护区。沙巴湿地保育协会负责参观接待和自然教育。",
+      "observe": "抬高的栈道把人带进潮汐林。先在露出的泥滩上找直立的呼吸根，再沿树干和枝叶寻找动物。",
+      "walk": "从 Upper Bukit Bendera 路入口进入，沿木栈道深入红树林，在较宽的位置停留观察，再折回游客中心。",
+      "photo": "在栏杆边放低相机可以拍泥滩和根系。想拍鸟可用长焦，在栈道上等鸟出现。",
+      "question": "涨潮和退潮时有什么不同？",
+      "answer": "退潮能看到更多泥滩和根系。涨潮时可观察水如何进入步道下的潮沟。"
+    }
+  },
+  "city-mosque": {
+    "en": {
+      "background": "The mosque on Likas Bay is a contemporary place of worship. Its white prayer hall sits inside a man-made lagoon that gives the building its floating appearance.",
+      "observe": "Compare the blue main dome with the minarets and follow the line where the pale walls meet their reflection in the water.",
+      "walk": "Find the visitor registration point on Jalan Pasir, check permitted routes with staff, then walk to a public lagoon viewpoint.",
+      "photo": "Start with a wide landscape frame that includes both mosque and lagoon. Move along the permitted walkway to separate the towers visually.",
+      "question": "Where is the reflection view?",
+      "answer": "From the designated public lagoon edge. Check visitor access before walking around the grounds."
+    },
+    "ms": {
+      "background": "Masjid di Teluk Likas ini ialah tempat ibadat moden. Dewan solat putih dikelilingi lagun buatan yang memberi kesan terapung.",
+      "observe": "Bandingkan kubah biru dengan menaranya dan lihat bagaimana dinding cerah bertemu bayangan di permukaan air.",
+      "walk": "Cari kaunter pelawat di Jalan Pasir, semak laluan yang dibenarkan dan berjalan ke sudut awam menghadap lagun.",
+      "photo": "Gunakan bingkai mendatar luas yang memuatkan masjid dan lagun. Beralih di laluan yang dibenarkan supaya menara kelihatan berasingan.",
+      "question": "Di manakah saya boleh melihat pantulan masjid?",
+      "answer": "Lihat dari tepi lagun awam yang ditetapkan. Semak akses pelawat sebelum berjalan di kawasan masjid."
+    },
+    "zh": {
+      "background": "里卡士湾这座现代清真寺仍在用于礼拜。白色礼拜大厅坐落在人工水池环抱之中，远看像浮在水面上。",
+      "observe": "把蓝色主穹顶和宣礼塔放在一起看，再沿水面观察浅色墙体和倒影相接的边线。",
+      "walk": "先到 Jalan Pasir 一侧的访客登记处，确认当天允许通行的范围，然后走到水池的公共观景区。",
+      "photo": "先拍兼顾清真寺和水面的横幅照片，再在允许通行的步道上换角度，把宣礼塔与主穹顶错开。",
+      "question": "在哪儿能同时看到建筑和倒影？",
+      "answer": "从指定的公共池岸取景，进入寺院范围前先确认访客通行规定。"
+    }
+  },
+  "sabah-state-mosque": {
+    "en": {
+      "background": "The State Mosque is an active religious landmark in Sembulan. The gold detailing of its central dome and its tall minaret make the building easy to recognise against the surrounding streets.",
+      "observe": "From the approach, trace the relationship between the dome, smaller roof forms and the minaret. The exterior is the focus of a short visit.",
+      "walk": "Set your drop-off to Masjid Negeri Sabah, approach by the visitor entrance and ask staff which spaces are open between prayers.",
+      "photo": "Use a permitted courtyard or public approach for the dome and minaret together. Ask before photographing worshippers or prayer spaces.",
+      "question": "How do I distinguish the two mosques when booking a ride?",
+      "answer": "Select Masjid Negeri Sabah in Sembulan for the State Mosque. Masjid Bandaraya in Teluk Likas is the mosque with the lagoon."
+    },
+    "ms": {
+      "background": "Masjid Negeri ialah mercu tanda ibadat yang aktif di Sembulan. Hiasan emas pada kubah utama dan menara tinggi memudahkannya dikenal pasti dari jalan sekitar.",
+      "observe": "Dari laluan masuk, perhatikan kedudukan kubah, bentuk bumbung lebih kecil dan menara. Bahagian luar sesuai untuk lawatan ringkas.",
+      "walk": "Tetapkan tempat turun di Masjid Negeri Sabah, masuk melalui pintu pelawat dan tanya ruang yang dibuka antara waktu solat.",
+      "photo": "Ambil gambar kubah dan menara dari halaman yang dibenarkan atau laluan awam. Minta izin sebelum memotret jemaah atau ruang solat.",
+      "question": "Bagaimanakah membezakan kedua-dua masjid ketika menempah kereta?",
+      "answer": "Pilih Masjid Negeri Sabah di Sembulan untuk masjid negeri. Masjid Bandaraya di Teluk Likas ialah masjid yang mempunyai lagun."
+    },
+    "zh": {
+      "background": "沙巴州立清真寺位于森布兰，至今仍承担礼拜功能。主穹顶的金饰和高耸的宣礼塔，让它在周边街区很容易辨认。",
+      "observe": "从入口看主穹顶、较低的屋顶与宣礼塔如何组合。短时间到访也能从外部看到完整轮廓。",
+      "walk": "把下车点设为 Masjid Negeri Sabah，从访客入口接近，向现场人员确认两场礼拜之间开放哪些区域。",
+      "photo": "在允许停留的庭院或公共入口同时拍到主穹顶和宣礼塔，拍礼拜者或礼拜空间前须征得同意。",
+      "question": "叫车时怎么区分两座清真寺？",
+      "answer": "州立清真寺选森布兰的 Masjid Negeri Sabah，带人工水池的市立清真寺则在里卡士湾。"
+    }
+  },
+  "sabah-state-museum-heritage-village": {
+    "en": {
+      "background": "The state museum complex links collections about Sabah with a hillside heritage village. The main museum’s roof takes inspiration from a Rungus longhouse.",
+      "observe": "In the village, compare raised floors, steps and roof lines. They show how different house types use the ground, shelter and shared space.",
+      "walk": "Get out at the museum complex on Jalan Muzium. Ask which zones are open, walk the heritage houses first and add the railway gallery if available.",
+      "photo": "Stand back on the designated path for the full profile of a raised house, then move closer for joints and roof materials.",
+      "question": "Can I go inside the main museum building?",
+      "answer": "The museum’s visitor information lists the main building as temporarily closed. Check the announcement and plan around the open heritage areas."
+    },
+    "ms": {
+      "background": "Kompleks muzium negeri menghubungkan koleksi tentang Sabah dengan kampung warisan di lereng bukit. Bumbung bangunan utama diinspirasikan oleh rumah panjang Rungus.",
+      "observe": "Di kampung, bandingkan lantai bertiang, tangga dan bentuk bumbung untuk memahami cara setiap rumah menggunakan tanah, teduhan dan ruang bersama.",
+      "walk": "Turun di kompleks di Jalan Muzium. Semak zon yang dibuka, lawati rumah warisan dahulu dan tambah Galeri Keretapi jika tersedia.",
+      "photo": "Berundur di laluan yang ditetapkan untuk merakam keseluruhan rumah bertiang, kemudian dekati untuk melihat sambungan dan bahan bumbung.",
+      "question": "Bolehkah saya masuk ke bangunan utama muzium?",
+      "answer": "Maklumat pelawat menyenaraikan bangunan utama sebagai ditutup sementara. Semak pengumuman dan rancang lawatan di kawasan warisan yang dibuka."
+    },
+    "zh": {
+      "background": "沙巴州立博物馆把州级馆藏与山坡上的文化村连在同一园区。主馆屋顶造型受到龙古斯长屋启发。",
+      "observe": "在文化村比较不同民居的架高地板、台阶与屋顶线条，观察它们如何适应地面、遮雨并组织共用空间。",
+      "walk": "在 Jalan Muzium 的园区入口下车，先问当日开放区域，再走文化村，铁路展馆开放时可一并参观。",
+      "photo": "从指定步道后退一些拍下高脚民居全貌，再走近看结构接合和屋顶材料。",
+      "question": "现在能进主馆吗？",
+      "answer": "馆方访客说明把主馆列为暂时关闭。出发前可查看公告，把开放的文化村区域安排在前面。"
+    }
+  },
+  "sabah-art-gallery": {
+    "en": {
+      "background": "The gallery collects and exhibits art from Sabah. The prominent building takes its shape from a basket, with decorative panels drawing on local Indigenous motifs.",
+      "observe": "Read the repeated patterns across the exterior before entering. Inside, compare how artists treat material in paintings, carvings and sculpture.",
+      "walk": "Set your ride to the gallery in Luyang. Walk around the accessible forecourt, then start with the current exhibition nearest the entrance.",
+      "photo": "Frame the basket silhouette from the forecourt. Move closer to capture a motif panel with the wall edges still in view.",
+      "question": "Will I see the same works on two visits?",
+      "answer": "Check the current programme. Temporary exhibitions rotate, so a later visit can bring different artists or media."
+    },
+    "ms": {
+      "background": "Balai ini mengumpul dan mempamerkan seni Sabah. Bentuk bangunannya mengambil ilham daripada bakul dengan panel hiasan bermotif masyarakat peribumi.",
+      "observe": "Lihat corak yang berulang pada bahagian luar. Di dalam, bandingkan cara pelukis dan pengarca menggunakan bahan untuk karya masing-masing.",
+      "walk": "Tetapkan kenderaan ke balai di Luyang. Lihat halaman yang boleh diakses dan mulakan dengan pameran semasa yang paling dekat dengan pintu.",
+      "photo": "Rakam siluet berbentuk bakul dari halaman. Dekati panel motif dengan membiarkan tepi dinding kelihatan dalam bingkai.",
+      "question": "Adakah karya yang sama dipamerkan pada dua lawatan?",
+      "answer": "Semak program semasa. Pameran sementara bertukar, jadi lawatan kemudian boleh menampilkan artis atau medium yang berlainan."
+    },
+    "zh": {
+      "background": "馆方收藏并展出沙巴艺术作品。建筑采用篮形轮廓，外墙饰板借鉴本地原住民族群的图案。",
+      "observe": "进馆前先看外墙上重复的纹样。进馆后可比较绘画、雕刻与雕塑对材料和纹理的不同用法。",
+      "walk": "叫车到 Luyang 的美术馆，在开放前场绕看建筑，再从靠入口的当期展厅开始。",
+      "photo": "从前场拍完整篮形轮廓，走近拍纹样时保留一点墙体边缘，让图案与建筑位置对得上。",
+      "question": "两次来会看到同一批作品吗？",
+      "answer": "先看当期展讯，临时展会轮换，隔一段时间再来可能是另一批艺术家或媒材。"
+    }
+  },
+  "double-six-monument": {
+    "en": {
+      "background": "The memorial marks the Sembulan crash site of 6 June 1976, where eleven people died, including Sabah chief minister Tun Fuad Stephens.",
+      "observe": "Read the names at the stone obelisk. The gateway and central axis lead from the street into a quieter space for remembrance.",
+      "walk": "Enter through the arch, walk to the obelisk, then ask about access to the gallery before leaving the precinct.",
+      "photo": "Step back towards the entrance for the arch and obelisk in one frame. Leave room for visitors reading the inscriptions.",
+      "question": "Do I need the gallery to understand the site?",
+      "answer": "The names and date on the outdoor memorial give the essential context. Add the gallery if it is open."
+    },
+    "ms": {
+      "background": "Tugu ini menandakan tapak nahas di Sembulan pada 6 Jun 1976 yang mengorbankan sebelas orang termasuk Ketua Menteri Sabah Tun Fuad Stephens.",
+      "observe": "Baca nama di tugu batu. Gerbang dan laluan tengah membawa pengunjung dari jalan ke ruang peringatan yang lebih tenang.",
+      "walk": "Masuk melalui gerbang, berjalan ke tugu dan tanya tentang akses galeri sebelum beredar.",
+      "photo": "Berundur ke arah pintu masuk agar gerbang dan tugu berada dalam satu bingkai. Beri ruang kepada pelawat yang membaca ukiran.",
+      "question": "Perlukah masuk galeri untuk memahami tapak ini?",
+      "answer": "Nama dan tarikh di tugu luar memberi konteks utama. Tambah lawatan galeri jika dibuka."
+    },
+    "zh": {
+      "background": "纪念碑位于 1976 年 6 月 6 日的森布兰空难现场。包括时任沙巴首席部长敦法·史蒂芬在内，共 11 人遇难。",
+      "observe": "读石碑上的遇难者姓名，留意门拱和中轴道路怎样把街区与安静的纪念空间分开。",
+      "walk": "穿过纪念门拱，沿中轴步行到石碑，再向现场人员询问展馆是否开放。",
+      "photo": "退到入口附近，把拱门和石碑同时收入画面，给阅读碑文的游客留出空间。",
+      "question": "不进展馆能了解发生了什么吗？",
+      "answer": "室外纪念碑刻有日期和遇难者姓名，可以先在那里了解事件，展馆开放时再进去看资料。"
+    }
+  },
+  "tanjung-aru-beach": {
+    "en": {
+      "background": "This west-facing city beach takes its name from the casuarina, or aru, trees along the shore. The open beach and nearby resort frontages have different access arrangements.",
+      "observe": "Look at the shadow line beneath the trees and the changing bands of wet and dry sand. These give better visual cues for the setting sun than a close crop of the horizon.",
+      "walk": "Set your drop-off to the public beach entrance, walk along the tree line, then choose an open stretch of dry sand with a clear return route.",
+      "photo": "Shoot parallel to the beach for trees and shoreline layers. For sunset, keep a strip of wet sand in the frame when conditions allow.",
+      "question": "Which pin should I select if I only want the public beach?",
+      "answer": "Choose Tanjung Aru Beach on Jalan Tanjung Aru and use the signed public approach."
+    },
+    "ms": {
+      "background": "Pantai bandar yang menghadap barat ini mengambil nama daripada pokok aru di pesisir. Pantai terbuka dan kawasan hadapan resort mempunyai aturan akses berbeza.",
+      "observe": "Perhatikan bayang pokok dan jalur pasir basah serta kering. Unsur ini memberi lapisan yang menarik untuk gambar matahari terbenam.",
+      "walk": "Turun di pintu pantai awam, ikut deretan pokok dan pilih kawasan pasir kering yang terbuka dengan laluan pulang yang jelas.",
+      "photo": "Rakam sejajar dengan pantai untuk merangkumi pokok dan pesisir. Jika keadaan mengizinkan, masukkan jalur pasir basah dalam foto senja.",
+      "question": "Pin manakah untuk ke pantai awam sahaja?",
+      "answer": "Pilih Pantai Tanjung Aru di Jalan Tanjung Aru dan masuk melalui laluan awam bertanda."
+    },
+    "zh": {
+      "background": "这片朝西的市区海滩因岸边的木麻黄（aru）得名。公共海滩和相邻度假设施的临海区域有各自的通行安排。",
+      "observe": "观察树荫的边线和干湿沙之间随潮水移动的分界，拍日落时也能借这些线条表现海岸的层次。",
+      "walk": "在公共海滩入口下车，顺着木麻黄树列步行，找一段视野开阔、方便折返的干沙地。",
+      "photo": "沿海岸方向拍，可以带入树列与沙滩。拍日落时，条件允许的话保留一条反光的湿沙作为前景。",
+      "question": "只去公共沙滩该选哪个定位？",
+      "answer": "选择 Jalan Tanjung Aru 上的 Tanjung Aru Beach，按公共入口指引进场。"
+    }
+  },
+  "aquarium-marine-museum": {
+    "en": {
+      "background": "The Borneo Marine Research Institute at Universiti Malaysia Sabah uses the aquarium and museum to connect public exhibits with marine science.",
+      "observe": "Follow the transition from the dark diorama into the research and aquarium exhibits. Read habitat labels before comparing how fish use different parts of the tanks.",
+      "walk": "Ask your driver for the Borneo Marine Research Institute inside UMS. Walk from the deep-sea scene to the research gallery and finish at the aquarium.",
+      "photo": "Hold the lens close to the glass at a slight angle to reduce reflections. Use available light and follow the site’s photography rules.",
+      "question": "Which campus entrance should I give my driver?",
+      "answer": "Enter via the UMS campus and specify Institut Marin Borneo as the final drop-off."
+    },
+    "ms": {
+      "background": "Institut Marin Borneo di Universiti Malaysia Sabah menggunakan akuarium dan muzium untuk menghubungkan pameran awam dengan sains marin.",
+      "observe": "Perhatikan peralihan dari diorama gelap ke pameran penyelidikan dan tangki. Baca label habitat sebelum membandingkan cara ikan menggunakan ruang dalam tangki.",
+      "walk": "Minta pemandu menuju Institut Marin Borneo di dalam UMS. Mulakan di diorama laut dalam, terus ke ruang penyelidikan dan akhiri di akuarium.",
+      "photo": "Dekatkan lensa ke kaca pada sudut kecil untuk mengurangkan pantulan. Gunakan cahaya sedia ada dan ikut peraturan fotografi.",
+      "question": "Apakah destinasi yang patut saya beritahu pemandu?",
+      "answer": "Masuk ke kampus UMS dan tetapkan Institut Marin Borneo sebagai tempat turun."
+    },
+    "zh": {
+      "background": "沙巴大学婆罗洲海洋研究所通过水族馆与博物馆，把海洋科学研究转化成公众可参观的展览。",
+      "observe": "留意展线从暗色深海场景转入科研和水族展示的变化。先读栖息地标签，再看不同鱼类在水槽里停留的位置。",
+      "walk": "让司机进 UMS 校园后开到 Institut Marin Borneo。从深海场景走到科研展示区，再以水族馆结束参观。",
+      "photo": "镜头靠近玻璃并略微倾斜，以减少自己的倒影。使用展缸现有光线并遵守馆内摄影规则。",
+      "question": "跟司机怎么说校园内的下车点？",
+      "answer": "校门定位选 UMS，终点注明 Institut Marin Borneo 海洋研究所。"
+    }
+  },
+  "menara-tun-mustapha": {
+    "en": {
+      "background": "The Yayasan Sabah headquarters is a 1970s office tower conceived around a central structural core. Its elevated glass floors form a distinctive cylinder on Likas Bay.",
+      "observe": "From ground level, trace where the glass cylinder begins above the base. Look at how the façade reflects sky and water differently throughout the day.",
+      "walk": "Set the drop-off to Menara Tun Mustapha on Likas Bay. View the base from the public approach, then step back to see the whole tower.",
+      "photo": "Use a distant public viewpoint to fit the tower upright in the frame. A closer photo from below is better for the layered façade.",
+      "question": "Can visitors go to the upper floors?",
+      "answer": "Treat this as an exterior visit. Ask separately about public access to any gallery or office space."
+    },
+    "ms": {
+      "background": "Ibu pejabat Yayasan Sabah dibina pada 1970-an dengan teras struktur di tengah. Tingkat berkaca membentuk silinder yang jelas kelihatan di Teluk Likas.",
+      "observe": "Dari aras tanah, lihat di mana silinder kaca bermula di atas dasar bangunan. Perhatikan pantulan langit dan laut pada waktu berlainan.",
+      "walk": "Turun di Menara Tun Mustapha di Teluk Likas. Lihat dasar menara dari laluan awam, kemudian berundur untuk melihat keseluruhan bangunan.",
+      "photo": "Gunakan sudut awam yang lebih jauh supaya menara dapat dirakam tegak. Sudut dekat dari bawah lebih sesuai untuk lapisan fasad.",
+      "question": "Bolehkah pelawat naik ke tingkat atas?",
+      "answer": "Rancang melihat bahagian luar. Tanya secara berasingan tentang akses awam ke galeri atau ruang pejabat."
+    },
+    "zh": {
+      "background": "沙巴基金会总部建于 1970 年代，以中央核心组织塔体。高起的玻璃楼层在里卡士湾形成醒目的圆柱轮廓。",
+      "observe": "站在地面观察圆柱从基座上方哪一段开始，再看玻璃立面如何反射不同光线下的天空与水面。",
+      "walk": "在里卡士湾的 Menara Tun Mustapha 下车，先从公共入口看塔底，再向外退到能看到整栋塔的位置。",
+      "photo": "从远一些的公共观景点尽量让塔身在画面中保持竖直。近处仰拍更适合表现玻璃立面的层次。",
+      "question": "游客可以直接上高楼层吗？",
+      "answer": "以参观外观来安排，若想进展馆或办公区域，需要另查公众开放安排。"
+    }
+  },
+  "petrosains-playsmart-kota-kinabalu": {
+    "en": {
+      "background": "This Petrosains discovery space extends science learning into the Sabah State Library in Luyang. Its compact floor plan works well as a focused family stop.",
+      "observe": "Look for stations where children can change one input and see a result, then compare those with the larger simulators.",
+      "walk": "Enter the library and find PlaySmart on the ground floor. Choose one hands-on station, move to a demonstration if available and end with the simulator area.",
+      "photo": "Photograph hands working at a station without capturing other families. Check with staff before photographing a demonstration.",
+      "question": "What if there is a queue at a simulator?",
+      "answer": "Start at an open discovery station and return later. This gives children an activity while keeping the visit flexible."
+    },
+    "ms": {
+      "background": "Ruang sains Petrosains ini membawa pembelajaran interaktif ke Perpustakaan Negeri Sabah di Luyang. Ruangnya yang padat sesuai sebagai persinggahan keluarga.",
+      "observe": "Cari stesen yang membolehkan kanak-kanak mengubah satu perkara dan melihat kesannya, kemudian bandingkan dengan simulator yang lebih besar.",
+      "walk": "Masuk perpustakaan dan cari PlaySmart di tingkat bawah. Cuba satu stesen interaktif, lihat demonstrasi jika ada dan akhiri di kawasan simulator.",
+      "photo": "Rakam tangan yang sedang mencuba stesen tanpa memotret keluarga lain. Tanya petugas sebelum merakam demonstrasi.",
+      "question": "Bagaimana jika simulator beratur panjang?",
+      "answer": "Mulakan di stesen yang kosong dan kembali kemudian. Kanak-kanak masih dapat membuat aktiviti sementara menunggu."
+    },
+    "zh": {
+      "background": "Petrosains 把动手科学体验带到 Luyang 的沙巴州立图书馆。展厅规模紧凑，适合给亲子行程安排一段专门的体验时间。",
+      "observe": "先找能改变一个条件、马上看到结果的展台，再与体量较大的模拟器比较。",
+      "walk": "进入图书馆，在底层找 PlaySmart。先试一个互动展台，有实验演示就接着看，最后到模拟器区域。",
+      "photo": "可拍孩子动手操作的细节，避开其他家庭。录制演示前先问馆员。",
+      "question": "模拟器排队时可以先玩什么？",
+      "answer": "先选空闲的互动展台，稍后再回到模拟器，既有事可做，也不用一直等队伍。"
+    }
+  },
+  "mari-mari-cultural-village": {
+    "en": {
+      "background": "This guided cultural village represents the traditional domestic spaces of several Sabah communities, including Kadazan-Dusun, Rungus, Lundayeh, Bajau and Murut.",
+      "observe": "Look at floor height, house entrances and cooking tools. Asking a guide what daily task each feature served puts the architecture in context.",
+      "walk": "Arrange a tour and a return ride to Inanam. Follow the guide between houses, pause at the cooking demonstration and finish with the scheduled programme.",
+      "photo": "Photograph a house from the outside path to show stairs and roof in one frame. Ask before photographing demonstrations or performers.",
+      "question": "Can I show up to see just one house?",
+      "answer": "Contact the village for its tour format and reserve a scheduled visit. The guide connects the houses and demonstrations along one route."
+    },
+    "ms": {
+      "background": "Kampung budaya berpandu ini memperkenalkan ruang kediaman tradisional beberapa masyarakat Sabah, termasuk Kadazan-Dusun, Rungus, Lundayeh, Bajau dan Murut.",
+      "observe": "Perhatikan ketinggian lantai, pintu rumah dan alat memasak. Tanya pemandu fungsi harian setiap ciri untuk memahami seni binanya.",
+      "walk": "Tempah lawatan dan kenderaan pulang dari Inanam. Ikut pemandu antara rumah, singgah di demonstrasi memasak dan akhiri dengan program berjadual.",
+      "photo": "Rakam rumah dari laluan luar supaya tangga dan bumbung kelihatan bersama. Minta izin sebelum memotret demonstrasi atau penghibur.",
+      "question": "Bolehkah datang untuk melihat sebuah rumah sahaja?",
+      "answer": "Tanya pihak kampung tentang format lawatan dan tempah slot. Pemandu menghubungkan rumah dan demonstrasi dalam satu laluan."
+    },
+    "zh": {
+      "background": "这座以导览为主的文化村介绍沙巴不同社群的传统生活空间，包括卡达山杜顺、龙古斯、伦达耶、巴瑶和姆律。",
+      "observe": "看民居的地板高度、入口与炊具，请导游讲讲每种建筑做法和当时的生活有什么关系。",
+      "walk": "预约导览，并提前安排从 Inanam 回市区的车。跟导游依次走访民居，中途看烹饪演示，再按当日流程完成参观。",
+      "photo": "在屋外步道拍照，让台阶与屋顶同框。拍表演者或手艺演示前先征求同意。",
+      "question": "可以临时去只看一座民居吗？",
+      "answer": "先问文化村的接待方式，并预约导览时段。导游会把各座民居与演示连在同一条路线上。"
+    }
+  },
+  "mari-mari-sepanggar-island": {
+    "en": {
+      "background": "The Mari Mari site on Sepanggar Island serves as a base for shore and water activities. Its landing links the beach with boats from the mainland.",
+      "observe": "Look at the narrow transition from landing to beach, then watch how wave exposure changes along the shore.",
+      "walk": "Confirm the mainland pickup before travelling. On the island, locate the return landing, walk along the public beach and return before your boarding time.",
+      "photo": "Use the dry beach to frame the landing against the wooded slope. Keep your equipment packed when boarding.",
+      "question": "Is Sepanggar Island the same stop as Mari Mari Cultural Village?",
+      "answer": "No. Book the island boat for this beach, and a separate land trip to Inanam for the cultural village."
+    },
+    "ms": {
+      "background": "Tapak Mari Mari di Pulau Sepanggar menjadi pangkalan aktiviti pantai dan air. Tempat pendaratannya menghubungkan pantai dengan bot dari tanah besar.",
+      "observe": "Lihat bahagian sempit antara tempat turun dan pantai, kemudian perhatikan perubahan ombak sepanjang pesisir.",
+      "walk": "Pastikan tempat jemput di tanah besar. Di pulau, kenal pasti tempat menaiki bot pulang, berjalan di pantai terbuka dan kembali sebelum waktu berlepas.",
+      "photo": "Dari pasir kering, rakam tempat pendaratan berlatar lereng berhutan. Simpan peralatan ketika menaiki bot.",
+      "question": "Adakah Pulau Sepanggar sama dengan Kampung Budaya Mari Mari?",
+      "answer": "Tempah bot untuk ke pulau ini. Kampung budaya di Inanam memerlukan perjalanan darat yang berasingan."
+    },
+    "zh": {
+      "background": "Sepanggar 岛上的 Mari Mari 接待点以海滩和水上活动为主，登岸点把度假海滩和来自大陆的船只连接起来。",
+      "observe": "看从登岸点进入沙滩的狭窄过渡带，再观察不同岸段受海浪影响的差别。",
+      "walk": "出发前确认大陆集合点。上岛先认清回程登船处，沿开放海滩散步，并在登船时间前折返。",
+      "photo": "站在干沙处，以林坡衬托登岸点。上下船时把摄影器材收妥。",
+      "question": "这里和马里马里文化村是同一站吗？",
+      "answer": "去海滩要预订岛线船只，去 Inanam 的文化村则另走陆路。"
+    }
+  },
+  "aquascape-center-kk": {
+    "en": {
+      "background": "Aquascape brings tropical freshwater displays and garden education together. Its aquaponics area illustrates how plant growing and fish keeping can be connected.",
+      "observe": "Look for separate planted beds and water circulation between the growing and display areas.",
+      "walk": "Begin with the freshwater tanks, continue to the aquaponics area, then check the schedule for feeding or another staffed activity.",
+      "photo": "Frame plants and water together from the edge of the display. Use available light near tanks.",
+      "question": "Which activity needs advance booking?",
+      "answer": "Check with the centre about swimming with fish. This is a separate supervised activity from general viewing."
+    },
+    "ms": {
+      "background": "Aquascape menggabungkan pameran air tawar tropika dengan pendidikan taman. Bahagian akuaponik menunjukkan hubungan antara penanaman tumbuhan dengan pemeliharaan ikan.",
+      "observe": "Cari batas tanaman dan lihat aliran air antara ruang tanaman dengan pameran.",
+      "walk": "Mulakan di tangki ikan air tawar, terus ke akuaponik, kemudian semak jadual memberi makanan ikan atau aktiviti bersama petugas.",
+      "photo": "Rakam tanaman bersama air dari tepi pameran. Gunakan cahaya sedia ada berhampiran tangki.",
+      "question": "Aktiviti manakah perlu ditempah awal?",
+      "answer": "Semak dengan pusat tentang berenang bersama ikan. Aktiviti berpandu ini berasingan daripada lawatan biasa."
+    },
+    "zh": {
+      "background": "Aquascape 把热带淡水生物展示和植物教育放在同一园区，鱼菜共生区展示了养鱼与种植之间的联系。",
+      "observe": "留意单独的种植床，以及种植区与水体之间的水流循环。",
+      "walk": "先看淡水展缸，再到鱼菜共生区，最后查现场活动表，看是否赶得上喂鱼或讲解。",
+      "photo": "从展区边缘把植物和水面同框，拍鱼缸时以现有光线为主。",
+      "question": "哪项体验需要提前约？",
+      "answer": "向场馆咨询与鱼同游。它是单独安排、有工作人员协助的项目。"
+    }
+  },
+  "monsopiad-heritage-village": {
+    "en": {
+      "background": "The village grew around the story and descendants of Monsopiad in Penampang. Its rice granary and household exhibits give a view of Kadazan domestic life.",
+      "observe": "Compare the raised granary with the main house, and look for the tools used to store and process rice.",
+      "walk": "Arrive in Kampung Kuai or Kandazon and start with the granary. Continue to the main house, then ask about access to the House of Skulls.",
+      "photo": "Use the path outside the granary to show its raised construction. Ask before photographing displays with human remains.",
+      "question": "What should I prioritise with young children?",
+      "answer": "Start with the granary and everyday objects. Ask about the House of Skulls before deciding whether to enter."
+    },
+    "ms": {
+      "background": "Kampung ini berkembang daripada kisah dan keturunan Monsopiad di Penampang. Jelapang serta peralatan rumah memperlihatkan kehidupan harian masyarakat Kadazan.",
+      "observe": "Bandingkan jelapang bertiang dengan rumah utama dan cari alat untuk menyimpan serta memproses padi.",
+      "walk": "Tiba di Kampung Kuai atau Kandazon dan mulakan di jelapang. Terus ke rumah utama dan tanya tentang akses ke Rumah Tengkorak.",
+      "photo": "Rakam binaan bertiang dari laluan di luar jelapang. Minta izin sebelum memotret pameran yang mengandungi tinggalan manusia.",
+      "question": "Apakah yang patut diutamakan bersama kanak-kanak kecil?",
+      "answer": "Mulakan dengan jelapang dan peralatan harian. Tanya tentang Rumah Tengkorak sebelum membuat keputusan untuk masuk."
+    },
+    "zh": {
+      "background": "园区围绕兵南邦的蒙索比亚德及其后裔故事展开。谷仓和家用器具为理解卡达山人的日常生活提供了具体线索。",
+      "observe": "比较架高谷仓与主屋的结构，并寻找过去用来储存和加工稻米的工具。",
+      "walk": "到 Kampung Kuai 或 Kandazon 的园区入口，从谷仓逛到主屋，再询问头骨屋的参观安排。",
+      "photo": "在谷仓外的步道拍它的架高结构。展出人体遗存的空间，摄影前先征求同意。",
+      "question": "带小朋友应先看什么？",
+      "answer": "从谷仓和日常器具开始，看完再询问头骨屋的内容，决定是否入内。"
+    }
+  },
+  "lok-kawi-wildlife-park": {
+    "en": {
+      "background": "Opened in 2007, the park combines a zoological area for wildlife with a separate botanical garden. Sabah Wildlife Department manages the site.",
+      "observe": "At each enclosure, look at shade, water and perches, then watch how animals move between them. Use the garden to look at foliage on a different scale.",
+      "walk": "Collect a map at the entrance. Pick a few nearby enclosures first, then follow signs for the botanical trail if the group has enough time.",
+      "photo": "Shoot from the designated visitor path with a longer lens. Skip flash and avoid leaning over barriers.",
+      "question": "Can I visit the zoo and skip the longer garden walk?",
+      "answer": "Yes. Use the park map to plan a shorter enclosure circuit and keep the botanical trail for another visit."
+    },
+    "ms": {
+      "background": "Dibuka pada 2007, taman ini menggabungkan zon zoologi dan taman botani berasingan. Jabatan Hidupan Liar Sabah mengurus tapak ini.",
+      "observe": "Perhatikan teduhan, air dan tempat bertenggek di kandang, kemudian lihat pergerakan haiwan. Di taman botani, tumpukan perhatian pada tumbuhan dan daun.",
+      "walk": "Ambil peta di pintu masuk. Pilih beberapa kandang berdekatan dahulu dan ikut tanda ke denai botani jika masa mengizinkan.",
+      "photo": "Gunakan lensa panjang dari laluan pelawat. Elakkan denyar dan jangan bersandar melepasi pagar.",
+      "question": "Bolehkah melawat zoo tanpa berjalan jauh di taman botani?",
+      "answer": "Boleh. Gunakan peta untuk memilih litar pendek di zon zoologi dan simpan denai botani untuk lawatan lain."
+    },
+    "zh": {
+      "background": "园区于 2007 年开放，由沙巴野生动物局管理，分为动物区与独立的植物园区。",
+      "observe": "在展区先找遮荫、水体和栖木，再观察动物如何在这些位置之间移动。植物园则适合放慢脚步看植被。",
+      "walk": "入口先拿地图，选择几个相邻的动物展区。队伍还有时间和体力，再沿指示前往植物园步道。",
+      "photo": "从指定参观路线上用长焦取景，勿开闪光灯或探身越过围栏。",
+      "question": "只看动物区，可以不走较长的植物园步道吗？",
+      "answer": "可以。用地图安排一条短的动物区路线，把植物园留给下一次。"
+    }
+  },
+  "kdca-cultural-village": {
+    "en": {
+      "background": "The village at Hongkod Koisaan forms part of the Kadazandusun Cultural Association site. Traditional houses give the association a setting to explain community heritage and practices.",
+      "observe": "Track differences in steps, changes in floor height and the reach of roof eaves. Ask what each feature does in everyday use.",
+      "walk": "Set the drop-off to KDCA Hongkod Koisaan. Start at reception, walk between the houses with a guide and leave time for booked demonstrations.",
+      "photo": "From the outer path, frame a roofline and stair in the same photo. Get permission before going inside to photograph.",
+      "question": "Is walking past the buildings the same as booking the programme?",
+      "answer": "Ask KDCA about access to the grounds. Reserve separately for guided activities and demonstrations."
+    },
+    "ms": {
+      "background": "Kampung di Hongkod Koisaan ini sebahagian daripada tapak Persatuan Kebudayaan Kadazandusun. Rumah tradisional menjadi tempat menerangkan warisan masyarakat.",
+      "observe": "Bandingkan tangga, ketinggian lantai dan panjang cucur atap. Tanya fungsi setiap unsur dalam kehidupan harian.",
+      "walk": "Turun di KDCA Hongkod Koisaan. Mulakan di tempat sambutan, ikut pemandu antara rumah dan peruntukkan masa untuk demonstrasi yang ditempah.",
+      "photo": "Rakam bumbung bersama tangga dari laluan luar. Minta izin sebelum masuk untuk mengambil gambar.",
+      "question": "Adakah melihat rumah sama dengan menempah program?",
+      "answer": "Tanya KDCA tentang akses kawasan. Buat tempahan berasingan untuk aktiviti berpandu dan demonstrasi."
+    },
+    "zh": {
+      "background": "文化村位于卡达山杜顺文化协会的 Hongkod Koisaan 场地内，协会利用传统民居介绍社群的生活方式与文化传承。",
+      "observe": "比较台阶、地板的高差和屋檐伸出的长度，并问导游这些特点在日常生活中有什么用。",
+      "walk": "在 KDCA Hongkod Koisaan 下车，从接待处出发，跟导游串联民居，为预约的演示留出时间。",
+      "photo": "站在屋外路径，让屋顶和台阶同时入镜。进入室内拍照前先征求同意。",
+      "question": "只看建筑和预订整场活动一样吗？",
+      "answer": "先问协会场地当天是否可参观。需要导览或演示时另行预约。"
+    }
+  },
+  "st-michaels-church": {
+    "en": {
+      "background": "Work on the Kampung Kambau church began in the 1930s and continued after the war. Its cut-stone walls and Gothic forms are distinctive among churches on Sabah’s west coast.",
+      "observe": "From below the hill, compare the pointed openings with the heavy stonework. At the approach, look for the different tones of individual blocks.",
+      "walk": "Set your ride to the Kampung Kambau church. Walk up the signed approach, pause for the façade and add the gallery only if arranged.",
+      "photo": "Use a level spot on the approach for the entire front. Move closer for the stone joints without blocking the entrance.",
+      "question": "Can I photograph during Mass?",
+      "answer": "Keep worship undisturbed. Visit outside service times and ask the parish before photographing interiors."
+    },
+    "ms": {
+      "background": "Pembinaan gereja Kampung Kambau bermula pada 1930-an dan disambung selepas perang. Dinding batu dipahat dan bentuk Gothik menyerlah antara gereja di pantai barat Sabah.",
+      "observe": "Dari bawah bukit, bandingkan bukaan runcing dengan dinding batu yang tebal. Di laluan masuk, perhatikan tona blok batu.",
+      "walk": "Tetapkan perjalanan ke gereja di Kampung Kambau. Naik melalui laluan bertanda, lihat fasad dan lawati galeri jika sudah diatur.",
+      "photo": "Gunakan tempat rata untuk rakaman seluruh bahagian hadapan. Dekati sambungan batu tanpa menghalang pintu.",
+      "question": "Bolehkah mengambil gambar ketika Misa?",
+      "answer": "Hormati ibadat. Datang di luar waktu Misa dan tanya pihak paroki sebelum mengambil gambar dalaman."
+    },
+    "zh": {
+      "background": "这座 Kampung Kambau 教堂于 1930 年代开始建造，战争结束后继续施工。切石墙体和哥特式构件在沙巴西岸教堂中格外醒目。",
+      "observe": "先从坡下看尖拱开口和厚重石墙，沿入口向上再辨认每块石材色泽的差异。",
+      "walk": "把终点设为 Kampung Kambau 的圣米迦勒教堂。沿标示坡道上行，看主立面，有预约再加看展馆。",
+      "photo": "在入口的平坦处拍整座立面，走近拍石材接缝时避开礼拜出入口。",
+      "question": "做弥撒时能拍照吗？",
+      "answer": "请避开礼拜时段，想拍室内先征求堂区同意。"
+    }
+  },
+  "pogunon-community-museum": {
+    "en": {
+      "background": "The museum preserves the Kampung Pogunon burial site where jars and ceramics were discovered in 2000. It gives visitors a way to understand the finds in their local setting.",
+      "observe": "Begin with the site panel, then compare the shape and scale of the burial jars with the smaller ceramics. Treat the area as a burial place.",
+      "walk": "Turn off the Penampang–Tambunan road for Kampung Pogunon. Enter at the signed museum, read the site introduction and finish at the burial display.",
+      "photo": "Use the exterior signage to establish where the visit took place. Ask museum staff about photography before photographing burial objects.",
+      "question": "Can I combine this with the city museum?",
+      "answer": "Yes, but they have different locations. Put Pogunon on a Penampang trip and allow a separate transfer to Jalan Muzium."
+    },
+    "ms": {
+      "background": "Muzium melindungi tapak pengebumian Kampung Pogunon, tempat tempayan dan seramik ditemukan pada 2000. Bahan tersebut dapat difahami dalam konteks desanya.",
+      "observe": "Baca panel tapak, kemudian bandingkan bentuk dan saiz tempayan pengebumian dengan seramik kecil. Hormati kawasan sebagai tapak pengebumian.",
+      "walk": "Belok dari jalan Penampang–Tambunan ke Kampung Pogunon. Masuk di muzium bertanda, baca pengenalan dan akhiri di pameran pengebumian.",
+      "photo": "Rakam papan tanda luar untuk menunjukkan lokasi. Tanya petugas sebelum mengambil gambar objek pengebumian.",
+      "question": "Bolehkah lawatan ini digabungkan dengan muzium di bandar?",
+      "answer": "Boleh, tetapi lokasinya berbeza. Masukkan Pogunon dalam perjalanan Penampang dan atur perjalanan berasingan ke Jalan Muzium."
+    },
+    "zh": {
+      "background": "博物馆保护 Kampung Pogunon 的墓葬遗址，2000 年发现的葬瓮和陶瓷器可以在原有村落环境中理解。",
+      "observe": "先读遗址说明，再比较葬瓮的轮廓和尺寸，以及随葬小型陶瓷。参观时尊重墓葬空间。",
+      "walk": "从兵南邦至担布南公路转入 Kampung Pogunon，在有标识的博物馆入口进入，由遗址说明走到墓葬展区。",
+      "photo": "可用室外馆名标牌交代地点。想拍墓葬物件，先问馆方规定。",
+      "question": "能和亚庇市区的州立博物馆一起逛吗？",
+      "answer": "可以，把 Pogunon 排在兵南邦行程中，再安排车程去 Jalan Muzium 的州立馆。"
+    }
+  },
+  "tagal-tinopikon-park": {
+    "en": {
+      "background": "The park at Kampung Notoruss is shaped by tagal, a community approach to river conservation that restricts fishing. Village hosts run activities around this protected stretch.",
+      "observe": "Watch where fish gather between shallows and deeper pools. Ask how the village’s fishing rules affect what visitors may do.",
+      "walk": "Meet your hosts in Kampung Notoruss. Start at the river waiting area, follow the hosted route and visit the waterfall only if conditions allow.",
+      "photo": "From dry ground, frame the fish and water surface rather than entering the river for a photo.",
+      "question": "Can I bring my own fish feed?",
+      "answer": "Ask hosts before feeding anything. Follow the rules for the protected reach and use only feed they approve."
+    },
+    "ms": {
+      "background": "Taman Kampung Notoruss berasaskan tagal, amalan masyarakat yang mengehadkan tangkapan untuk menjaga sungai. Hos kampung mengendalikan aktiviti di bahagian terpelihara ini.",
+      "observe": "Lihat ikan berkumpul antara kawasan cetek dan lubuk. Tanya bagaimana peraturan menangkap ikan mempengaruhi aktiviti pelawat.",
+      "walk": "Temui hos di Kampung Notoruss. Mulakan di ruang menunggu tepi sungai dan ikut laluan mereka. Pergi ke air terjun jika keadaan mengizinkan.",
+      "photo": "Rakam ikan dan permukaan air dari tanah kering tanpa masuk ke sungai untuk mengambil gambar.",
+      "question": "Bolehkah membawa makanan ikan sendiri?",
+      "answer": "Tanya hos dahulu. Patuhi peraturan tagal dan gunakan makanan yang dibenarkan sahaja."
+    },
+    "zh": {
+      "background": "Kampung Notoruss 的园区依托社区 Tagal 河流保护机制，对捕捞作出限制，村里接待人员在这一受保护河段安排活动。",
+      "observe": "观察鱼群在浅滩与深水池之间聚集的位置，再问当地接待人员，禁渔规定如何影响游客能参加的活动。",
+      "walk": "到 Kampung Notoruss 与接待人员会合，从河边集合区开始，按指引走动，水况适合再看小瀑布。",
+      "photo": "站在干燥河岸拍鱼群和水面，别为了照片踏入河道。",
+      "question": "能带自己的鱼食吗？",
+      "answer": "先问接待人员，遵守保护河段规定，只用获准的饲料。"
+    }
+  },
+  "tolungan-riverside": {
+    "en": {
+      "background": "The eco-tourism area follows the meeting of the Sosopon and Moyog rivers. The local tagal system shapes how the river and its fish are used.",
+      "observe": "Compare the colour and speed of the currents at the confluence. Riverside shelters give a place to pause without crowding the banks.",
+      "walk": "Set the drop-off to Taman Eco-Pelancongan Tolungan. Ask at arrival which bank and bridge sections are open, then walk to a safe confluence viewpoint.",
+      "photo": "From a shelter or authorised bridge viewpoint, frame both channels. Stay back from steep banks after rain.",
+      "question": "What should I check if it has rained upstream?",
+      "answer": "Call the on-site contact before leaving and ask whether river activities are operating. Use dry, marked areas if waters are high."
+    },
+    "ms": {
+      "background": "Kawasan ekopelancongan ini terletak di pertemuan Sungai Sosopon dan Moyog. Sistem tagal tempatan menentukan penggunaan sungai dan ikannya.",
+      "observe": "Bandingkan warna serta kelajuan arus di pertemuan sungai. Pondok di tebing menyediakan ruang berhenti.",
+      "walk": "Turun di Taman Eco-Pelancongan Tolungan. Tanya bahagian tebing dan jambatan yang dibuka, kemudian berjalan ke sudut pertemuan sungai yang selamat.",
+      "photo": "Rakam kedua-dua alur dari pondok atau sudut jambatan yang dibenarkan. Jauhi tebing curam selepas hujan.",
+      "question": "Apakah yang perlu disemak selepas hujan di hulu?",
+      "answer": "Hubungi petugas sebelum bertolak dan tanya status aktiviti. Gunakan kawasan kering bertanda jika air tinggi."
+    },
+    "zh": {
+      "background": "生态游览区位于 Sosopon 河与 Moyog 河的交汇处，当地以 Tagal 机制管理河流与鱼类资源的利用。",
+      "observe": "在汇流处比较两股水流的颜色和速度。想停下来观察，可使用岸边凉亭，给河岸活动的人留出空间。",
+      "walk": "定位 Taman Eco-Pelancongan Tolungan，到场先问哪些河岸和桥段开放，再走到可安全看汇流的位置。",
+      "photo": "从凉亭或允许停留的桥上位置同时拍两条河道。雨后与陡岸保持距离。",
+      "question": "上游刚下过雨，出发前该问什么？",
+      "answer": "先联系现场接待，问河边活动是否照常。水位高时，在有标识的干燥区域参观。"
+    }
+  },
+  "kamagi-riverside-retreat-recreation": {
+    "en": {
+      "background": "The Kampung Kibunut retreat uses the Moyog valley setting for picnics and village-based recreation. Its day-use shelters and overnight facilities serve different kinds of visits.",
+      "observe": "Look at how shelters sit back from the rocky channel. The orchard walk gives a contrast with the riverbank vegetation.",
+      "walk": "Set your drop-off to the retreat in Kampung Kibunut. Check in, locate your shelter and ask hosts which orchard or riverside paths are open.",
+      "photo": "Frame the river’s boulders from the bank, including upstream vegetation for context. Use the shelter as a viewpoint in wet weather.",
+      "question": "Should I reserve a hut if we come for a picnic?",
+      "answer": "Ask the retreat about day-use shelters before travelling, especially for a group or a weekend visit."
+    },
+    "ms": {
+      "background": "Pusat di Kampung Kibunut menggunakan suasana Lembah Moyog untuk berkelah dan rekreasi kampung. Pondok siang dan penginapan memenuhi keperluan lawatan berbeza.",
+      "observe": "Perhatikan kedudukan pondok yang berundur dari alur berbatu. Laluan dusun memperlihatkan tumbuhan yang berbeza daripada tebing sungai.",
+      "walk": "Turun di pusat di Kampung Kibunut. Daftar, cari pondok dan tanya hos laluan dusun atau tebing yang dibuka.",
+      "photo": "Rakam batu sungai dari tebing dengan tumbuhan di hulu sebagai konteks. Gunakan sudut dari pondok ketika hujan.",
+      "question": "Perlukah menempah pondok untuk berkelah?",
+      "answer": "Tanya pengelola tentang pondok harian sebelum bertolak, terutama untuk kumpulan atau hujung minggu."
+    },
+    "zh": {
+      "background": "Kampung Kibunut 的休闲区利用莫约河谷的河岸和村落环境安排野餐及其他活动。日用凉亭与过夜设施适合不同停留时间。",
+      "observe": "看凉亭怎样与多岩石的河道保持间距，再对比果园和河岸的植被。",
+      "walk": "在 Kampung Kibunut 的园区入口下车并报到，找到预订凉亭，向接待人员确认当天开放的果园或河边路线。",
+      "photo": "从岸上拍河石，带入上游植被交代环境。雨天可改从凉亭取景。",
+      "question": "团体野餐要订凉亭吗？",
+      "answer": "出发前问园方日用凉亭是否需要预约，周末和团体到访尤其值得先问。"
+    }
+  },
+  "rumah-terbalik-3d-wonders-museum": {
+    "en": {
+      "background": "Opened in 2012, Rumah Terbalik turns a Sabahan domestic setting upside down. A separate 3D museum extends the visit into optical illusions and themes from Sabah.",
+      "observe": "Start with the roofline and inverted car. Indoors, look up to see how fixtures and furniture change your sense of floor and ceiling.",
+      "walk": "From the entrance forecourt, look at the house exterior first. Take the house tour, then use your ticket details to plan the 3D museum next door.",
+      "photo": "From the forecourt, keep the roof and garage in frame. For the 3D exhibits, use the indicated camera positions where available.",
+      "question": "Is the 3D museum part of the house tour?",
+      "answer": "The two experiences are in the same compound. Ask at the counter which entrances your ticket includes."
+    },
+    "ms": {
+      "background": "Dibuka pada 2012, Rumah Terbalik menyongsangkan suasana rumah Sabah. Muzium 3D yang berasingan menambah ilusi optik dan tema dari Sabah.",
+      "observe": "Mulakan dengan bumbung dan kereta terbalik. Di dalam, dongak untuk melihat bagaimana perabot mengubah persepsi lantai dan siling.",
+      "walk": "Lihat bahagian luar dari laman masuk dahulu. Ikut lawatan rumah, kemudian semak tiket sebelum meneruskan ke muzium 3D di sebelah.",
+      "photo": "Rakam bumbung dan garaj bersama dari laman. Untuk pameran 3D, gunakan tanda kedudukan kamera jika disediakan.",
+      "question": "Adakah muzium 3D sebahagian daripada lawatan rumah?",
+      "answer": "Kedua-duanya dalam kawasan yang sama. Tanya kaunter pintu masuk yang termasuk dalam tiket."
+    },
+    "zh": {
+      "background": "倒立屋于 2012 年开放，把沙巴家庭的居住场景上下颠倒。旁边独立的 3D 展馆用错视手法表现沙巴题材。",
+      "observe": "先找翻转的屋顶和倒挂的汽车。室内抬头看看家用品如何改变人对地板和天花板的判断。",
+      "walk": "从入口前场看倒立屋外观，跟导览进屋，出来后按票种安排旁边的 3D 展馆。",
+      "photo": "在前场把屋顶和车库同时收入画面。拍 3D 展品时优先用展馆标示的相机位置。",
+      "question": "3D 展馆包含在倒立屋门票里吗？",
+      "answer": "两项体验同在一处园区。买票时请柜台说明所选票种能进入哪些区域。"
+    }
+  },
+  "tamparuli-bridge": {
+    "en": {
+      "background": "This suspension footbridge crosses the Tuaran River at Tamparuli and lent its name to a well-known Kadazandusun song. The nearby low bridge is a separate crossing.",
+      "observe": "Observe the cables and vertical hangers from the town-side approach, then look downstream to compare the two crossings.",
+      "walk": "Set your stop to Jambatan Gantung Tamparuli in Pekan Tamparuli. Walk across the footbridge, pause on the far bank and return on the same route.",
+      "photo": "From a bridgehead, aim down the deck towards the far bank. Save longer photo stops for land so people can pass.",
+      "question": "Which bridge should I put in Maps?",
+      "answer": "Use Jambatan Gantung Tamparuli and look for the elevated pedestrian deck from town."
+    },
+    "ms": {
+      "background": "Jambatan gantung pejalan kaki ini merentasi Sungai Tuaran di Tamparuli dan menjadi judul lagu Kadazandusun terkenal. Jambatan rendah di sebelahnya ialah lintasan lain.",
+      "observe": "Lihat kabel dan penggantung dari bahagian pekan, kemudian pandang ke hilir untuk membandingkan kedua-dua lintasan.",
+      "walk": "Turun di Jambatan Gantung Tamparuli di Pekan Tamparuli. Lintas ke tebing seberang, berhenti sebentar dan kembali melalui laluan yang sama.",
+      "photo": "Dari kepala jambatan, rakam dek hingga ke tebing seberang. Berhenti lebih lama di darat supaya orang lain boleh lalu.",
+      "question": "Jambatan mana yang perlu dipilih dalam peta?",
+      "answer": "Cari Jambatan Gantung Tamparuli dan perhatikan dek pejalan kaki yang tinggi dari arah pekan."
+    },
+    "zh": {
+      "background": "这座人行吊桥在担波罗里横跨斗亚兰河，也是一首著名卡达山杜顺歌曲的题材。旁边的低桥是另一条过河通道。",
+      "observe": "在镇区桥头观察承重缆索和竖向吊索，再朝下游比较两座桥的高度与用途。",
+      "walk": "在镇区的 Jambatan Gantung Tamparuli 下车，从人行吊桥走到对岸稍作停留，再原路返回。",
+      "photo": "从桥头沿桥面纵向拍向对岸。要长时间构图就在岸上停留，给过桥的人留路。",
+      "question": "地图应该搜哪座桥？",
+      "answer": "搜 Jambatan Gantung Tamparuli，从镇区一侧找高架的人行桥面。"
+    }
+  },
+  "rasa-ria-reserve": {
+    "en": {
+      "background": "The reserve at Pantai Dalit is run through Shangri-La Rasa Ria. Guided forest routes turn the resort’s coastal setting into a visit focused on plants, wildlife and hilltop views.",
+      "observe": "Look at changes in forest cover between the trail and the open viewpoint. Ask the ranger which signs of wildlife to watch for on that day.",
+      "walk": "Check in for the chosen activity at the reserve, follow the ranger’s route and use the designated lookout if your programme reaches the summit.",
+      "photo": "At the lookout, include the tree canopy below the horizon. On the trail, wait for a wide spot and keep the group together.",
+      "question": "Do I need to stay at the resort to join a trail?",
+      "answer": "Ask the reserve which scheduled activities accept day visitors. Confirm check-in time and access before travelling."
+    },
+    "ms": {
+      "background": "Hutan simpan di Pantai Dalit dikendalikan melalui Shangri-La Rasa Ria. Denai berpandu memberi tumpuan kepada tumbuhan, hidupan liar dan pandangan dari bukit.",
+      "observe": "Lihat perubahan litupan hutan dari denai ke tempat tinjau terbuka. Tanya renjer tanda hidupan liar yang boleh diperhatikan pada hari itu.",
+      "walk": "Daftar untuk aktiviti pilihan, ikut laluan renjer dan gunakan tempat tinjau jika program sampai ke puncak.",
+      "photo": "Masukkan kanopi di bawah ufuk ketika merakam dari tempat tinjau. Di denai, gunakan ruang luas dan kekal bersama kumpulan.",
+      "question": "Perlukah menginap di resort untuk mengikuti denai?",
+      "answer": "Tanya program mana menerima pelawat harian. Pastikan waktu daftar dan akses sebelum bertolak."
+    },
+    "zh": {
+      "background": "Pantai Dalit 的保护区由香格里拉莎利雅度假村运营，护林员带领的森林线路把植物、野生动物观察与山顶视野串在一起。",
+      "observe": "留意从林中步道到开阔观景台时树冠覆盖的变化，并询问护林员当天可以留意哪些动物活动痕迹。",
+      "walk": "到保护区活动报到处集合，按护林员带领的线路行走。项目到达山顶时，再到指定观景点停留。",
+      "photo": "从观景台取景时让地平线下保留一段树冠。林道狭窄处不停留拍照，等队伍走到宽处。",
+      "question": "一定要住度假村才能参加徒步吗？",
+      "answer": "先问保护区哪些场次接待一日游客，再确认报到时间和通行办法。"
+    }
+  },
+  "murug-turug-waterfalls": {
+    "en": {
+      "background": "The Murug Turug Eco-Tourism committee at Kampung Minangkob runs guided routes through forest to a series of waterfalls. Route length determines how many falls visitors reach.",
+      "observe": "Observe how water pours over different rock steps and where the trail meets the stream. Let guides decide where conditions allow a crossing.",
+      "walk": "Meet the guide at Minangkob, choose your package, follow the signed forest approach to the main waterfall and return along the approved trail.",
+      "photo": "Photograph from stable dry ground with a wider view of the full cascade. Stay clear of wet lips and unstable rocks.",
+      "question": "Is there a shorter route to the main fall?",
+      "answer": "Ask for the shortest package, listed as roughly 4 km return. Confirm the trail and river conditions with the guide."
+    },
+    "ms": {
+      "background": "Jawatankuasa ekopelancongan Murug Turug di Kampung Minangkob mengendalikan denai berpandu merentasi hutan ke beberapa air terjun. Bilangan air terjun bergantung pada laluan.",
+      "observe": "Lihat air jatuh merentasi tingkat batu serta tempat denai bertemu sungai. Ikut keputusan pemandu tentang lintasan.",
+      "walk": "Temui pemandu di Minangkob, pilih pakej, ikut laluan ke air terjun utama dan kembali melalui denai yang dibenarkan.",
+      "photo": "Rakam keseluruhan air terjun dari tanah kering yang stabil. Jauhi bibir batu basah dan batu yang tidak kukuh.",
+      "question": "Adakah laluan pendek ke air terjun utama?",
+      "answer": "Tanya pakej terpendek, kira-kira 4 km pergi balik. Semak keadaan denai dan sungai dengan pemandu."
+    },
+    "zh": {
+      "background": "Kampung Minangkob 的 Murug Turug 生态旅游委员会组织导览，从森林步道进入一组瀑布，线路长度决定能看到多少处。",
+      "observe": "留意水流跨过不同岩阶的形态，以及步道与溪流交会的位置。过溪点按导游判断通行。",
+      "walk": "在 Minangkob 找导游会合，选好套餐，从森林入口走至主瀑布，再走许可线路返回。",
+      "photo": "站在稳固干燥的地面用广角拍完整瀑布，避开湿滑的岩边和不稳固的石块。",
+      "question": "到主瀑布有短线吗？",
+      "answer": "可问最短套餐，往返约 4 公里，实际线路和水况请在出发前向导游确认。"
+    }
+  },
+  "mara-kara-hill": {
+    "en": {
+      "background": "The Kampung Sinalapak site developed as a community eco-tourism trail. The approach through forest and the outlook above the valley offer two distinct parts of the visit.",
+      "observe": "Look for exposed roots and changes in the grade of the forest floor, then compare the enclosed trail with the open view on the hill.",
+      "walk": "Meet the operator at the village visitor centre, choose a route and stop at an approved viewpoint before returning together.",
+      "photo": "Use a stable viewpoint to include the valley and the named platform. Give other hikers room and stay clear of stream crossings.",
+      "question": "How should a mixed-ability group choose its hike?",
+      "answer": "Ask about gradient, crossings and turnaround points, then choose a route suited to the least experienced walker."
+    },
+    "ms": {
+      "background": "Tapak Kampung Sinalapak berkembang sebagai denai ekopelancongan masyarakat. Laluan melalui hutan dan pandangan dari atas lembah memberi dua pengalaman berbeza.",
+      "observe": "Perhatikan akar terdedah dan perubahan kecerunan. Bandingkan denai berhutan dengan pemandangan terbuka di bukit.",
+      "walk": "Temui pengendali di pusat pelawat kampung, pilih laluan dan berhenti di tempat tinjau yang dibenarkan sebelum pulang bersama.",
+      "photo": "Dari tempat stabil, rakam lembah dan pelantar berpenanda. Beri laluan kepada pendaki dan jauhi lintasan sungai ketika merakam.",
+      "question": "Bagaimanakah kumpulan dengan pelbagai kemampuan memilih denai?",
+      "answer": "Tanya kecerunan, lintasan dan titik berpatah balik, kemudian pilih berdasarkan peserta paling kurang berpengalaman."
+    },
+    "zh": {
+      "background": "这条位于 Kampung Sinalapak 的线路发展自村里的生态旅游项目。前段走森林，登高后则能看到开阔的河谷。",
+      "observe": "在林中留意裸露树根和坡度变化，上到视野打开的位置后，再对比山下被树荫包围的路段。",
+      "walk": "在村里的游客中心与运营方会合、选线，按指引到开放的观景点停留，再全队一起返回。",
+      "photo": "在稳固的观景位置把河谷和带地名的观景台同框。让开徒步通道，避开渡溪点。",
+      "question": "同行者体力不同，怎么选线路？",
+      "answer": "问清坡度、渡溪次数和可折返点，按队伍里经验最少的人选线。"
+    }
+  },
+  "atkinson-clock-tower": {
+    "en": {
+      "background": "Built in 1905 to commemorate Jesselton district officer Francis George Atkinson, the timber tower recalls the early settlement above today’s city centre.",
+      "observe": "From the square, compare the slender tower with the steep slope behind it. Look for the clock faces and the exposed timber frame.",
+      "walk": "Walk from Gaya Street to the approach on Jalan Bukit Bendera, enter the clock tower square and read the trail notices before continuing up Signal Hill.",
+      "photo": "From the square, leave space around the top of the tower. Step to one side to separate the timber frame from the tree canopy.",
+      "question": "Does visiting the clock tower include access to the Signal Hill viewpoint?",
+      "answer": "Treat the square as a visit in its own right. Continue uphill only on the sections marked open at the trail entrance."
+    },
+    "ms": {
+      "background": "Dibina pada 1905 untuk memperingati pegawai daerah Jesselton, Francis George Atkinson, menara kayu ini mengingatkan pengunjung kepada petempatan awal di atas pusat bandar hari ini.",
+      "observe": "Dari dataran, bandingkan menara ramping dengan cerun di belakang. Perhatikan muka jam dan rangka kayu yang kelihatan.",
+      "walk": "Berjalan dari Jalan Gaya ke laluan Jalan Bukit Bendera, masuk ke dataran menara dan baca notis denai sebelum naik ke Bukit Bendera.",
+      "photo": "Dari dataran, tinggalkan ruang di atas menara. Beralih sedikit supaya rangka kayu terpisah daripada latar kanopi.",
+      "question": "Adakah lawatan menara termasuk akses ke tempat tinjau Bukit Bendera?",
+      "answer": "Rancang dataran sebagai persinggahan tersendiri. Teruskan ke atas hanya melalui bahagian yang ditanda dibuka di pintu denai."
+    },
+    "zh": {
+      "background": "这座木质钟楼建于 1905 年，纪念哲斯顿地区官员弗朗西斯·乔治·艾京生，也保留了亚庇早期聚落的城市记忆。",
+      "observe": "从广场看纤细的钟楼如何立在山坡前，找钟面和外露的木构架。",
+      "walk": "从加雅街步行到 Jalan Bukit Bendera 的入口，上钟楼广场，先读步道告示，再决定是否继续往信号山走。",
+      "photo": "从广场取钟楼全景，把塔顶上方留出来，略向侧边移动，可让构架从树冠背景中显出来。",
+      "question": "看完钟楼可以直接去信号山观景台吗？",
+      "answer": "钟楼广场本身就是独立一站。向上游览请以步道入口标出的开放路段为准。"
+    }
+  }
+}

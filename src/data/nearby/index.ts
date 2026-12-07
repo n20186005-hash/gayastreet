@@ -12,6 +12,9 @@ export interface NearbyPlace {
   group: NearbyGroup;
   address: string;
   operator?: string;
+  operatorSource?: string;
+  mapQuery?: string;
+  gallery?: { image: string; source: string; alt: Record<NearbyLocale, string> }[];
   source: string;
   visitorSource?: string;
   image?: string;
@@ -22,10 +25,10 @@ export interface NearbyPlace {
 
 export const nearbyPlaces: NearbyPlace[] = places as NearbyPlace[];
 
-export function nearbyMap(name: string, address: string) {
+export function nearbyMap(name: string, address: string, query?: string) {
   const location = address.toLowerCase().startsWith(name.toLowerCase()) ? address : `${name}, ${address}`;
   return 'https://www.google.com/maps/search/?' + new URLSearchParams({
     api: '1',
-    query: `${location}, Sabah, Malaysia`,
+    query: `${query ?? location}, Sabah, Malaysia`,
   });
 }

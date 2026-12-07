@@ -22,7 +22,10 @@
         "route": "从临街的蔬果摊走向海鲜区，比较鲜鱼鲜虾和当地人带回家烹煮的干海产与香料。",
         "tips": "想看生鲜和蔬果，可在午饭前到访。拍摊位特写先询问，湿滑通道要给搬货的人留出空间。"
       }
-    }
+    },
+    "operator": "Dewan Bandaraya Kota Kinabalu (DBKK)",
+    "operatorSource": "https://dbkk.sabah.gov.my/news/964",
+    "mapQuery": "Pasar Besar Kota Kinabalu, Jalan Tun Fuad Stephens"
   },
   {
     "slug": "handicraft-market",
@@ -47,7 +50,10 @@
         "route": "先逛印花纱笼摊，再进有顶棚的摊区看串珠和编织品。",
         "tips": "议价前先问材质和产地。顺着海滨继续逛之前，可拍下入口，方便回头寻找。"
       }
-    }
+    },
+    "operator": "Dewan Bandaraya Kota Kinabalu (DBKK) · Bahagian Pengurusan Pasar",
+    "operatorSource": "https://dbkk.sabah.gov.my/news/928",
+    "mapQuery": "Pasar Kraftangan Anjung Kinabalu, Jalan Tun Fuad Stephens, Kota Kinabalu"
   },
   {
     "slug": "jesselton-point-waterfront",
@@ -74,7 +80,8 @@
       }
     },
     "operator": "Suria Bumiria Sdn. Bhd.",
-    "visitorSource": "https://www.jesseltonpoint.com.my/"
+    "visitorSource": "https://www.jesseltonpoint.com.my/",
+    "mapQuery": "Jesselton Point Waterfront, Jalan Haji Saman, Kota Kinabalu"
   },
   {
     "slug": "kk-esplanade",
@@ -100,7 +107,19 @@
         "route": "从 Wisma Merdeka 附近的海豚雕塑出发，沿海滨走到观景台。这里视野开阔，适合作为市场和码头之间的短暂停留点。",
         "tips": "从观景台拍广角，把离岸岛屿纳入画面。步行串游时，可提前找一处沿路躲雨的地方。"
       }
-    }
+    },
+    "mapQuery": "KK Esplanade, Jalan Tun Fuad Stephens, Kota Kinabalu",
+    "gallery": [
+      {
+        "image": "/nearby/kk-esplanade-detail.webp",
+        "source": "https://sabahtourism.com/destination/kk-esplanade/",
+        "alt": {
+          "en": "The marlin sculpture on the Kota Kinabalu esplanade at dusk",
+          "ms": "Arca ikan marlin di Esplanad Kota Kinabalu pada waktu senja",
+          "zh": "傍晚时分亚庇海滨步道上的马林鱼雕塑"
+        }
+      }
+    ]
   },
   {
     "slug": "the-waterfront",
@@ -125,7 +144,8 @@
         "route": "先沿餐厅街比较菜单，再选一张能看到傍晚天空的桌子。这里适合把海边散步和晚餐排在一起。",
         "tips": "订位时问清厨房营业时间和户外座位情况。入座前可在公共步道拍一张开阔海景。"
       }
-    }
+    },
+    "mapQuery": "Anjung Samudera The Waterfront, Jalan Tun Fuad Stephens, Kota Kinabalu"
   },
   {
     "slug": "kota-kinabalu-wetlands",
@@ -152,7 +172,8 @@
         "tips": "可以自行走栈道。想参加导览或安排团体活动，提前联系中心。带望远镜观鸟，或站在栈道上拍红树林根系。"
       }
     },
-    "visitorSource": "https://www.sabahwetlands.org/kkw/contact-2"
+    "visitorSource": "https://www.sabahwetlands.org/kkw/contact-2",
+    "mapQuery": "Kota Kinabalu Wetland Centre, Jalan Bukit Bendera Upper, Likas"
   },
   {
     "slug": "city-mosque",
@@ -178,7 +199,8 @@
         "route": "先找游客登记处，再到泻湖公共区域找角度，同时欣赏白色立面和水中倒影。寺院坐落在里卡士湾。",
         "tips": "入内前向工作人员确认着装和可参观范围。沙巴旅游局列明周五暂停观光，参观费为 RM5，出发前可查当日说明。"
       }
-    }
+    },
+    "mapQuery": "Masjid Bandaraya Kota Kinabalu, Jalan Pasir, Teluk Likas"
   },
   {
     "slug": "sabah-state-mosque",
@@ -203,7 +225,10 @@
         "route": "走向游客入口前，先看主穹顶的金色装饰。只看外观的话，穹顶和宣礼塔就是主要看点。",
         "tips": "避开祈祷时段，提前确认访客开放时间。按礼拜场所要求着装，拍室内照片前先征得同意。"
       }
-    }
+    },
+    "operator": "Jabatan Hal Ehwal Agama Islam Negeri Sabah (JHEAINS)",
+    "operatorSource": "https://jheains.sabah.gov.my/bahagian-pentadbiran-masjid-wilayah-daerah",
+    "mapQuery": "Masjid Negeri Sabah, Jalan Tunku Abdul Rahman, Sembulan, Kota Kinabalu"
   },
   {
     "slug": "sabah-state-museum-heritage-village",
@@ -230,7 +255,18 @@
         "tips": "户外区若开放，预留一段时间看民居。走指定台阶，从步道先拍下整栋建筑，再走近看细节。"
       }
     },
-    "visitorSource": "https://museum.sabah.gov.my/guided-tour-form"
+    "visitorSource": "https://museum.sabah.gov.my/guided-tour-form",
+    "gallery": [
+      {
+        "image": "/nearby/sabah-state-museum-heritage-village-detail.webp",
+        "source": "https://sabahtourism.com/destination/sabah-state-museum-heritage-village/",
+        "alt": {
+          "en": "Exterior of the Sabah State Museum main building",
+          "ms": "Bahagian luar bangunan utama Muzium Negeri Sabah",
+          "zh": "沙巴州立博物馆主馆外观"
+        }
+      }
+    ]
   },
   {
     "slug": "sabah-art-gallery",
@@ -282,7 +318,18 @@
         "route": "穿过拱门走到石碑前，读一读 1976 年 6 月 6 日空难中 11 位遇难者的名字。纪念碑位于森布兰的空难现场。",
         "tips": "在纪念场所放轻声量，并确认展厅当天是否开放。从入口取广角，可以把拱门与纪念碑同时拍入画面。"
       }
-    }
+    },
+    "gallery": [
+      {
+        "image": "/nearby/double-six-monument-detail.webp",
+        "source": "https://sabahtourism.com/destination/double-six-monument/",
+        "alt": {
+          "en": "An inscription at the Double Six memorial",
+          "ms": "Inskripsi di tugu Double Six",
+          "zh": "双六空难纪念碑近处的铭牌"
+        }
+      }
+    ]
   },
   {
     "slug": "tanjung-aru-beach",
@@ -307,7 +354,9 @@
         "route": "沿着木麻黄树旁的沙滩走到面向西方的开阔处。趁天亮先散步，再选个地方等天色转暗。",
         "tips": "从干沙上拍广角，给放风筝的人留出空间。打车回城可提前选好上车点，避开日落后集中离场的人流。"
       }
-    }
+    },
+    "operator": "Dewan Bandaraya Kota Kinabalu (DBKK)",
+    "operatorSource": "https://www.malaymail.com/news/malaysia/2024/05/10/company-in-sabah-doubles-tanjung-aru-beach-cleaning-effort-following-viral-posting/133626"
   },
   {
     "slug": "aquarium-marine-museum",
@@ -333,7 +382,19 @@
         "route": "从深海场景展区开始，接着看婆罗洲海洋研究展，最后到水族箱观察展出的动物。展板可以对照各物种的栖息环境。",
         "tips": "在校园里定位海洋研究所下车。沙巴旅游局列明场馆午间休息，周一与公共假日关闭。拍水族箱前先询问闪光灯规定。"
       }
-    }
+    },
+    "mapQuery": "Aquarium and Marine Museum, Institut Marin Borneo, Universiti Malaysia Sabah",
+    "gallery": [
+      {
+        "image": "/nearby/aquarium-marine-museum-detail.webp",
+        "source": "https://sabahtourism.com/destination/aquarium-marine-museum/",
+        "alt": {
+          "en": "Visitors at the UMS aquarium tanks",
+          "ms": "Pelawat di tangki akuarium UMS",
+          "zh": "游客在沙巴大学水族馆观赏展缸"
+        }
+      }
+    ]
   },
   {
     "slug": "menara-tun-mustapha",
@@ -438,7 +499,18 @@
         "tips": "确认船家的出发柜台、末班回程船和套餐包含项。哲斯顿码头升级期间客运业务迁往 South Jetty，订船时请确认实际上船的位置。"
       }
     },
-    "visitorSource": "https://www.jesseltonpoint.com.my/"
+    "visitorSource": "https://www.jesseltonpoint.com.my/",
+    "gallery": [
+      {
+        "image": "/nearby/mari-mari-sepanggar-island-detail.webp",
+        "source": "https://sabahtourism.com/destination/mari-mari-sepanggar-island/",
+        "alt": {
+          "en": "Kayaks on the beach at Mari Mari Sepanggar Island",
+          "ms": "Kayak di pantai Mari Mari Pulau Sepanggar",
+          "zh": "Sepanggar 岛 Mari Mari 海滩上的皮划艇"
+        }
+      }
+    ]
   },
   {
     "slug": "aquascape-center-kk",
@@ -646,7 +718,9 @@
         "route": "先找 Sosopon 河与 Moyog 河的汇合处，再从开放的河边凉亭或允许停留的桥上位置看河谷。",
         "tips": "付费前确认当天开放的河边活动。遵守当地 Tagal 管理规则，喂鱼只用园方许可的饲料。"
       }
-    }
+    },
+    "operator": "Pelancongan Komuniti Tolungan Riverside",
+    "operatorSource": "https://www.sinarharian.com.my/ampArticle/730556"
   },
   {
     "slug": "kamagi-riverside-retreat-recreation",
@@ -723,7 +797,8 @@
         "route": "从镇区一侧走上吊桥，朝下游看看附近的低桥。这座吊桥也出现在一首广为流传的卡达山杜顺歌曲里。",
         "tips": "在桥的两端停下拍照，给过桥的人让路。沿标示的人行路线走，水位高时遵守封闭告示。"
       }
-    }
+    },
+    "mapQuery": "Jambatan Gantung Tamparuli, Pekan Tamparuli, Tuaran"
   },
   {
     "slug": "rasa-ria-reserve",
@@ -802,7 +877,8 @@
         "route": "从游客中心出发，进森林前先和运营方确认路线长度。沿途有树根和不平路面，部分路线需要渡溪。",
         "tips": "预先安排往返交通，按队里经验最少的人选择路线。拍森林时停在平稳地面，避开渡溪点。"
       }
-    }
+    },
+    "mapQuery": "Mara Kara Hill Eco Tourism, Kampung Sinalapak, Tamparuli"
   },
   {
     "slug": "atkinson-clock-tower",
