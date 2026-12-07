@@ -1,4 +1,7 @@
 ---
+import MarketVisitorInfo from "./MarketVisitorInfo.astro";
+import { nearbyMap } from "../data/nearby";
+import NearbyLink from "./NearbyLink.astro";
 import type { Translation } from '../i18n/translations';
 import type { Guide } from '../data/guides';
 import { guides, guideSlugs } from '../data/guides';
@@ -14,6 +17,9 @@ interface Props {
 }
 
 const { t, lang, guide } = Astro.props;
+const night = guide.slug === 'night-market';
+const marketMap = night ? nearbyMap('Api Api Night Food Market', 'Jalan Gaya, Kota Kinabalu') : place.hasMap;
+const marketEmbed = night ? `https://maps.google.com/maps?q=${encodeURIComponent('Api Api Night Food Market, Jalan Gaya, Kota Kinabalu')}&output=embed` : place.mapEmbed;
 const home = `/${lang}/`;
 const otherGuides = guideSlugs
   .filter((slug) => slug !== guide.slug)
@@ -37,6 +43,8 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <p class="hero-lede">{guide.hero.lede}</p>
     </div>
   </section>
+
+  <MarketVisitorInfo lang={lang} slug={guide.slug} />
 
   <MarketChecks lang={lang} />
 
@@ -63,7 +71,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <div class="section-kicker light"><span>{pad(guide.sections.length + 2)}</span><span>{t.guides.eyebrow}</span></div>
       <h2>{t.guides.heading[0]}<br /><i>{t.guides.heading[1]}</i></h2>
       <div class="nearby-grid">
-        {otherGuides.map((g) => (
+        <NearbyLink lang={lang} />{otherGuides.map((g) => (
           <a href={`/${lang}/${g.slug}/`}><span>{g.card.label}</span><strong>{g.card.note}</strong></a>
         ))}
         <a href={home}><span>{t.guide.crumbHome}</span><strong>{t.intro.heading[0]}</strong></a>
@@ -76,9 +84,9 @@ const pad = (n: number) => String(n).padStart(2, '0');
       <div class="section-kicker"><span>{pad(guide.sections.length + 3)}</span><span>{t.map.eyebrow}</span></div>
       <h2>{t.map.heading[0]}<br /><i>{t.map.heading[1]}</i></h2>
       <p>{t.map.body}</p>
-      <a class="button button-ink" href={place.hasMap} target="_blank" rel="noreferrer">{t.map.cta}</a>
+      <a class="button button-ink" href={marketMap} target="_blank" rel="noreferrer">{t.map.cta}</a>
     </div>
-    <div class="map-frame"><iframe src={place.mapEmbed} title="Gaya Street Kota Kinabalu map" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="map-frame"><iframe src={marketEmbed} title={guide.card.label} loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
   </section>
 
   <section class="faq-section wrap" id="faq">

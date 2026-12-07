@@ -1,0 +1,830 @@
+[
+  {
+    "slug": "kota-kinabalu-central-market",
+    "group": "city",
+    "address": "Jalan Tun Fuad Stephens, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/kota-kinabalu-central-market-2/",
+    "image": "/nearby/kota-kinabalu-central-market.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Kota Kinabalu Central Market",
+        "route": "Start at the street-side produce stalls and work towards the seafood section. Compare fresh fish and prawns with the dried seafood and spices sold for cooking at home.",
+        "tips": "Go before lunch for a produce-focused visit. Ask before taking close-up photos and keep the wet aisles clear when people are carrying stock."
+      },
+      "ms": {
+        "name": "Pasar Besar Kota Kinabalu",
+        "route": "Mulakan di gerai hasil tani di tepi jalan dan terus ke bahagian makanan laut. Bandingkan ikan dan udang segar dengan makanan laut kering serta rempah untuk dimasak di rumah.",
+        "tips": "Datang sebelum makan tengah hari untuk melihat hasil tani. Minta izin sebelum mengambil gambar dekat dan beri laluan kepada pembawa stok di lorong basah."
+      },
+      "zh": {
+        "name": "亚庇中央市场",
+        "route": "从临街的蔬果摊走向海鲜区，比较鲜鱼鲜虾和当地人带回家烹煮的干海产与香料。",
+        "tips": "想看生鲜和蔬果，可在午饭前到访。拍摊位特写先询问，湿滑通道要给搬货的人留出空间。"
+      }
+    }
+  },
+  {
+    "slug": "handicraft-market",
+    "group": "city",
+    "address": "Jalan Tun Fuad Stephens, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/handicraft-market/",
+    "image": "/nearby/handicraft-market.webp",
+    "photoCredit": "Daniel Azlan / Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Anjung Kinabalu Handicraft Market",
+        "route": "Browse the sarongs first to get a feel for the range of prints, then look for beadwork and woven crafts in the covered stalls.",
+        "tips": "Ask about the material and where an item was made before bargaining. A quick photo of the entrance helps you find the market again if you continue along the waterfront."
+      },
+      "ms": {
+        "name": "Pasar Kraftangan Anjung Kinabalu",
+        "route": "Lihat corak sarung dahulu, kemudian cari hasil manik dan anyaman di gerai berbumbung.",
+        "tips": "Tanya jenis bahan dan tempat barang itu dibuat sebelum menawar. Ambil gambar pintu masuk jika mahu mencarinya semula selepas berjalan di tepi laut."
+      },
+      "zh": {
+        "name": "Anjung Kinabalu 手工艺市场",
+        "route": "先逛印花纱笼摊，再进有顶棚的摊区看串珠和编织品。",
+        "tips": "议价前先问材质和产地。顺着海滨继续逛之前，可拍下入口，方便回头寻找。"
+      }
+    }
+  },
+  {
+    "slug": "jesselton-point-waterfront",
+    "group": "city",
+    "address": "Jalan Haji Saman, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/jesselton-point-waterfront/",
+    "image": "/nearby/jesselton-point-waterfront.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Jesselton Point Waterfront",
+        "route": "Jesselton Point is the historic ferry terminal on the northern edge of the city centre. For a waterfront walk, check which sections around the original site are open during upgrading works.",
+        "tips": "For boat departures, use the temporary terminal at South Jetty, Kota Kinabalu Port. Confirm your counter, landing point and return pickup with the operator."
+      },
+      "ms": {
+        "name": "Jesselton Point Waterfront",
+        "route": "Jesselton Point ialah terminal feri bersejarah di utara pusat bandar. Untuk bersiar di tepi laut, semak kawasan yang dibuka di sekitar tapak asal semasa kerja naik taraf.",
+        "tips": "Untuk berlepas dengan bot, gunakan terminal sementara di Jeti Selatan, Pelabuhan Kota Kinabalu. Pastikan kaunter, tempat turun dan tempat jemputan pulang dengan pengendali."
+      },
+      "zh": {
+        "name": "哲斯顿码头",
+        "route": "哲斯顿码头是亚庇市中心北端的老渡轮码头。想沿海滨散步，先确认码头升级期间旧址周边哪些区域可进。",
+        "tips": "坐船请前往亚庇港 South Jetty 临时客运码头，在出发前向船家确认柜台、登岛地点和回程接船点。"
+      }
+    },
+    "operator": "Suria Bumiria Sdn. Bhd.",
+    "visitorSource": "https://www.jesseltonpoint.com.my/"
+  },
+  {
+    "slug": "kk-esplanade",
+    "group": "city",
+    "address": "Jalan Tun Fuad Stephens, Kota Kinabalu",
+    "operator": "Dewan Bandaraya Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/kk-esplanade/",
+    "image": "/nearby/kk-esplanade.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "KK Esplanade",
+        "route": "Find the dolphin sculpture near Wisma Merdeka and follow the promenade to the viewing platform. The open view across the water makes this a short stop between the market and the terminal.",
+        "tips": "For a wide photo, use the platform and include the offshore islands in the frame. Build in a rain break nearby if you are walking between stops."
+      },
+      "ms": {
+        "name": "Esplanad Kota Kinabalu",
+        "route": "Cari arca lumba-lumba berhampiran Wisma Merdeka dan ikut laluan tepi laut ke pelantar tinjau. Pemandangan laut terbuka menjadikannya persinggahan ringkas antara pasar dengan terminal.",
+        "tips": "Ambil foto sudut luas dari pelantar dengan memasukkan pulau di luar pesisir. Jika berjalan antara tempat, kenal pasti tempat berteduh daripada hujan."
+      },
+      "zh": {
+        "name": "亚庇海滨步道",
+        "route": "从 Wisma Merdeka 附近的海豚雕塑出发，沿海滨走到观景台。这里视野开阔，适合作为市场和码头之间的短暂停留点。",
+        "tips": "从观景台拍广角，把离岸岛屿纳入画面。步行串游时，可提前找一处沿路躲雨的地方。"
+      }
+    }
+  },
+  {
+    "slug": "the-waterfront",
+    "group": "city",
+    "address": "The Waterfront, Jalan Tun Fuad Stephens, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/the-waterfront/",
+    "image": "/nearby/the-waterfront.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "The Waterfront Kota Kinabalu",
+        "route": "Walk along the dining strip first to compare menus, then choose a table with a clear view of the evening sky. This stretch is geared towards dining by the water.",
+        "tips": "Ask the restaurant about its kitchen hours and outdoor seating. Photograph across the water from the public walkway before settling in for dinner."
+      },
+      "ms": {
+        "name": "Pusat Makan The Waterfront Kota Kinabalu",
+        "route": "Susuri deretan kedai makan untuk membandingkan menu, kemudian pilih meja dengan pemandangan langit petang. Kawasan ini sesuai untuk makan di tepi laut.",
+        "tips": "Tanya waktu dapur dan ketersediaan tempat duduk luar. Ambil gambar laut dari laluan awam sebelum makan malam."
+      },
+      "zh": {
+        "name": "亚庇 The Waterfront 海滨餐饮区",
+        "route": "先沿餐厅街比较菜单，再选一张能看到傍晚天空的桌子。这里适合把海边散步和晚餐排在一起。",
+        "tips": "订位时问清厨房营业时间和户外座位情况。入座前可在公共步道拍一张开阔海景。"
+      }
+    }
+  },
+  {
+    "slug": "kota-kinabalu-wetlands",
+    "group": "urban",
+    "address": "Jalan Bukit Bendera Upper, Likas, Kota Kinabalu",
+    "operator": "Sabah Wetlands Conservation Society",
+    "source": "https://sabahtourism.com/destination/kota-kinabalu-wetlands/",
+    "image": "/nearby/kota-kinabalu-wetlands.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Kota Kinabalu Wetlands",
+        "route": "Follow the approximately 1.5 km boardwalk through mangroves. Pause above exposed mud to look for fiddler crabs and scan the canopy for birds before continuing.",
+        "tips": "A self-guided walk is an option. Contact the centre ahead for a guided visit or a group session. Bring binoculars or frame the mangrove roots from the boardwalk."
+      },
+      "ms": {
+        "name": "Tanah Bencah Kota Kinabalu",
+        "route": "Ikut laluan papan kira-kira 1.5 km melalui bakau. Berhenti di atas lumpur yang terdedah untuk melihat ketam biola dan perhatikan burung di kanopi.",
+        "tips": "Anda boleh meneroka sendiri. Hubungi pusat terlebih dahulu untuk lawatan berpandu atau berkumpulan. Bawa teropong atau rakam akar bakau dari laluan papan."
+      },
+      "zh": {
+        "name": "亚庇湿地中心",
+        "route": "沿约 1.5 公里的木栈道进入红树林。在泥滩露出的地方找招潮蟹，再抬头观察树冠里的鸟。",
+        "tips": "可以自行走栈道。想参加导览或安排团体活动，提前联系中心。带望远镜观鸟，或站在栈道上拍红树林根系。"
+      }
+    },
+    "visitorSource": "https://www.sabahwetlands.org/kkw/contact-2"
+  },
+  {
+    "slug": "city-mosque",
+    "group": "urban",
+    "address": "Jalan Pasir, Teluk Likas, Kota Kinabalu",
+    "operator": "Kota Kinabalu City Mosque Tourism Management",
+    "source": "https://sabahtourism.com/destination/city-mosque/",
+    "image": "/nearby/city-mosque.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Kota Kinabalu City Mosque",
+        "route": "Start near the visitor registration point, then look for a public angle on the lagoon where you can see the white façade and its reflection. The mosque stands on Likas Bay.",
+        "tips": "Ask staff about permissible areas and dress before entering. The tourism board lists Friday closure for sightseeing and RM5 admission. Check current visitor instructions before setting out."
+      },
+      "ms": {
+        "name": "Masjid Bandaraya Kota Kinabalu",
+        "route": "Mulakan berhampiran kaunter pendaftaran dan cari sudut awam di lagun untuk melihat fasad putih serta pantulannya. Masjid ini terletak di Teluk Likas.",
+        "tips": "Tanya petugas tentang kawasan yang dibenarkan dan pakaian sebelum masuk. Lembaga Pelancongan Sabah menyenaraikan penutupan lawatan pada Jumaat dan bayaran masuk RM5. Semak arahan terkini sebelum bertolak."
+      },
+      "zh": {
+        "name": "亚庇市立清真寺（水上清真寺）",
+        "route": "先找游客登记处，再到泻湖公共区域找角度，同时欣赏白色立面和水中倒影。寺院坐落在里卡士湾。",
+        "tips": "入内前向工作人员确认着装和可参观范围。沙巴旅游局列明周五暂停观光，参观费为 RM5，出发前可查当日说明。"
+      }
+    }
+  },
+  {
+    "slug": "sabah-state-mosque",
+    "group": "urban",
+    "address": "Jalan Tunku Abdul Rahman, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/sabah-state-mosque/",
+    "image": "/nearby/sabah-state-mosque.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Sabah State Mosque",
+        "route": "Look for the gold detailing on the main dome before approaching the visitor entrance. The dome and minaret are the focus of an exterior visit.",
+        "tips": "Schedule around prayer times and check the visitor window. Wear clothing suitable for an active place of worship and ask before photographing interiors."
+      },
+      "ms": {
+        "name": "Masjid Negeri Sabah",
+        "route": "Perhatikan hiasan keemasan pada kubah utama sebelum menuju ke pintu pelawat. Kubah dan menara menjadi tumpuan lawatan luar.",
+        "tips": "Atur lawatan mengikut waktu solat dan semak slot pelawat. Pakai pakaian yang sesuai untuk tempat ibadat dan minta izin sebelum mengambil gambar di dalam."
+      },
+      "zh": {
+        "name": "沙巴州立清真寺",
+        "route": "走向游客入口前，先看主穹顶的金色装饰。只看外观的话，穹顶和宣礼塔就是主要看点。",
+        "tips": "避开祈祷时段，提前确认访客开放时间。按礼拜场所要求着装，拍室内照片前先征得同意。"
+      }
+    }
+  },
+  {
+    "slug": "sabah-state-museum-heritage-village",
+    "group": "urban",
+    "address": "Jalan Muzium, Kota Kinabalu",
+    "operator": "Jabatan Muzium Sabah",
+    "source": "https://sabahtourism.com/destination/sabah-state-museum-heritage-village/",
+    "image": "/nearby/sabah-state-museum-heritage-village.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Sabah State Museum and Heritage Village",
+        "route": "Start with the traditional houses in the Heritage Village. The museum lists its main building as temporarily closed. Check whether the railway gallery is open before adding it to your visit.",
+        "tips": "Allow time for the outdoor section if it is open. At traditional houses, use designated steps and frame the full building from the path before moving closer."
+      },
+      "ms": {
+        "name": "Muzium Negeri Sabah dan Kampung Warisan",
+        "route": "Mulakan di rumah tradisional Kampung Warisan. Muzium menyenaraikan bangunan utama sebagai ditutup sementara. Semak sama ada Galeri Keretapi dibuka sebelum memasukkannya dalam lawatan.",
+        "tips": "Peruntukkan masa untuk bahagian luar jika dibuka. Gunakan tangga yang dibenarkan dan ambil gambar keseluruhan rumah dari laluan sebelum mendekat."
+      },
+      "zh": {
+        "name": "沙巴州立博物馆与文化村",
+        "route": "先逛文化村的传统民居。馆方把主馆列为暂时关闭，若想同游铁路展馆，先确认当天是否开放。",
+        "tips": "户外区若开放，预留一段时间看民居。走指定台阶，从步道先拍下整栋建筑，再走近看细节。"
+      }
+    },
+    "visitorSource": "https://museum.sabah.gov.my/guided-tour-form"
+  },
+  {
+    "slug": "sabah-art-gallery",
+    "group": "urban",
+    "address": "Jalan Shantung, Luyang, Kota Kinabalu",
+    "operator": "Sabah Art Gallery",
+    "source": "https://sabahtourism.com/destination/sabah-art-gallery/",
+    "image": "/nearby/sabah-art-gallery.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Sabah Art Gallery",
+        "route": "Start outside with the basket-shaped building and the panels inspired by Sabah’s indigenous designs, then check the current painting, carving or sculpture exhibitions inside.",
+        "tips": "The programme rotates, so check the exhibition calendar if you are visiting for a particular artist. Photograph the full façade outdoors and ask about indoor photography."
+      },
+      "ms": {
+        "name": "Balai Seni Lukis Sabah",
+        "route": "Mulakan di luar dengan bangunan berbentuk bakul dan panel bermotif masyarakat peribumi Sabah. Kemudian lihat pameran lukisan, ukiran atau arca semasa di dalam.",
+        "tips": "Program bertukar, jadi semak takwim jika datang untuk artis tertentu. Rakam seluruh fasad dari luar dan tanya tentang kebenaran mengambil gambar di dalam."
+      },
+      "zh": {
+        "name": "沙巴美术馆",
+        "route": "先从外面看篮形建筑和取材于沙巴原住民图案的饰板，再进去看当期绘画、雕刻或雕塑展。",
+        "tips": "展览会轮换，想看特定艺术家的作品须先查展讯。可在室外拍全景，进展厅后先确认摄影规则。"
+      }
+    }
+  },
+  {
+    "slug": "double-six-monument",
+    "group": "urban",
+    "address": "Sembulan, Kota Kinabalu",
+    "operator": "Dewan Bandaraya Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/double-six-monument/",
+    "image": "/nearby/double-six-monument.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Double Six Monument and Gallery",
+        "route": "Walk through the arch to the stone obelisk and read the names of the eleven people killed in the crash of 6 June 1976. The monument marks the crash site in Sembulan.",
+        "tips": "Allow a quiet stop for the memorial and check whether the exhibition hall is open. A wide view from the entrance shows how the arch sits in relation to the obelisk."
+      },
+      "ms": {
+        "name": "Monumen dan Galeri Double Six",
+        "route": "Masuk melalui gerbang ke tugu batu dan baca nama sebelas mangsa nahas 6 Jun 1976. Tugu ini menandakan lokasi nahas di Sembulan.",
+        "tips": "Luangkan masa untuk mengenang mangsa dan semak sama ada dewan pameran dibuka. Pandangan luas dari pintu masuk menunjukkan kedudukan gerbang dan tugu."
+      },
+      "zh": {
+        "name": "双六纪念碑与展馆",
+        "route": "穿过拱门走到石碑前，读一读 1976 年 6 月 6 日空难中 11 位遇难者的名字。纪念碑位于森布兰的空难现场。",
+        "tips": "在纪念场所放轻声量，并确认展厅当天是否开放。从入口取广角，可以把拱门与纪念碑同时拍入画面。"
+      }
+    }
+  },
+  {
+    "slug": "tanjung-aru-beach",
+    "group": "urban",
+    "address": "Jalan Tanjung Aru, Kota Kinabalu",
+    "source": "https://sabahtourism.com/destination/tanjung-aru-beach/",
+    "image": "/nearby/tanjung-aru-beach.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Tanjung Aru Beach",
+        "route": "Follow the sandy foreshore past the casuarina trees for a clear view west. Walk the beach while there is daylight and choose a spot for sunset before the sky changes colour.",
+        "tips": "Take a wide photo from the dry sand and leave space around kite flyers. If you are taking a ride back, choose the pickup point before the post-sunset rush."
+      },
+      "ms": {
+        "name": "Pantai Tanjung Aru",
+        "route": "Susuri pesisir berpasir melepasi pokok aru untuk pandangan terbuka ke barat. Berjalan ketika masih cerah dan pilih tempat menjelang matahari terbenam.",
+        "tips": "Ambil foto luas dari pasir kering dan beri ruang kepada pemain layang-layang. Jika menaiki kereta sewa, tentukan tempat jemput sebelum kesesakan selepas senja."
+      },
+      "zh": {
+        "name": "丹绒亚路海滩",
+        "route": "沿着木麻黄树旁的沙滩走到面向西方的开阔处。趁天亮先散步，再选个地方等天色转暗。",
+        "tips": "从干沙上拍广角，给放风筝的人留出空间。打车回城可提前选好上车点，避开日落后集中离场的人流。"
+      }
+    }
+  },
+  {
+    "slug": "aquarium-marine-museum",
+    "group": "urban",
+    "address": "Institut Marin Borneo, Universiti Malaysia Sabah, Jalan UMS, Kota Kinabalu",
+    "operator": "Institut Marin Borneo, Universiti Malaysia Sabah",
+    "source": "https://sabahtourism.com/destination/aquarium-marine-museum/",
+    "image": "/nearby/aquarium-marine-museum.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "UMS Aquarium and Marine Museum",
+        "route": "Begin with the deep-sea diorama, move through the Borneo marine research exhibits and end at the aquarium tanks. The displays connect the animals on view with their habitats.",
+        "tips": "Use the marine institute as your campus drop-off. The museum closes during the midday break and on Mondays and public holidays according to the tourism board. Ask staff about flash photography."
+      },
+      "ms": {
+        "name": "Akuarium dan Muzium Marin UMS",
+        "route": "Mulakan di diorama laut dalam, teruskan ke pameran penyelidikan marin Borneo dan akhiri di tangki akuarium. Pameran menerangkan habitat hidupan yang dipamerkan.",
+        "tips": "Pilih institut marin sebagai tempat turun di kampus. Lembaga Pelancongan Sabah menyenaraikan waktu rehat tengah hari serta penutupan pada Isnin dan cuti umum. Tanya petugas tentang penggunaan denyar."
+      },
+      "zh": {
+        "name": "沙巴大学水族馆与海洋博物馆",
+        "route": "从深海场景展区开始，接着看婆罗洲海洋研究展，最后到水族箱观察展出的动物。展板可以对照各物种的栖息环境。",
+        "tips": "在校园里定位海洋研究所下车。沙巴旅游局列明场馆午间休息，周一与公共假日关闭。拍水族箱前先询问闪光灯规定。"
+      }
+    }
+  },
+  {
+    "slug": "menara-tun-mustapha",
+    "group": "urban",
+    "address": "Teluk Likas, Kota Kinabalu",
+    "operator": "Yayasan Sabah",
+    "source": "https://sabahtourism.com/destination/menara-tun-mustapha-sabah-foundation-building/",
+    "image": "/nearby/menara-tun-mustapha.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Menara Tun Mustapha",
+        "route": "Look up from the publicly accessible approach to see the circular glass tower and how its floors wrap around the central core. The tower houses Yayasan Sabah’s headquarters.",
+        "tips": "Plan an architectural exterior stop. Use a wide frame from the approach rather than shooting from a traffic lane. Ask separately about access to the gallery in the complex."
+      },
+      "ms": {
+        "name": "Menara Tun Mustapha",
+        "route": "Dari laluan awam, dongak untuk melihat menara kaca bulat dan susunan tingkatnya di sekeliling teras. Menara ini menempatkan ibu pejabat Yayasan Sabah.",
+        "tips": "Rancang lawatan melihat seni bina luar. Ambil foto sudut luas dari laluan masuk dan jauhi lorong trafik. Tanya secara berasingan tentang akses ke galeri di kompleks."
+      },
+      "zh": {
+        "name": "敦慕斯达法大厦",
+        "route": "在公共入口通道抬头看这座圆形玻璃塔，观察楼层围绕中央核心的布局。这里是沙巴基金会总部。",
+        "tips": "以看建筑外观为主。从安全的入口通道拍广角，避开车道。若想参观大楼内的展馆，另行询问开放情况。"
+      }
+    }
+  },
+  {
+    "slug": "petrosains-playsmart-kota-kinabalu",
+    "group": "urban",
+    "address": "Sabah State Library, Luyang, Kota Kinabalu",
+    "operator": "Petrosains",
+    "source": "https://sabahtourism.com/destination/petrosains-playsmart-kota-kinabalu/",
+    "image": "/nearby/petrosains-playsmart-kota-kinabalu.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Petrosains PlaySmart Kota Kinabalu",
+        "route": "Head to the ground floor of Sabah State Library in Luyang. Let children start with one hands-on exhibit, then look for a demonstration or a turn at the simulators.",
+        "tips": "The tourism board lists free admission and shorter weekend hours. Check the programme for demonstrations and ask before photographing other families."
+      },
+      "ms": {
+        "name": "Petrosains PlaySmart Kota Kinabalu",
+        "route": "Pergi ke tingkat bawah Perpustakaan Negeri Sabah di Luyang. Biar kanak-kanak mulakan dengan satu pameran interaktif, kemudian cari demonstrasi atau cuba simulator.",
+        "tips": "Lembaga Pelancongan Sabah menyenaraikan kemasukan percuma dan waktu hujung minggu yang lebih singkat. Semak jadual demonstrasi dan minta izin sebelum memotret keluarga lain."
+      },
+      "zh": {
+        "name": "亚庇 Petrosains PlaySmart 科学馆",
+        "route": "到 Luyang 的沙巴州立图书馆底层，让孩子先选一项动手展品，再看看是否有实验演示，或排队体验模拟器。",
+        "tips": "沙巴旅游局列明免费入场，周末开放时段较短。提前查演示安排，拍到其他家庭前先询问。"
+      }
+    }
+  },
+  {
+    "slug": "mari-mari-cultural-village",
+    "group": "urban",
+    "address": "Inanam, Kota Kinabalu",
+    "operator": "Mari Mari Cultural Village",
+    "source": "https://sabahtourism.com/destination/discover-mari-mari-cultural-village-a-journey-into-sabah-heritage/",
+    "image": "/nearby/mari-mari-cultural-village.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Mari Mari Cultural Village",
+        "route": "Follow the guide between houses to compare building layouts and household tools from different Sabah communities. Listen for how bamboo is used in cooking and ask which demonstrations are included in your visit.",
+        "tips": "Book a tour time and arrange the return ride to town. Ask the guide where photography is welcome before pointing a camera at a demonstration or performer."
+      },
+      "ms": {
+        "name": "Kampung Budaya Mari Mari",
+        "route": "Ikut pemandu antara rumah untuk membandingkan susun atur dan peralatan rumah masyarakat Sabah. Perhatikan cara buluh digunakan untuk memasak dan tanya demonstrasi yang termasuk dalam lawatan.",
+        "tips": "Tempah waktu lawatan dan atur perjalanan pulang ke bandar. Tanya pemandu di mana anda boleh mengambil gambar sebelum merakam demonstrasi atau persembahan."
+      },
+      "zh": {
+        "name": "马里马里文化村",
+        "route": "跟导游走访不同沙巴族群的传统房屋，比较建筑布局和家用器具。留意竹筒的烹饪用途，并问清本场导览包括哪些演示。",
+        "tips": "先预约导览并安排回市区的车。拍摄演示或表演者前，先问导游哪里可以拍照。"
+      }
+    }
+  },
+  {
+    "slug": "mari-mari-sepanggar-island",
+    "group": "boat",
+    "address": "Pulau Sepanggar, Sabah",
+    "operator": "Traverse Tours Sdn Bhd",
+    "source": "https://sabahtourism.com/destination/mari-mari-sepanggar-island/",
+    "image": "/nearby/mari-mari-sepanggar-island.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Mari Mari Sepanggar Island",
+        "route": "Arrange a landing at the Mari Mari beach on Sepanggar Island. Walk the shore before deciding whether to join a booked kayaking or diving activity.",
+        "tips": "Confirm your operator’s departure counter, last return boat and inclusions. The Jesselton Point ferry operation has moved to South Jetty during terminal works, so check where your boat actually boards."
+      },
+      "ms": {
+        "name": "Mari Mari Pulau Sepanggar",
+        "route": "Atur pendaratan di pantai Mari Mari di Pulau Sepanggar. Berjalan di pesisir sebelum memilih aktiviti berkayak atau menyelam yang ditempah.",
+        "tips": "Pastikan kaunter, bot pulang terakhir dan aktiviti yang termasuk. Operasi feri Jesselton Point berpindah ke Jeti Selatan semasa kerja naik taraf, jadi semak tempat sebenar menaiki bot."
+      },
+      "zh": {
+        "name": "Sepanggar 岛 Mari Mari 海滩",
+        "route": "确认船在 Sepanggar 岛的 Mari Mari 海滩靠岸。上岛后先沿沙滩走走，再决定是否参加预订的皮划艇或潜水活动。",
+        "tips": "确认船家的出发柜台、末班回程船和套餐包含项。哲斯顿码头升级期间客运业务迁往 South Jetty，订船时请确认实际上船的位置。"
+      }
+    },
+    "visitorSource": "https://www.jesseltonpoint.com.my/"
+  },
+  {
+    "slug": "aquascape-center-kk",
+    "group": "urban",
+    "address": "Aquascape Center KK, Kota Kinabalu",
+    "operator": "Aquascape Center KK",
+    "source": "https://sabahtourism.com/destination/aquascape-center-kk/",
+    "image": "/nearby/aquascape-center-kk.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Aquascape Center KK",
+        "route": "Start with the tropical freshwater displays, then look for the aquaponics area to see how fish and plants can share a growing system.",
+        "tips": "Reserve fish-swimming sessions in advance if offered. Ask staff about feeding and photograph the tanks without flash unless permitted."
+      },
+      "ms": {
+        "name": "Pusat Aquascape KK",
+        "route": "Mulakan dengan pameran ikan air tawar tropika, kemudian lihat kawasan akuaponik untuk memahami bagaimana ikan dan tumbuhan berkongsi sistem ternakan.",
+        "tips": "Tempah sesi berenang bersama ikan lebih awal jika ditawarkan. Tanya petugas tentang pemberian makanan dan ambil gambar tanpa denyar melainkan dibenarkan."
+      },
+      "zh": {
+        "name": "亚庇 Aquascape 淡水生态中心",
+        "route": "先看热带淡水鱼，再找鱼菜共生区，了解鱼和植物如何共用一套养殖系统。",
+        "tips": "若开放与鱼同游，提前预约。喂鱼前先问工作人员，拍水族箱默认关掉闪光灯。"
+      }
+    }
+  },
+  {
+    "slug": "monsopiad-heritage-village",
+    "group": "south",
+    "address": "Kampung Kuai/Kandazon, Penampang",
+    "operator": "Monsopiad Heritage Village Sdn Bhd",
+    "source": "https://sabahtourism.com/destination/monsopiad-heritage-village/",
+    "image": "/nearby/monsopiad-heritage-village.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Monsopiad Heritage Village",
+        "route": "Begin with the rice granary and household tools, then visit the main house to connect those everyday objects with the story of Monsopiad’s family.",
+        "tips": "Ask about the content and photography rules of the House of Skulls before entering, especially when visiting with children. Look for exterior angles on the granary."
+      },
+      "ms": {
+        "name": "Kampung Warisan Monsopiad",
+        "route": "Mulakan di jelapang padi dan lihat peralatan rumah, kemudian ke rumah utama untuk mengaitkan barang harian dengan kisah keluarga Monsopiad.",
+        "tips": "Tanya tentang kandungan dan peraturan foto Rumah Tengkorak sebelum masuk, terutama jika bersama kanak-kanak. Cari sudut dari luar untuk merakam jelapang."
+      },
+      "zh": {
+        "name": "蒙索比亚德文化村",
+        "route": "先看稻谷仓和家用器具，再到主屋了解这些日常用品与蒙索比亚德家族的关系。",
+        "tips": "进头骨屋前先问展陈内容和摄影规定，带孩子时尤其值得先问。想拍谷仓，可以从室外取景。"
+      }
+    }
+  },
+  {
+    "slug": "lok-kawi-wildlife-park",
+    "group": "south",
+    "address": "Lok Kawi, Putatan",
+    "operator": "Sabah Wildlife Department",
+    "source": "https://sabahtourism.com/destination/lok-kawi-wildlife-park/",
+    "image": "/nearby/lok-kawi-wildlife-park.webp",
+    "photoCredit": "CEphoto, Uwe Aranas / Wikimedia Commons",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Putatan_Sabah_LokKawiWildlifePark-01.jpg",
+    "copy": {
+      "en": {
+        "name": "Lok Kawi Wildlife Park",
+        "route": "Pick up the park map and choose between the zoological circuit and the botanical route. If travelling with children, prioritise a few enclosures before deciding whether to add the garden trail.",
+        "tips": "Look up the day’s keeper programme and arrange a return ride. Give animals space and photograph them from visitor paths without flash."
+      },
+      "ms": {
+        "name": "Taman Hidupan Liar Lok Kawi",
+        "route": "Ambil peta taman dan pilih laluan zoologi atau botani. Jika bersama kanak-kanak, pilih beberapa kandang dahulu sebelum menambah denai taman botani.",
+        "tips": "Semak program penjaga pada hari lawatan dan atur kenderaan pulang. Beri ruang kepada haiwan dan ambil gambar dari laluan pelawat tanpa denyar."
+      },
+      "zh": {
+        "name": "洛卡威野生动物园",
+        "route": "先拿园区地图，在动物区和植物园之间安排路线。带孩子可优先挑几个展区，再决定是否加走植物园步道。",
+        "tips": "查当天饲养员活动并安排回程车辆。给动物留出空间，只从游客步道拍照，关闭闪光灯。"
+      }
+    }
+  },
+  {
+    "slug": "kdca-cultural-village",
+    "group": "south",
+    "address": "Hongkod Koisaan, Penampang",
+    "operator": "Kadazandusun Cultural Association (KDCA) Sabah",
+    "source": "https://sabahtourism.com/destination/kdca-cultural-village/",
+    "image": "/nearby/kdca-cultural-village.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "KDCA Cultural Village",
+        "route": "At Hongkod Koisaan, compare the house layouts, building materials and stairs as you move between the village’s traditional structures. Ask a guide to explain which community each house represents.",
+        "tips": "Reserve the full programme in advance. Photograph the architecture from the path and ask before photographing people or displays inside."
+      },
+      "ms": {
+        "name": "Kampung Budaya KDCA",
+        "route": "Di Hongkod Koisaan, bandingkan susun atur rumah, bahan binaan dan tangga apabila bergerak antara bangunan tradisional. Minta pemandu menerangkan komuniti yang diwakili setiap rumah.",
+        "tips": "Tempah program lengkap terlebih dahulu. Rakam seni bina dari laluan dan minta izin sebelum mengambil gambar orang atau pameran di dalam."
+      },
+      "zh": {
+        "name": "KDCA 文化村",
+        "route": "在 Hongkod Koisaan 走访传统建筑时，比较各屋的平面、材料和台阶，请导览员说明每座民居所代表的社群。",
+        "tips": "完整参观活动须提前预约。从步道拍建筑，拍人或室内展品前先问。"
+      }
+    }
+  },
+  {
+    "slug": "st-michaels-church",
+    "group": "south",
+    "address": "Kampung Kambau, Penampang",
+    "operator": "St. Michael’s Parish, Penampang",
+    "source": "https://sabahtourism.com/destination/st-michaels-church/",
+    "image": "/nearby/st-michaels-church.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "St. Michael’s Church, Penampang",
+        "route": "Approach the hilltop church from Kampung Kambau and take time to examine the cut stone and Gothic arches. Construction began in the 1930s and resumed after the war.",
+        "tips": "Keep the entrance clear during services and arrange gallery visits by appointment. Take a façade photo from a safe point on the approach."
+      },
+      "ms": {
+        "name": "Gereja St. Michael, Penampang",
+        "route": "Naik ke gereja di atas bukit dari Kampung Kambau dan perhatikan batu yang dipahat serta gerbang Gothik. Pembinaan bermula pada 1930-an dan disambung selepas perang.",
+        "tips": "Jangan halang pintu ketika ibadat dan buat janji temu untuk galeri. Ambil gambar fasad dari tempat selamat di laluan masuk."
+      },
+      "zh": {
+        "name": "兵南邦圣米迦勒教堂",
+        "route": "从 Kampung Kambau 上坡到教堂，细看石砌墙体和哥特式拱门。工程始于 1930 年代，战后才恢复施工。",
+        "tips": "礼拜时给出入口留出空间，想看展馆需预约。从入口道路的安全位置拍教堂立面。"
+      }
+    }
+  },
+  {
+    "slug": "pogunon-community-museum",
+    "group": "south",
+    "address": "Kampung Pogunon, Penampang",
+    "operator": "Jabatan Muzium Sabah",
+    "source": "https://sabahtourism.com/destination/pogunon-community-museum/",
+    "image": "/nearby/pogunon-community-museum.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Pogunon Community Museum",
+        "route": "Read the site introduction before looking at the burial jars and ceramics. Their discovery in the village explains why the museum sits on the site itself.",
+        "tips": "Use the village turnoff from the Penampang–Tambunan road and check visitor access with the museum. Treat the burial area as a place of remembrance."
+      },
+      "ms": {
+        "name": "Muzium Komuniti Pogunon",
+        "route": "Baca pengenalan tapak sebelum melihat tempayan pengebumian dan seramik. Penemuan di kampung ini menjelaskan sebab muzium dibina di tapak berkenaan.",
+        "tips": "Ambil simpang kampung dari jalan Penampang–Tambunan dan semak akses dengan muzium. Hormati kawasan perkuburan sebagai tempat peringatan."
+      },
+      "zh": {
+        "name": "Pogunon 社区博物馆",
+        "route": "先读遗址说明，再看葬瓮与陶瓷。展品在本村出土，也解释了为什么博物馆建在遗址上。",
+        "tips": "从兵南邦至担布南公路转入村道，提前向馆方确认接待安排。把墓葬区当作纪念空间参观。"
+      }
+    }
+  },
+  {
+    "slug": "tagal-tinopikon-park",
+    "group": "south",
+    "address": "Kampung Notoruss, Penampang",
+    "operator": "Komuniti Kampung Notoruss",
+    "source": "https://sabahtourism.com/destination/tagal-tinopikon-park/",
+    "image": "/nearby/tagal-tinopikon-park.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Tagal Tinopikon Park",
+        "route": "Start by asking the village hosts about the community-run no-fishing stretch. The programme can take you from the river fish to a small waterfall and demonstrations of village life.",
+        "tips": "Confirm which activities are included and follow hosts’ instructions by the water. Bring a change of clothes and take photos from the bank."
+      },
+      "ms": {
+        "name": "Taman Tagal Tinopikon",
+        "route": "Mulakan dengan bertanya kepada hos kampung tentang kawasan larangan menangkap ikan yang diurus masyarakat. Program boleh merangkumi ikan sungai, air terjun kecil dan demonstrasi kehidupan kampung.",
+        "tips": "Pastikan aktiviti yang termasuk dan ikut arahan hos di tepi air. Bawa pakaian ganti dan ambil gambar dari tebing."
+      },
+      "zh": {
+        "name": "Tagal Tinopikon 河溪公园",
+        "route": "先问村里接待人员，了解社区如何管理禁渔河段。活动可从看河鱼延伸到小瀑布和乡村生活演示。",
+        "tips": "确认预订包含哪些项目，在水边听从接待人员指引。带替换衣物，拍照站在河岸上。"
+      }
+    }
+  },
+  {
+    "slug": "tolungan-riverside",
+    "group": "south",
+    "address": "Taman Eco-Pelancongan Tolungan, Penampang",
+    "source": "https://sabahtourism.com/destination/tolungan-riverside/",
+    "image": "/nearby/tolungan-riverside.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Tolungan Riverside",
+        "route": "Look for the meeting of the Sosopon and Moyog rivers, then find an open riverside shelter or an authorised bridge viewpoint for a wider look at the valley.",
+        "tips": "Check which riverside activities are running before paying. Follow local Tagal rules and use only the fish food authorised by the site."
+      },
+      "ms": {
+        "name": "Tolungan Riverside",
+        "route": "Cari pertemuan Sungai Sosopon dan Sungai Moyog, kemudian pilih pondok tepi sungai atau sudut yang dibenarkan di jambatan untuk melihat lembah.",
+        "tips": "Semak aktiviti yang berjalan sebelum membayar. Patuhi peraturan Tagal dan gunakan makanan ikan yang dibenarkan oleh pengelola."
+      },
+      "zh": {
+        "name": "Tolungan 河畔生态园",
+        "route": "先找 Sosopon 河与 Moyog 河的汇合处，再从开放的河边凉亭或允许停留的桥上位置看河谷。",
+        "tips": "付费前确认当天开放的河边活动。遵守当地 Tagal 管理规则，喂鱼只用园方许可的饲料。"
+      }
+    }
+  },
+  {
+    "slug": "kamagi-riverside-retreat-recreation",
+    "group": "south",
+    "address": "Kampung Kibunut, Penampang",
+    "operator": "Kamagi Riverside Retreat & Recreation",
+    "source": "https://sabahtourism.com/destination/kamagi-riverside-retreat-recreation/",
+    "image": "/nearby/kamagi-riverside-retreat-recreation.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Kamagi Riverside Retreat",
+        "route": "Start at the day-use area in Kampung Kibunut. Choose a riverside picnic, or ask the hosts about a walk through the orchard if you want to see more of the valley.",
+        "tips": "Reserve a shelter before a group visit and confirm which river activities are available. Photograph the rocky river from the bank."
+      },
+      "ms": {
+        "name": "Kamagi Riverside Retreat",
+        "route": "Mulakan di kawasan kegunaan siang di Kampung Kibunut. Pilih berkelah di tepi sungai atau tanya hos tentang berjalan melalui dusun untuk melihat lebih banyak bahagian lembah.",
+        "tips": "Tempah pondok sebelum lawatan berkumpulan dan semak aktiviti sungai yang tersedia. Rakam sungai berbatu dari tebing."
+      },
+      "zh": {
+        "name": "Kamagi 河畔休闲区",
+        "route": "从 Kampung Kibunut 的日间休憩区出发，可在河边野餐，也可问接待人员能否穿过果园，多看一段河谷。",
+        "tips": "团体出游先预订凉亭，并确认河边活动开放情况。从岸上拍布满石块的河道。"
+      }
+    }
+  },
+  {
+    "slug": "rumah-terbalik-3d-wonders-museum",
+    "group": "north",
+    "address": "Tamparuli, Tuaran",
+    "operator": "Rumah Terbalik & 3D Wonders Museum",
+    "source": "https://sabahtourism.com/destination/rumah-terbalik-3d-wonders-museum/",
+    "image": "/nearby/rumah-terbalik-3d-wonders-museum.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Rumah Terbalik and 3D Wonders Museum",
+        "route": "Start outside with the inverted roofline and garage. Inside, look up for the household objects that would usually sit on the floor. Allow separate time for the illusion exhibits next door.",
+        "tips": "Ask what is included in each ticket. Confirm indoor photography rules and use the entrance forecourt for a full view of the upside-down house."
+      },
+      "ms": {
+        "name": "Rumah Terbalik dan Muzium 3D Wonders",
+        "route": "Mulakan di luar dengan bumbung terbalik dan garaj. Di dalam, dongak untuk melihat barangan yang lazimnya terletak di lantai. Luangkan masa berasingan untuk pameran ilusi di sebelah.",
+        "tips": "Tanya apa yang termasuk dalam setiap tiket. Semak peraturan foto dalaman dan ambil gambar penuh rumah dari laman masuk."
+      },
+      "zh": {
+        "name": "沙巴倒立屋与 3D 奇幻博物馆",
+        "route": "先在室外看倒置的屋顶和车库，进去后抬头看平常摆在地上的家用品。想逛旁边的错视展览，另外预留时间。",
+        "tips": "问清各类门票包含什么。确认室内摄影规则，再到入口前场拍整栋倒立屋。"
+      }
+    }
+  },
+  {
+    "slug": "tamparuli-bridge",
+    "group": "north",
+    "address": "Pekan Tamparuli, Tuaran",
+    "source": "https://sabahtourism.com/destination/tamparuli-bridge/",
+    "image": "/nearby/tamparuli-bridge.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Tamparuli Suspension Bridge",
+        "route": "Walk across the suspension bridge from the town side and look downriver for the low crossing nearby. The bridge is the subject of a well-known Kadazandusun song.",
+        "tips": "Pause for photos at either end so other people can cross. Keep to the signed pedestrian route and follow closures during high water."
+      },
+      "ms": {
+        "name": "Jambatan Gantung Tamparuli",
+        "route": "Lintasi jambatan gantung dari arah pekan dan pandang ke hilir untuk melihat jambatan rendah berdekatan. Jambatan ini diabadikan dalam lagu Kadazandusun yang terkenal.",
+        "tips": "Berhenti di hujung jambatan untuk bergambar agar orang lain boleh melintas. Ikut laluan pejalan kaki bertanda dan patuhi penutupan ketika air tinggi."
+      },
+      "zh": {
+        "name": "担波罗里吊桥",
+        "route": "从镇区一侧走上吊桥，朝下游看看附近的低桥。这座吊桥也出现在一首广为流传的卡达山杜顺歌曲里。",
+        "tips": "在桥的两端停下拍照，给过桥的人让路。沿标示的人行路线走，水位高时遵守封闭告示。"
+      }
+    }
+  },
+  {
+    "slug": "rasa-ria-reserve",
+    "group": "north",
+    "address": "Shangri-La Rasa Ria, Pantai Dalit, Tuaran",
+    "operator": "Shangri-La Rasa Ria",
+    "source": "https://sabahtourism.com/destination/rasa-ria-reserve/",
+    "image": "/nearby/rasa-ria-reserve.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Rasa Ria Reserve",
+        "route": "Start at the reserve’s activity check-in. Choose a ranger-led forest activity or book the sunrise route to Timpak Pogimpaan if the early start suits your group.",
+        "tips": "Confirm the meeting time and whether the programme accepts day visitors. Wear walking shoes and take any summit photos from the designated viewpoint."
+      },
+      "ms": {
+        "name": "Hutan Simpan Rasa Ria",
+        "route": "Mulakan di kaunter aktiviti. Pilih aktiviti hutan bersama renjer atau tempah laluan matahari terbit ke Timpak Pogimpaan jika kumpulan boleh bermula awal.",
+        "tips": "Semak waktu berkumpul dan sama ada program menerima pelawat harian. Pakai kasut berjalan dan ambil gambar dari tempat tinjau yang ditetapkan."
+      },
+      "zh": {
+        "name": "Rasa Ria 自然保护区",
+        "route": "先到活动报到处。可以选护林员带领的森林活动，能早起的话则可预约前往 Timpak Pogimpaan 的日出路线。",
+        "tips": "确认集合时间以及项目是否接待非住店游客。穿适合步行的鞋，从指定观景点拍山顶景色。"
+      }
+    }
+  },
+  {
+    "slug": "murug-turug-waterfalls",
+    "group": "north",
+    "address": "Kampung Minangkob, Tamparuli",
+    "operator": "Murug Turug Eco-Tourism (MTET)",
+    "source": "https://sabahtourism.com/destination/murug-turug-eco-tourism-tamparuli/",
+    "image": "/nearby/murug-turug-waterfalls.webp",
+    "photoCredit": "Sabah Tourism Board",
+    "copy": {
+      "en": {
+        "name": "Murug Turug Waterfalls",
+        "route": "Meet the village guide in Minangkob and choose the route before setting out. The short package covers about 4 km return to the main waterfall, while longer packages reach other falls.",
+        "tips": "Check river conditions and follow the guide at stream crossings. Photograph the cascade from a stable place away from wet rock edges."
+      },
+      "ms": {
+        "name": "Air Terjun Murug Turug",
+        "route": "Temui pemandu di Minangkob dan pilih laluan sebelum bertolak. Pakej pendek meliputi kira-kira 4 km pergi balik ke air terjun utama, manakala pakej lebih panjang merangkumi air terjun lain.",
+        "tips": "Semak keadaan sungai dan ikut pemandu ketika melintas. Ambil foto air terjun dari tempat stabil dan jauhi tepi batu licin."
+      },
+      "zh": {
+        "name": "Murug Turug 瀑布",
+        "route": "在 Minangkob 与村里的导游会合，先选线路再出发。短程套餐往返约 4 公里，到主瀑布为止，较长路线还会经过其他瀑布。",
+        "tips": "先确认水况，过溪按导游指引。站在平稳的地方拍瀑布，避开湿滑岩边。"
+      }
+    }
+  },
+  {
+    "slug": "mara-kara-hill",
+    "group": "north",
+    "address": "Kampung Sinalapak, Tamparuli",
+    "operator": "Mara Kara Hill Eco-Tourism",
+    "source": "https://sabahtourism.com/destination/mara-kara-hill-eco-tourism-tamparuli/",
+    "copy": {
+      "en": {
+        "name": "Mara Kara Hill",
+        "route": "Start at the visitor centre and discuss route length with the operator before entering the forest. Expect exposed roots and uneven ground, with some routes requiring stream crossings.",
+        "tips": "Arrange transport to the centre and choose a route that suits the least experienced person. Stop on stable ground for photos of the forest rather than in the crossing."
+      },
+      "ms": {
+        "name": "Bukit Mara Kara",
+        "route": "Mulakan di pusat pelawat dan bincangkan jarak laluan dengan pengendali sebelum masuk hutan. Jangkakan akar terdedah dan tanah tidak rata, dengan lintasan sungai pada sesetengah laluan.",
+        "tips": "Atur kenderaan ke pusat dan pilih laluan mengikut peserta paling kurang berpengalaman. Berhenti di tanah stabil untuk merakam hutan, bukan di tempat lintasan."
+      },
+      "zh": {
+        "name": "Mara Kara 山",
+        "route": "从游客中心出发，进森林前先和运营方确认路线长度。沿途有树根和不平路面，部分路线需要渡溪。",
+        "tips": "预先安排往返交通，按队里经验最少的人选择路线。拍森林时停在平稳地面，避开渡溪点。"
+      }
+    }
+  },
+  {
+    "slug": "atkinson-clock-tower",
+    "group": "city",
+    "address": "Jalan Bukit Bendera, Kota Kinabalu",
+    "operator": "Dewan Bandaraya Kota Kinabalu",
+    "source": "https://www.sabahtravel.com/articles/post/atkinson-clock-tower-square-and-signal-hill-trail-open-in-kota-kinabalu-heritage-meets-nature-at-sabahs-newest-urban-eco-attraction",
+    "image": "/nearby/atkinson-clock-tower.webp",
+    "photoCredit": "SabahTravel",
+    "copy": {
+      "en": {
+        "name": "Atkinson Clock Tower",
+        "route": "Start in the square below the timber clock tower. It commemorates Francis George Atkinson, Jesselton’s first district officer, and makes a short heritage stop above Gaya Street.",
+        "tips": "Read the notices at the entrance before walking farther onto Signal Hill. Photograph the full tower from the square and keep the access route clear."
+      },
+      "ms": {
+        "name": "Menara Jam Atkinson",
+        "route": "Mulakan di dataran di bawah menara jam kayu. Menara memperingati Francis George Atkinson, pegawai daerah pertama Jesselton, dan sesuai sebagai persinggahan warisan di atas Jalan Gaya.",
+        "tips": "Baca notis di pintu masuk sebelum meneruskan perjalanan ke Bukit Bendera. Rakam keseluruhan menara dari dataran dan pastikan laluan masuk tidak terhalang."
+      },
+      "zh": {
+        "name": "艾京生钟楼",
+        "route": "从木质钟楼下的广场开始。钟楼纪念哲斯顿首任地区官员弗朗西斯·乔治·艾京生，适合从加雅街步行过来短暂停留。",
+        "tips": "继续往信号山走前，先看入口告示。从广场拍钟楼全景，给通道留出空间。"
+      }
+    }
+  }
+]

@@ -1,4 +1,5 @@
 ---
+import NearbyLink from "./NearbyLink.astro";
 import type { Translation } from '../i18n/translations';
 import { guides, guideSlugs } from '../data/guides';
 import MarketChecks from './MarketChecks.astro';
@@ -59,7 +60,7 @@ const image = {
 
   <section class="amenities-section wrap" id="amenities"><div class="section-kicker"><span>11</span><span>{t.amenities.eyebrow}</span></div><h2>{t.amenities.heading[0]}<br /><i>{t.amenities.heading[1]}</i></h2><p class="amenities-body">{t.amenities.body}</p><div class="food-list">{t.amenities.items.map((a) => (<div><b>{a.no}</b><span>{a.name}</span><small>{a.note}</small></div>))}</div></section>
 
-  <section class="nearby-section" id="guides"><div class="wrap"><div class="section-kicker light"><span>12</span><span>{t.guides.eyebrow}</span></div><h2>{t.guides.heading[0]}<br /><i>{t.guides.heading[1]}</i></h2><p class="guides-intro">{t.guides.intro}</p><div class="nearby-grid">{guideSlugs.map((slug) => (<a href={`/${lang}/${slug}/`}><span>{guides[slug][lang].card.label}</span><strong>{guides[slug][lang].card.note}</strong></a>))}</div></div></section>
+  <section class="nearby-section" id="guides"><div class="wrap"><div class="section-kicker light"><span>12</span><span>{t.guides.eyebrow}</span></div><h2>{t.guides.heading[0]}<br /><i>{t.guides.heading[1]}</i></h2><p class="guides-intro">{t.guides.intro}</p><div class="nearby-grid"><NearbyLink lang={lang} />{guideSlugs.map((slug) => (<a href={`/${lang}/${slug}/`}><span>{guides[slug][lang].card.label}</span><strong>{guides[slug][lang].card.note}</strong></a>))}</div></div></section>
 
   <section class="gallery-section wrap" id="gallery"><div class="section-kicker"><span>13</span><span>GALLERY</span></div><div class="gallery-grid">{t.gallery.items.map((g) => (<button type="button" data-src={webp(g.src, 1400)} data-cap={g.cap} aria-label={`${t.gallery.lightbox.ariaLabel}：${g.cap}`}><img src={webp(g.src, 600)} srcset={srcset(g.src)} sizes="(min-width:900px) 25vw, 45vw" alt={g.cap} loading="lazy" decoding="async" /></button>))}</div><p class="gallery-note">{t.gallery.note}</p></section>
 

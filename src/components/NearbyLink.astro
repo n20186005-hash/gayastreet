@@ -1,0 +1,7 @@
+---
+import { nearbyLabels, type NearbyLocale } from '../data/nearby/labels';
+
+const { lang } = Astro.props as { lang: NearbyLocale };
+const labels = nearbyLabels[lang];
+---
+<a href={`/${lang}/nearby/`}><span>{labels.related}</span><strong>{labels.title}</strong></a>

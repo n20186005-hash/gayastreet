@@ -1,0 +1,67 @@
+---
+import '../../../styles/global.css';
+import SeoHead from '../../../components/SeoHead.astro';
+import NearbyHeader from '../../../components/NearbyHeader.astro';
+import NearbyFooter from '../../../components/NearbyFooter.astro';
+import { languages } from '../../../i18n/ui';
+import { nearbyPlaces } from '../../../data/nearby';
+import { nearbyLabels, type NearbyGroup, type NearbyLocale } from '../../../data/nearby/labels';
+
+export function getStaticPaths() {
+  return Object.keys(nearbyLabels).map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as NearbyLocale;
+const labels = nearbyLabels[lang];
+const path = `/${lang}/nearby/`;
+const groups = Object.entries(labels.groups) as [NearbyGroup, string][];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: labels.title,
+  description: labels.intro,
+  url: new URL(path, Astro.site).href,
+  inLanguage: languages[lang].htmlLang,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: nearbyPlaces.map((place, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: place.copy[lang].name,
+      url: new URL(`${path}${place.slug}/`, Astro.site).href,
+    })),
+  },
+};
+---
+<!doctype html>
+<html lang={languages[lang].htmlLang}>
+  <head><SeoHead lang={lang} title={labels.title} description={labels.intro} path={path} jsonLd={jsonLd} /></head>
+  <body>
+    <NearbyHeader lang={lang} slug="nearby" />
+    <main id="top">
+      <section class="nearby-section">
+        <div class="wrap">
+          <h1>{labels.title}</h1>
+          <p class="guides-intro">{labels.intro}</p>
+          {groups.map(([group, title]) => (
+            <section class="nearby-cluster">
+              <h2>{title}</h2>
+              <div class="nearby-grid">
+                {nearbyPlaces.filter((place) => place.group === group).map((place) => (
+                  <a href={`${path}${place.slug}/`}><strong>{place.copy[lang].name}</strong><small>{place.address}</small></a>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      </section>
+    </main>
+    <NearbyFooter lang={lang} />
+  </body>
+</html>
+<style>
+  .nearby-section { padding-top: 8rem; }
+  h1 { font-size: clamp(2.4rem, 6vw, 5rem); }
+  .nearby-cluster { margin-block-start: 3rem; }
+  .nearby-cluster h2 { font-size: clamp(1.5rem, 3.5vw, 2.75rem); }
+</style>

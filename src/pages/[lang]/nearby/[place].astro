@@ -1,0 +1,143 @@
+---
+import '../../../styles/global.css';
+import SeoHead from '../../../components/SeoHead.astro';
+import NearbyHeader from '../../../components/NearbyHeader.astro';
+import NearbyFooter from '../../../components/NearbyFooter.astro';
+import { languages } from '../../../i18n/ui';
+import { nearbyMap, nearbyPlaces, type NearbyPlace } from '../../../data/nearby';
+import { nearbyLabels, type NearbyLocale } from '../../../data/nearby/labels';
+import { visitorFacts } from '../../../data/nearby/visitor-facts';
+
+export function getStaticPaths() {
+  return Object.keys(nearbyLabels).flatMap((lang) =>
+    nearbyPlaces.map((place) => ({ params: { lang, place: place.slug }, props: { place } })),
+  );
+}
+
+const { place } = Astro.props as { place: NearbyPlace };
+const lang = Astro.params.lang as NearbyLocale;
+const labels = nearbyLabels[lang];
+const local = place.copy[lang];
+const path = `/${lang}/nearby/${place.slug}/`;
+const index = `/${lang}/nearby/`;
+const canonical = new URL(path, Astro.site).href;
+const map = nearbyMap(place.copy.en.name, place.address);
+const travel = labels.travel[place.group];
+const stay = place.group === 'south' ? labels.southStay : place.group === 'north' ? labels.northStay : labels.cityStay;
+const visitorSource = place.visitorSource ?? place.source;
+const details = visitorFacts[place.slug]?.[lang];
+const hours = details?.hours ?? labels.openNote;
+const fees = details?.fees ?? labels.feesNote;
+const related = nearbyPlaces.filter((other) => other.group === place.group && other.slug !== place.slug).slice(0, 3);
+if (!related.length) related.push(...nearbyPlaces.filter((other) => other.slug === 'jesselton-point-waterfront'));
+const title = `${local.name} | ${labels.facts}`;
+const [introduction] = local.route.split(/(?<=[。！？])|(?<=[.!?]) (?=[A-Z])/);
+const faq = [
+  [labels.accessQ, travel],
+  [labels.focusQ, local.route],
+  [labels.tipsQ, local.tips],
+  [labels.hoursQ, hours],
+  [labels.feesQ, fees],
+];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'TouristAttraction', '@id': `${canonical}#place`, name: local.name,
+      description: local.route, hasMap: map,
+      address: { '@type': 'PostalAddress', streetAddress: place.address, addressRegion: 'Sabah', addressCountry: 'MY' },
+      ...(place.image ? { image: new URL(place.image, Astro.site).href } : {}),
+    },
+    {
+      '@type': 'WebPage', url: canonical, name: title, inLanguage: languages[lang].htmlLang,
+      mainEntity: { '@id': `${canonical}#place` }, breadcrumb: { '@id': `${canonical}#breadcrumb` },
+    },
+    {
+      '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`, itemListElement: [
+        { '@type': 'ListItem', position: 1, name: labels.title, item: new URL(index, Astro.site).href },
+        { '@type': 'ListItem', position: 2, name: local.name, item: canonical },
+      ],
+    },
+  ],
+};
+---
+<!doctype html>
+<html lang={languages[lang].htmlLang}>
+  <head><SeoHead lang={lang} title={title} description={local.route} path={path} jsonLd={jsonLd} heroImage={place.image} ogImage={place.image} ogImageAlt={place.image ? local.name : undefined} /></head>
+  <body>
+    <NearbyHeader lang={lang} slug={`nearby/${place.slug}`} />
+    <main id="top">
+      <section class:list={['hero', 'place-hero', { 'without-photo': !place.image }]}>
+        {place.image && <img class="hero-image" src={place.image} alt={local.name} fetchpriority="high" decoding="async" />}
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow light">{labels.groups[place.group]}</p>
+          <h1>{local.name}</h1>
+          <p class="hero-lede">{introduction}</p>
+          <a class="button button-yellow" href={map}>{labels.map}</a>
+          <a class="button button-ink" href="#reviews">{labels.reviews}</a>
+        </div>
+      </section>
+
+      <section class="amenities-section wrap">
+        <h2>{labels.about}</h2>
+        <p>{local.tips}</p>
+        {place.operator && <p><strong>{labels.operator}</strong> · {place.operator}</p>}
+      </section>
+
+      <section class="glance-band wrap">
+        <h2>{labels.facts}</h2>
+        <dl class="glance-grid guide-facts">
+          <div class="glance-item"><dt>{labels.location}</dt><dd>{place.address}</dd></div>
+          <div class="glance-item"><dt>{labels.hours}</dt><dd>{hours}</dd></div>
+          <div class="glance-item"><dt>{labels.fees}</dt><dd>{fees}</dd></div>
+          <div class="glance-item"><dt>{labels.transport}</dt><dd>{travel}</dd></div>
+        </dl>
+      </section>
+
+      <section class="amenities-section wrap">
+        <h2>{labels.route}</h2>
+        <ol><li>{local.route}</li><li>{local.tips}</li></ol>
+        <h3>{labels.stay}</h3><p>{stay}</p>
+      </section>
+
+      <section class="map-section wrap" id="reviews">
+        <div class="map-copy">
+          <h2>{labels.reviews}</h2>
+          <p><a class="text-link" href={map}>{labels.reviewsLink}</a></p>
+          <h3>{labels.location}</h3>
+          <p>{place.address}</p>
+          <a class="button button-ink" href={map}>{labels.map}</a>
+          <p><a class="text-link" href={visitorSource}>{labels.source}</a></p>
+          {place.photoCredit && <p><a class="text-link" href={place.photoSource ?? place.source}>{place.photoCredit}</a></p>}
+        </div>
+      </section>
+
+      <section class="faq-section wrap">
+        <h2>{labels.faq}</h2>
+        <div class="faq-list">{faq.map(([question, answer], i) => <details><summary>{question}<span>+</span></summary><p>{answer} {((i === 3 && !details?.hours) || (i === 4 && !details?.fees)) && <a href={visitorSource}>{labels.source}</a>}</p></details>)}</div>
+      </section>
+
+      <section class="nearby-section">
+        <div class="wrap">
+          <h2>{labels.related}</h2>
+          <div class="nearby-grid">
+            <a href={index}><strong>{labels.title}</strong></a>
+            {related.map((other) => <a href={`${index}${other.slug}/`}><strong>{other.copy[lang].name}</strong></a>)}
+          </div>
+        </div>
+      </section>
+    </main>
+    <NearbyFooter lang={lang} />
+  </body>
+</html>
+<style>
+  .place-hero h1 { font-size: clamp(2.5rem, 7vw, 6.5rem); overflow-wrap: anywhere; }
+  .place-hero .hero-lede { max-width: 52ch; }
+  .amenities-section h2, .glance-band h2, .map-copy h2, .faq-section h2 { font-size: clamp(2rem, 5vw, 4.25rem); }
+  .glance-item dt { font-weight: 700; }
+  .place-hero .button { margin: 0.5rem 0.5rem 0 0; }
+  .without-photo { background-color: #132a3a; min-height: 24rem; }
+  .map-section { display: block; }
+  dd { margin: 0; }
+</style>

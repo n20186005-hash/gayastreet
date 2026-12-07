@@ -15,8 +15,8 @@ const items = Object.entries(languages).map(([code, meta]) => ({
   href: slug ? `/${code}/${slug}/` : `/${code}/`,
 }));
 ---
-<span class="lang-switch" role="list" aria-label="Language / 语言 / Bahasa">
+<span class="lang-switch" role="group" aria-label="Language / 语言 / Bahasa">
   {items.map((l) => (
-    <a role="listitem" href={l.href} aria-current={l.code === current ? 'page' : undefined}>{l.label}</a>
+    <a href={l.href} aria-current={l.code === current ? 'page' : undefined}>{l.label}</a>
   ))}
 </span>

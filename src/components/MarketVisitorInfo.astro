@@ -1,0 +1,30 @@
+---
+import { nearbyMap } from '../data/nearby';
+import { nearbyLabels, type NearbyLocale } from '../data/nearby/labels';
+import { checks } from '../i18n/checks';
+import { place } from '../lib/place';
+
+const { lang, slug } = Astro.props as { lang: NearbyLocale; slug: string };
+const labels = nearbyLabels[lang];
+const night = slug === 'night-market';
+const cityRoute = slug === 'things-to-do';
+const market = lang === 'zh' ? '亚庇市中心加雅街' : 'Jalan Gaya, Kota Kinabalu';
+const map = night ? nearbyMap('Api Api Night Food Market', 'Jalan Gaya, Kota Kinabalu') : place.hasMap;
+const local = {
+  en: { approach: 'From the old town, walk to Jalan Gaya. When stalls occupy the road, set your ride pickup on an open cross street.', access: 'Free to enter. Stalls charge individually.', scope: 'Kota Kinabalu City Hall (DBKK) is responsible for municipal works and by-law enforcement on Jalan Gaya.', notice: 'See the City Hall notice' },
+  ms: { approach: 'Dari bandar lama, berjalan ke Jalan Gaya. Apabila gerai memenuhi jalan, pilih jalan silang yang dibuka untuk dijemput.', access: 'Kemasukan percuma. Bayaran dibuat di setiap gerai.', scope: 'Dewan Bandaraya Kota Kinabalu (DBKK) bertanggungjawab terhadap kerja perbandaran dan penguatkuasaan undang-undang kecil di Jalan Gaya.', notice: 'Lihat notis DBKK' },
+  zh: { approach: '从亚庇老城步行到加雅街。摆摊期间，可把网约车接送点设在仍通车的横街。', access: '免费入场，摊位消费另计。', scope: '亚庇市政厅（DBKK）负责加雅街的市政工程和地方条例执法。', notice: '查看亚庇市政厅公告' },
+}[lang];
+---
+<section class="amenities-section wrap">
+  <h2>{labels.operator}</h2>
+  <p>{local.scope} <a class="text-link" href="https://dbkk.sabah.gov.my/news/941">{local.notice}</a></p>
+  <h3>{labels.transport}</h3>
+  <p>{market} · {local.approach}</p>
+  {!cityRoute && <p>{local.access}</p>}
+  <h3>{labels.reviews}</h3>
+  {slug === 'sunday-market' && <p>{checks[lang].rating}</p>}
+  {cityRoute
+    ? <p><a class="text-link" href={`/${lang}/nearby/`}>{labels.title}</a></p>
+    : <p><a class="text-link" href={map}>{labels.reviewsLink}</a></p>}
+</section>

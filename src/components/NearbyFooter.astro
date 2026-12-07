@@ -1,0 +1,6 @@
+---
+import { translations } from '../i18n/translations';
+const { lang } = Astro.props as { lang: string };
+const t = translations[lang];
+---
+<footer><div class="wrap footer-inner"><a class="brand" href={`/${lang}/`} aria-label={t.brandAria}><img src="/gaya-mark.svg" alt="" width="42" height="42" /><span>GAYA STREET<br /><em>FIELD NOTES</em></span></a><p>{t.footer.tagline}<br /><small>{t.footer.small}</small></p><span class="footer-coord">5.9846° N<br />116.0765° E</span></div></footer>

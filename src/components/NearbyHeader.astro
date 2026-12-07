@@ -1,0 +1,12 @@
+---
+import LanguageSwitcher from './LanguageSwitcher.astro';
+import { translations } from '../i18n/translations';
+import { nearbyLabels, type NearbyLocale } from '../data/nearby/labels';
+
+const { lang, slug } = Astro.props as { lang: NearbyLocale; slug: string };
+const t = translations[lang];
+---
+<header class="site-header">
+  <a class="brand" href={`/${lang}/`} aria-label={t.brandAria}><img src="/gaya-mark.svg" alt="" width="42" height="42" /><span>GAYA STREET<br /><em>FIELD NOTES</em></span></a>
+  <nav aria-label={nearbyLabels[lang].title}><a href={`/${lang}/nearby/`}>{t.guide.back}</a><LanguageSwitcher current={lang} slug={slug} /></nav>
+</header>
