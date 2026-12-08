@@ -7,7 +7,9 @@ import { languages } from '../../../i18n/ui';
 import { nearbyMap, nearbyPlaces, type NearbyPlace } from '../../../data/nearby';
 import { nearbyLabels, type NearbyLocale } from '../../../data/nearby/labels';
 import { extraLabels, managementContext, placeEditorial } from '../../../data/nearby/editorial';
-import { visitorFacts } from '../../../data/nearby/visitor-facts';
+import { planningLabels, visitPlans } from '../../../data/nearby/visit-plan';
+import { reviewSnapshots } from '../../../data/nearby/review-snapshots';
+import { visitorFacts, visitorFactSources } from '../../../data/nearby/visitor-facts';
 
 export function getStaticPaths() {
   return Object.keys(nearbyLabels).flatMap((lang) =>
@@ -21,6 +23,13 @@ const labels = nearbyLabels[lang];
 const local = place.copy[lang];
 const editorial = placeEditorial[place.slug][lang];
 const copy = extraLabels[lang];
+const planning = planningLabels[lang];
+const plan = visitPlans[place.slug];
+const itinerary = plan.copy[lang];
+const review = reviewSnapshots[place.slug];
+const reviewScore = review && `${review.score}/5 (${new Intl.NumberFormat(languages[lang].htmlLang).format(review.count)})`;
+const duration = planning.minutes(plan.minutes);
+const durationAdvice = planning.durationText(plan.minutes);
 const management = managementContext[place.slug]?.[lang];
 const aboutTitle = lang === 'zh' ? `${copy.about}${local.name}` : `${copy.about} ${local.name}`;
 const path = `/${lang}/nearby/${place.slug}/`;
@@ -34,8 +43,9 @@ const travel = labels.travel[place.group];
 const stay = place.group === 'south' ? labels.southStay : place.group === 'north' ? labels.northStay : labels.cityStay;
 const visitorSource = place.visitorSource ?? place.source;
 const details = visitorFacts[place.slug]?.[lang];
-const hours = details?.hours ?? labels.openNote;
-const fees = details?.fees ?? labels.feesNote;
+const hours = details?.hours ?? itinerary.hoursAdvice;
+const fees = details?.fees ?? itinerary.feesAdvice;
+const factsSource = visitorFactSources[place.slug] ?? visitorSource;
 const related = nearbyPlaces.filter((other) => other.group === place.group && other.slug !== place.slug).slice(0, 3);
 if (!related.length) related.push(...nearbyPlaces.filter((other) => other.slug === 'jesselton-point-waterfront'));
 const title = `${local.name} | ${labels.facts}`;
@@ -44,8 +54,11 @@ const faq = [
   { question: editorial.question, answer: editorial.answer },
   { question: labels.accessQ, answer: editorial.walk },
   { question: labels.tipsQ, answer: local.tips },
-  { question: labels.hoursQ, answer: hours, source: details?.hours ? undefined : visitorSource },
-  { question: labels.feesQ, answer: fees, source: details?.fees ? undefined : visitorSource },
+  { question: itinerary.question, answer: itinerary.answer },
+  { question: planning.durationQuestion, answer: durationAdvice },
+  { question: planning.photoQuestion, answer: editorial.photo },
+  { question: labels.hoursQ, answer: hours ?? planning.hoursLink, source: factsSource },
+  { question: labels.feesQ, answer: fees ?? planning.ticketLink, source: factsSource },
 ];
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -82,9 +95,19 @@ const jsonLd = {
           <p class="eyebrow light">{labels.groups[place.group]}</p>
           <h1>{local.name}</h1>
           <p class="hero-lede">{introduction}</p>
+          <p class="hero-visit-hours"><strong>{labels.hours}</strong> · {details?.hours ?? <a href="#hours">{planning.hoursLink}</a>}</p>
           <a class="button button-yellow" href={map}>{labels.map}</a>
-          <a class="button button-ink" href="#reviews">{labels.reviews}</a>
+          <a class="button button-ink" href="#reviews">{reviewScore ?? labels.reviews}</a>
         </div>
+      </section>
+
+      <section class="amenities-section wrap" id="explore">
+        <h2>{lang === 'zh' ? `${planning.explore}${local.name}` : `${planning.explore} ${local.name}`}</h2>
+        <p>{local.route}</p>
+        <h3>{planning.advice}</h3>
+        <p>{durationAdvice}</p>
+        <h3>{planning.highlights}</h3>
+        <ul>{itinerary.steps.slice(1).map((step) => <li>{step}</li>)}</ul>
       </section>
 
       <section class="amenities-section wrap" id="about">
@@ -97,24 +120,43 @@ const jsonLd = {
         <p>{editorial.background}</p>
       </section>
 
-      <section class="glance-band wrap">
+      <section class="glance-band wrap" id="facts">
         <h2>{labels.facts}</h2>
-        <dl class="glance-grid guide-facts">
-          <div class="glance-item"><dt>{labels.location}</dt><dd>{place.address}</dd></div>
-          <div class="glance-item"><dt>{labels.hours}</dt><dd>{hours}</dd></div>
-          <div class="glance-item"><dt>{labels.fees}</dt><dd>{fees}</dd></div>
-          <div class="glance-item"><dt>{labels.transport}</dt><dd>{travel}</dd></div>
-        </dl>
+        <table class="place-facts" aria-label={labels.facts}>
+          <tbody>
+            <tr><th scope="row">{labels.location}</th><td>{place.address}</td></tr>
+            <tr><th scope="row">{planning.duration}</th><td>{duration}</td></tr>
+            {place.operator && <tr><th scope="row">{labels.operator}</th><td>{place.operator}</td></tr>}
+            <tr><th scope="row">{labels.hours}</th><td>{hours ?? <a class="text-link" href="#hours">{planning.hoursLink}</a>}</td></tr>
+            <tr><th scope="row">{labels.fees}</th><td>{fees ?? <a class="text-link" href="#tickets">{planning.ticketLink}</a>}</td></tr>
+            <tr><th scope="row">{labels.transport}</th><td>{travel}</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section class="amenities-section wrap" id="visit">
-        <h2>{labels.route}</h2>
-        <h3>{copy.observe}</h3><p>{editorial.observe}</p>
-        <h3>{copy.walk}</h3><p>{editorial.walk}</p>
-        <h3>{copy.arrivals}</h3><p>{travel} <strong>{place.address}</strong></p>
+        <h2 id="hours">{labels.hours}</h2>
+        {hours && <p>{hours}</p>}
+        <p><a class="text-link" href={factsSource}>{planning.hoursLink}</a></p>
+        <h2 id="tickets">{labels.fees}</h2>
+        {fees && <p>{fees}</p>}
+        <p><a class="text-link" href={factsSource}>{planning.ticketLink}</a></p>
+        <h2 id="transport">{copy.arrivals}</h2>
+        <p>{travel} <strong>{place.address}</strong></p>
         {ferryMap && <p><a class="text-link" href={ferryMap}>{copy.ferry}</a></p>}
-        <h3>{copy.photo}</h3><p>{editorial.photo}</p>
+      </section>
+
+      <section class="amenities-section wrap" id="experience">
+        <h2>{planning.discover}</h2>
+        <h3>{planning.history}</h3>
+        <p><a class="text-link" href="#about">{aboutTitle}</a></p>
+        <h3>{copy.observe}</h3><p>{editorial.observe}</p>
+        <h3>{planning.experience}</h3>
+        <p>{editorial.walk}</p>
+        <h3 id="route">{copy.walk}</h3>
+        <ol class="place-steps">{itinerary.steps.map((step) => <li>{step}</li>)}</ol>
         <h3>{labels.tips}</h3><p>{local.tips}</p>
+        <h3>{copy.photo}</h3><p>{editorial.photo}</p>
         <h3>{labels.stay}</h3><p>{stay}</p>
       </section>
 
@@ -131,7 +173,13 @@ const jsonLd = {
       <section class="map-section wrap" id="reviews">
         <div class="map-copy">
           <h2>{labels.reviews}</h2>
+          {review && <p><strong>{reviewScore}</strong> · <a class="text-link" href={review.url}>{review.source}</a> · {planning.sourceDate} {review.readOn}</p>}
           <p><a class="text-link" href={map}>{labels.reviewsLink}</a></p>
+        </div>
+      </section>
+      <section class="map-section wrap" id="directions">
+        <div class="map-copy">
+          <h2>{planning.directions}</h2>
           <h3>{labels.location}</h3>
           <p>{place.address}</p>
           <a class="button button-ink" href={map}>{labels.map}</a>
@@ -162,7 +210,14 @@ const jsonLd = {
   .place-hero h1 { font-size: clamp(2.5rem, 7vw, 6.5rem); overflow-wrap: anywhere; }
   .place-hero .hero-lede { max-width: 52ch; }
   .amenities-section h2, .glance-band h2, .map-copy h2, .faq-section h2 { font-size: clamp(2rem, 5vw, 4.25rem); }
-  .glance-item dt { font-weight: 700; }
+  .hero-visit-hours { max-width: 52ch; line-height: 1.5; }
+  .hero-visit-hours a { text-decoration: underline; }
+  .place-facts { width: 100%; border-collapse: collapse; margin-block-start: 1.5rem; }
+  .place-facts th, .place-facts td { text-align: start; vertical-align: top; padding: .8rem .5rem; border-bottom: 1px solid var(--line); }
+  .place-facts th { width: 33%; }
+  .place-steps { padding-inline-start: 1.7rem; line-height: 1.65; }
+  .place-steps li { margin-block: .75rem; padding-inline-start: .25rem; }
+  #visit h2:not(:first-child) { margin-block-start: 2rem; }
   .place-hero .button { margin: 0.5rem 0.5rem 0 0; }
   .without-photo { background-color: #132a3a; min-height: 24rem; }
   .map-section { display: block; }
@@ -172,5 +227,4 @@ const jsonLd = {
   .place-gallery figure { margin: 1.5rem 0 0; max-width: 48rem; }
   .place-gallery img { display: block; width: auto; max-width: 100%; max-height: 36rem; height: auto; }
   .place-gallery figcaption { margin-block-start: .5rem; }
-  dd { margin: 0; }
 </style>
