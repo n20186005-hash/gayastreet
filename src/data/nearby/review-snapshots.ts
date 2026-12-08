@@ -5,6 +5,7 @@ interface ReviewSnapshot {
   url: string;
   readOn: string;
   snapshotMonth?: string;
+  listing?: string;
 }
 
 function googleSnapshot(score: string, count: number, url: string, snapshotMonth?: string): ReviewSnapshot {
@@ -13,6 +14,25 @@ function googleSnapshot(score: string, count: number, url: string, snapshotMonth
 }
 
 export const reviewSnapshots: Partial<Record<string, ReviewSnapshot>> = {
+  'sabah-state-mosque': googleSnapshot('4.7', 3345, 'https://wanderlog.com/place/details/5849'),
+  'mari-mari-sepanggar-island': {
+    ...googleSnapshot('4.3', 451, 'https://wanderlog.com/place/details/4549251/mari-mari-dive--lodge'),
+    listing: 'Mari Mari Dive & Lodge',
+  },
+  'kdca-cultural-village': googleSnapshot('4.5', 1419, 'https://wanderlog.com/place/details/3810730/koisaan-cultural-village-kcv'),
+  'tolungan-riverside': {
+    score: '4.7', count: 49, source: 'Google Maps · MyEnvironment',
+    url: 'https://myenvironment.my/penampang/tolungan-riverside/', readOn: '2026-12-08',
+  },
+  'murug-turug-waterfalls': {
+    score: '4.7', count: 520, source: 'Google Maps · Google Travel',
+    url: 'https://www.google.com/travel/hotels/entity/ChkIlMO-6rb0msALGg0vZy8xMXZwcGJ6YzB0EAE?gsas=1',
+    listing: 'Murug-Turug Eco Tourism (MTET)', readOn: '2026-12-08',
+  },
+  'mara-kara-hill': {
+    score: '5.0', count: 7, source: 'Google Maps · MyEnvironment',
+    url: 'https://myenvironment.my/tuaran/mara-kara-hill-and-eco-tourism/', readOn: '2026-12-08',
+  },
   'kota-kinabalu-central-market': googleSnapshot('4.2', 7321, 'https://dotryvisit.com/kota-kinabalu/p/kota-kinabalu-central-market-1rf3', '2026-11'),
   'handicraft-market': googleSnapshot('4.0', 13983, 'https://dotryvisit.com/kota-kinabalu/p/handicraft-market-14vi', '2026-11'),
   'kota-kinabalu-wetlands': googleSnapshot('4.0', 531, 'https://wanderlog.com/place/details/21730'),

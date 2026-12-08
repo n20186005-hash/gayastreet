@@ -1,4 +1,5 @@
 ---
+import { chromeLabels } from "../i18n/chrome";
 import { languages } from '../i18n/ui';
 
 interface Props {
@@ -12,11 +13,13 @@ const { current, slug } = Astro.props;
 const items = Object.entries(languages).map(([code, meta]) => ({
   code,
   label: meta.label,
+  name: meta.name,
+  htmlLang: meta.htmlLang,
   href: slug ? `/${code}/${slug}/` : `/${code}/`,
 }));
 ---
-<span class="lang-switch" role="group" aria-label="Language / 语言 / Bahasa">
+<span class="lang-switch" role="group" aria-label={chromeLabels[current].language}>
   {items.map((l) => (
-    <a href={l.href} aria-current={l.code === current ? 'page' : undefined}>{l.label}</a>
+    <a href={l.href} lang={l.htmlLang} hreflang={l.htmlLang} aria-label={l.name} aria-current={l.code === current ? 'page' : undefined}>{l.label}</a>
   ))}
 </span>

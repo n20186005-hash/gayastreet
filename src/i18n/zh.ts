@@ -16,7 +16,7 @@ export const zh: Translation = {
 ],
     lede: "规划亚庇加雅街：区分周日早市与周五、周六Api-Api夜市，核对来源时间差异，了解美食、停车和交通。",
     cta: "查看早市与夜市安排",
-    noteLabel: 'FIELD NOTE 01',
+    noteLabel: '游览笔记 01',
     noteName: 'Jalan Gaya',
     noteSub: '一条从早餐开始的城市散步',
   },
@@ -88,7 +88,7 @@ export const zh: Translation = {
   }
 ],
   market: {
-    eyebrow: 'THE SUNDAY WALK',
+    eyebrow: '周日逛市集',
     heading: ['先找香味，', '再决定往哪走。'],
     body: '从街口开始，不必急着完成路线。先绕到有蒸汽的摊位，买一份热早餐；再看一眼手工藤编、植物和本地小吃。市集的乐趣不在“买了什么”，而在每个摊位都把城市的日常摊在阳光里。',
     facts: [
@@ -107,13 +107,13 @@ export const zh: Translation = {
 ],
   },
   heritage: {
-    eyebrow: 'LOOK UP',
+    eyebrow: '抬头看建筑',
     heading: ['不要只看摊位，', '抬头看看老店屋。'],
     body: '五脚基把店铺、行人和天气连在一起。褪色的立面、窄窄的招牌、旧式百叶窗和深深的檐下阴影，是加雅街最安静的风景。',
     note: '← 走慢一点，建筑会开始说话。',
   },
   walk: {
-    eyebrow: 'A WALK DOWN JALAN GAYA',
+    eyebrow: '沿加雅街步行',
     heading: ['一条街，', '五种走法。'],
     items: [
   {
@@ -144,7 +144,7 @@ export const zh: Translation = {
 ],
   },
   practical: {
-    eyebrow: 'FIELD GUIDE',
+    eyebrow: '游览指南',
     heading: ['把实用信息', '放在口袋里。'],
     cards: [
   {
@@ -174,7 +174,7 @@ export const zh: Translation = {
 ],
   },
   food: {
-    eyebrow: 'AROUND THE BLOCK',
+    eyebrow: '街区美食',
     heading: ['周边美食，', '从一碗热汤开始。'],
     body: "比较当天菜单与商品。周日市场兼有购物和饮食，Api-Api以晚间食摊为主；请向摊主确认配料、饮食要求及价格。",
     link: '把味道放进地图 →',
@@ -197,7 +197,7 @@ export const zh: Translation = {
 ],
   },
   nearby: {
-    eyebrow: 'THINGS TO DO NEARBY',
+    eyebrow: '周边游览',
     heading: ['加雅街周边必做，', '半天刚刚好。'],
     items: [
   {
@@ -233,7 +233,7 @@ export const zh: Translation = {
 ],
   },
   amenities: {
-    eyebrow: 'PRACTICAL STUFF',
+    eyebrow: '实用信息',
     heading: ['银行、ATM 与', '街边实用设施。'],
     body: "向住宿方或附近店家确认适合的路线及厕所。人行道、人潮和雨后路况会影响通行，本指南不能保证全程无台阶。",
     items: [
@@ -269,7 +269,7 @@ export const zh: Translation = {
     lightbox: { ariaLabel: '照片大图', close: '关闭', prev: '上一张', next: '下一张' },
   },
   map: {
-    eyebrow: 'PIN THIS PLACE',
+    eyebrow: '地图与位置',
     heading: ['现在，', '知道往哪走了。'],
     body: '把这张地图留在手机里。真正抵达之后，从街口开始，跟着人声、香味和檐下的阴影走。',
     cta: '打开 Google Maps ↗',

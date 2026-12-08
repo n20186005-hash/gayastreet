@@ -16,7 +16,7 @@ export const ms: Translation = {
 ],
     lede: "Rancang Gaya Street: pasar pagi Ahad, Api-Api malam Jumaat/Sabtu, perbezaan waktu sumber, makanan, parkir dan arah perjalanan di Kota Kinabalu.",
     cta: "Bandingkan hari pasar",
-    noteLabel: 'FIELD NOTE 01',
+    noteLabel: 'Catatan perjalanan 01',
     noteName: 'Jalan Gaya',
     noteSub: 'Sebuah jalan-jalan bandar yang bermula dengan sarapan',
   },
@@ -88,7 +88,7 @@ export const ms: Translation = {
   }
 ],
   market: {
-    eyebrow: 'THE SUNDAY WALK',
+    eyebrow: 'Persiaran Ahad',
     heading: ['Cari aroma dahulu,', 'kemudian tentukan hala tuju.'],
     body: 'Mula di hujung jalan — tidak perlu tergesa-gesa. Dekati dahulu gerai yang berwap untuk sarapan panas, kemudian berihat di hadapan anyaman rotan, tumbuhan dan snek tempatan. Kesenangan pasar bukan pada apa yang anda beli, tetapi pada cara setiap gerai membentangkan kehidupan harian bandar di bawah matahari.',
     facts: [
@@ -107,13 +107,13 @@ export const ms: Translation = {
 ],
   },
   heritage: {
-    eyebrow: 'LOOK UP',
+    eyebrow: 'Lihat seni bina',
     heading: ['Jangan hanya melihat gerai —', 'angkat pandangan ke rumah kedai lama.'],
     body: 'Kaki lima menghubungkan kedai, pejalan kaki dan cuaca. Fasad pudar, papan tanda sempit, tingkap louver lama dan bayang dalam di bawah bumbung — pemandangan paling tenang di Gaya Street.',
     note: '← Berjalan perlahan, dan bangunan mula bercakap.',
   },
   walk: {
-    eyebrow: 'A WALK DOWN JALAN GAYA',
+    eyebrow: 'Berjalan di Jalan Gaya',
     heading: ['Satu jalan,', 'lima cara untuk berjalan.'],
     items: [
   {
@@ -144,7 +144,7 @@ export const ms: Translation = {
 ],
   },
   practical: {
-    eyebrow: 'FIELD GUIDE',
+    eyebrow: 'Panduan perjalanan',
     heading: ['Simpan maklumat praktikal', 'dalam poket anda.'],
     cards: [
   {
@@ -174,7 +174,7 @@ export const ms: Translation = {
 ],
   },
   food: {
-    eyebrow: 'AROUND THE BLOCK',
+    eyebrow: 'Sekitar Jalan Gaya',
     heading: ['Makanan enak berdekatan,', 'bermula dengan semangkuk sup panas.'],
     body: "Bandingkan menu dan barangan yang tersedia. Pasar Ahad menggabungkan belian dan makanan; Api-Api menumpukan makanan malam. Tanya ramuan, keperluan diet dan harga pada gerai.",
     link: 'Letakkan rasa pada peta →',
@@ -197,7 +197,7 @@ export const ms: Translation = {
 ],
   },
   nearby: {
-    eyebrow: 'THINGS TO DO NEARBY',
+    eyebrow: 'Aktiviti berdekatan',
     heading: ['Enam perkara berhampiran', 'Gaya Street — setengah hari.'],
     items: [
   {
@@ -233,7 +233,7 @@ export const ms: Translation = {
 ],
   },
   amenities: {
-    eyebrow: 'PRACTICAL STUFF',
+    eyebrow: 'Maklumat praktikal',
     heading: ['Bank, ATM dan kemudahan', 'berguna di sekeliling.'],
     body: "Sahkan laluan sesuai dan tandas dengan penginapan atau perniagaan berhampiran. Laluan, orang ramai dan permukaan basah boleh menjejaskan akses; panduan ini tidak menjamin laluan tanpa tangga.",
     items: [
@@ -269,7 +269,7 @@ export const ms: Translation = {
     lightbox: { ariaLabel: 'Pemapar foto', close: 'Tutup', prev: 'Sebelum', next: 'Seterusnya' },
   },
   map: {
-    eyebrow: 'PIN THIS PLACE',
+    eyebrow: 'Lokasi dalam peta',
     heading: ['Sekarang,', 'anda tahu ke mana hendak pergi.'],
     body: 'Simpan peta ini dalam telefon anda. Setibanya di sana, mulakan di hujung jalan dan ikuti suara, aroma dan bayang di bawah bumbung.',
     cta: 'Buka Google Maps ↗',

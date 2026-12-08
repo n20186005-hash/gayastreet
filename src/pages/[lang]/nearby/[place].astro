@@ -178,7 +178,7 @@ const jsonLd = {
       <section class="map-section wrap" id="reviews">
         <div class="map-copy">
           <h2>{labels.reviews}</h2>
-          {review && <p><strong>{reviewScore}</strong> · <a class="text-link" href={review.url}>{review.source}</a> · {review.snapshotMonth
+          {review && <p><strong>{reviewScore}</strong>{review.listing && ` · ${review.listing}`} · <a class="text-link" href={review.url}>{review.source}</a> · {review.snapshotMonth
             ? `${planning.snapshotMonth} ${review.snapshotMonth}`
             : `${planning.sourceDate} ${review.readOn}`}</p>}
           <p><a class="text-link" href={map}>{labels.reviewsLink}</a></p>

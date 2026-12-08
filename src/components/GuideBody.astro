@@ -1,4 +1,5 @@
 ---
+import { chromeLabels } from "../i18n/chrome";
 import MarketVisitorInfo from "./MarketVisitorInfo.astro";
 import { nearbyMap } from "../data/nearby";
 import NearbyLink from "./NearbyLink.astro";
@@ -29,7 +30,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
 ---
 <header class="site-header">
   <a class="brand" href={home} aria-label={t.brandAria}><img src="/gaya-mark.svg" alt={t.brandAria} width="42" height="42" /><span>GAYA STREET<br /><em>FIELD NOTES</em></span></a>
-  <nav aria-label="Navigation / 导航 / Navigasi"><a href={home}>{t.guide.back}</a><LanguageSwitcher current={lang} slug={guide.slug} /></nav>
+  <nav aria-label={chromeLabels[lang].navigation}><a href={home}>{t.guide.back}</a><LanguageSwitcher current={lang} slug={guide.slug} /></nav>
 </header>
 
 <main id="top">
@@ -37,7 +38,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <img class="hero-image" src={webp(guide.image, 1400)} srcset={srcset(guide.image)} sizes="100vw" alt={`${guide.hero.h1[0]} ${guide.hero.h1[1]}`} fetchpriority="high" decoding="async" />
     <div class="hero-shade"></div>
     <div class="hero-copy">
-      <nav class="guide-crumbs" aria-label="Breadcrumb"><a href={home}>{t.guide.crumbHome}</a><span>/</span><span>{guide.card.label}</span></nav>
+      <nav class="guide-crumbs" aria-label={chromeLabels[lang].breadcrumb}><a href={home}>{t.guide.crumbHome}</a><span>/</span><span>{guide.card.label}</span></nav>
       <p class="eyebrow light">{guide.hero.eyebrow}</p>
       <h1>{guide.hero.h1[0]}<br /><i>{guide.hero.h1[1]}</i></h1>
       <p class="hero-lede">{guide.hero.lede}</p>
@@ -100,7 +101,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   </section>
 
   <section class="sources-section wrap">
-    <div class="section-kicker"><span>{pad(guide.sections.length + 5)}</span><span>SOURCES</span></div>
+    <div class="section-kicker"><span>{pad(guide.sections.length + 5)}</span><span>{chromeLabels[lang].sources}</span></div>
     <div class="sources-grid">
       <div class="sources-intro"><p class="eyebrow">{t.sources.intro}</p><h2>{t.sources.heading[0]}<br /><i>{t.sources.heading[1]}</i></h2></div>
       <div class="sources-list">
