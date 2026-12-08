@@ -11,7 +11,8 @@
         "question": "Can I buy food to eat on the spot?",
         "answer": "Look for a stall selling prepared food. The wet-market rows mainly sell ingredients for cooking.",
         "hoursAdvice": "Go in the morning for the produce and wet-market aisles. Individual stalls set their trading hours.",
-        "feesAdvice": "Budget separately for any purchases at the stalls."
+        "feesAdvice": "Budget separately for any purchases at the stalls.",
+        "prepare": "Start with fresh food in the morning. Wear shoes with grip for the wet aisles and keep larger bags tucked in when traders are moving stock."
       },
       "ms": {
         "steps": [
@@ -22,7 +23,8 @@
         "question": "Bolehkah membeli makanan untuk dimakan terus?",
         "answer": "Cari gerai makanan siap. Lorong pasar basah lebih tertumpu pada bahan masakan.",
         "hoursAdvice": "Datang pada waktu pagi untuk lorong hasil tani dan pasar basah. Setiap gerai menetapkan waktu jualannya.",
-        "feesAdvice": "Sediakan belanja berasingan untuk pembelian di gerai."
+        "feesAdvice": "Sediakan belanja berasingan untuk pembelian di gerai.",
+        "prepare": "Mulakan dengan bahan segar pada waktu pagi. Pakai kasut bercengkaman di lorong basah dan rapatkan beg apabila peniaga mengalih stok."
       },
       "zh": {
         "steps": [
@@ -33,9 +35,11 @@
         "question": "有可以买来直接吃的东西吗？",
         "answer": "找卖熟食的摊位。湿货区主要经营需要烹煮的食材。",
         "hoursAdvice": "想逛蔬果和湿货区，早上到场。各摊位按自己的时间开档。",
-        "feesAdvice": "购买食材按摊位标价另付。"
+        "feesAdvice": "购买食材按摊位标价另付。",
+        "prepare": "早上先逛生鲜区。湿货通道穿防滑鞋，商贩搬货时把大包收在身侧。"
       }
-    }
+    },
+    "nextStop": "handicraft-market"
   },
   "handicraft-market": {
     "minutes": "30–45",
@@ -49,7 +53,8 @@
         "question": "How can I compare pearl souvenirs?",
         "answer": "Ask what kind of pearl is being sold, then compare pieces of similar size and finish at more than one stall.",
         "hoursAdvice": "Shop during the day and allow time to compare several craft stalls.",
-        "feesAdvice": "Pay vendors for any textiles, jewellery or crafts you choose."
+        "feesAdvice": "Pay vendors for any textiles, jewellery or crafts you choose.",
+        "prepare": "Bring a small bag for purchases. Ask before handling delicate pearl pieces or taking close-up photos of a stall."
       },
       "ms": {
         "steps": [
@@ -60,7 +65,8 @@
         "question": "Bagaimana membandingkan cenderamata mutiara?",
         "answer": "Tanya jenis mutiara dan bandingkan barang yang hampir sama saiz dan kemasannya di beberapa gerai.",
         "hoursAdvice": "Berbelanja pada waktu siang dan luangkan masa membandingkan beberapa gerai.",
-        "feesAdvice": "Bayar kepada peniaga untuk tekstil, barang kemas atau kraf pilihan."
+        "feesAdvice": "Bayar kepada peniaga untuk tekstil, barang kemas atau kraf pilihan.",
+        "prepare": "Bawa beg kecil untuk barang belian. Minta izin sebelum memegang mutiara atau mengambil foto dekat di gerai."
       },
       "zh": {
         "steps": [
@@ -71,9 +77,11 @@
         "question": "想买珍珠饰品，怎么比较？",
         "answer": "先问珍珠种类，再到不同摊位比较大小与做工相近的款式。",
         "hoursAdvice": "把手工艺市场排在白天，给比较不同店铺留出时间。",
-        "feesAdvice": "纺织品、首饰和手工艺品按店铺分别付费。"
+        "feesAdvice": "纺织品、首饰和手工艺品按店铺分别付费。",
+        "prepare": "带个小袋装采购品。试拿珍珠饰品或拍摊位特写前，先征得店家同意。"
       }
-    }
+    },
+    "nextStop": "kk-esplanade"
   },
   "jesselton-point-waterfront": {
     "minutes": "20–40",
@@ -87,7 +95,8 @@
         "question": "Can I walk into the old terminal to check in?",
         "answer": "For boat check-in, use the South Jetty meeting point and follow the operator’s instructions.",
         "hoursAdvice": "For a boat trip, use the check-in time on your South Jetty booking.",
-        "feesAdvice": "The boat, island fees and add-ons depend on your route. Ask the operator what your ticket includes."
+        "feesAdvice": "The boat, island fees and add-ons depend on your route. Ask the operator what your ticket includes.",
+        "prepare": "For a shoreline stroll, use the old Jetty frontage. For a boat trip, save the South Jetty booking details and keep time for port check-in."
       },
       "ms": {
         "steps": [
@@ -98,7 +107,8 @@
         "question": "Bolehkah daftar masuk di terminal lama?",
         "answer": "Untuk daftar masuk bot, pergi ke tempat pertemuan di Jeti Selatan dan ikut arahan pengendali.",
         "hoursAdvice": "Untuk perjalanan bot, ikut waktu daftar masuk dalam tempahan Jeti Selatan.",
-        "feesAdvice": "Tambang bot, fi pulau dan tambahan mengikut laluan. Tanya pengendali perkara yang termasuk dalam tiket."
+        "feesAdvice": "Tambang bot, fi pulau dan tambahan mengikut laluan. Tanya pengendali perkara yang termasuk dalam tiket.",
+        "prepare": "Untuk berjalan di pesisir, gunakan bahagian hadapan jeti lama. Jika menaiki bot, simpan butiran tempahan Jeti Selatan dan sediakan masa untuk mendaftar masuk."
       },
       "zh": {
         "steps": [
@@ -109,9 +119,11 @@
         "question": "能在旧码头办理登船手续吗？",
         "answer": "请去运营方指定的 South Jetty 集合点报到。",
         "hoursAdvice": "乘船按 South Jetty 订单上的报到时间到场。",
-        "feesAdvice": "船费、上岛费与加购项目按航线结算，订票时问清包含内容。"
+        "feesAdvice": "船费、上岛费与加购项目按航线结算，订票时问清包含内容。",
+        "prepare": "沿海散步走旧码头临街一侧。要出海就把 South Jetty 的订单离线保存，给港区报到预留时间。"
       }
-    }
+    },
+    "nextStop": "kk-esplanade"
   },
   "kk-esplanade": {
     "minutes": "20–40",
@@ -125,7 +137,8 @@
         "question": "Where should I go if it starts raining?",
         "answer": "Return towards Wisma Merdeka and leave the exposed viewing platform until the rain eases.",
         "hoursAdvice": "Visit in daylight for a clear view of the sculptures or before sunset for the shoreline.",
-        "feesAdvice": "The promenade is a public walking stop."
+        "feesAdvice": "The promenade is a public walking stop.",
+        "prepare": "Start before sunset if you want to see both the sculptures and the shoreline. Put the shorter promenade walk before a longer dinner stop."
       },
       "ms": {
         "steps": [
@@ -136,7 +149,8 @@
         "question": "Ke mana jika hujan turun?",
         "answer": "Kembali ke arah Wisma Merdeka dan tinggalkan pelantar terbuka sehingga hujan reda.",
         "hoursAdvice": "Datang pada waktu siang untuk melihat arca dengan jelas atau sebelum matahari terbenam untuk menikmati pesisir.",
-        "feesAdvice": "Esplanad ini ialah laluan berjalan kaki awam."
+        "feesAdvice": "Esplanad ini ialah laluan berjalan kaki awam.",
+        "prepare": "Mulakan sebelum senja untuk melihat arca dan pesisir. Susun jalan singkat di esplanad sebelum berhenti makan malam."
       },
       "zh": {
         "steps": [
@@ -147,9 +161,11 @@
         "question": "突然下雨去哪里躲一下？",
         "answer": "往 Wisma Merdeka 方向返回，等雨势减弱再回到露天观景台。",
         "hoursAdvice": "白天容易看清雕塑，想看海滨晚霞就在日落前到。",
-        "feesAdvice": "这里是公共海滨步道。"
+        "feesAdvice": "这里是公共海滨步道。",
+        "prepare": "想同时看雕塑和海岸，就在日落前开始步行。先在步道短停，再安排一顿时间较长的晚餐。"
       }
-    }
+    },
+    "nextStop": "the-waterfront"
   },
   "the-waterfront": {
     "minutes": "45–90",
@@ -163,7 +179,8 @@
         "question": "Where should I sit if rain is forecast?",
         "answer": "Ask for covered seating with a clear view west. Check where the roof ends before choosing an outside table.",
         "hoursAdvice": "Choose an early evening walk and use your chosen restaurant’s service hours for dinner.",
-        "feesAdvice": "Dining and drinks are paid separately at each restaurant."
+        "feesAdvice": "Dining and drinks are paid separately at each restaurant.",
+        "prepare": "Choose a table after looking at the west-facing view from the walkway. For a seaside dinner at sunset, book the covered outdoor area with your restaurant."
       },
       "ms": {
         "steps": [
@@ -174,7 +191,8 @@
         "question": "Di mana patut duduk jika hujan diramal?",
         "answer": "Minta tempat berbumbung dengan pandangan ke barat. Lihat sejauh mana bumbung melindungi meja luar sebelum memilih tempat.",
         "hoursAdvice": "Pilih waktu awal petang untuk berjalan dan ikut waktu restoran pilihan untuk makan malam.",
-        "feesAdvice": "Bayaran makanan dan minuman dibuat di restoran masing-masing."
+        "feesAdvice": "Bayaran makanan dan minuman dibuat di restoran masing-masing.",
+        "prepare": "Lihat pandangan ke barat dari laluan awam sebelum memilih meja. Untuk makan malam ketika senja, tempah tempat luar berbumbung dengan restoran."
       },
       "zh": {
         "steps": [
@@ -185,9 +203,11 @@
         "question": "天气预报有雨，应该怎么选座？",
         "answer": "优先问有没有朝西的有顶桌位。选室外座前看看屋檐是否能完全遮住桌面。",
         "hoursAdvice": "傍晚先走海滨，晚餐按选定餐厅的营业时间安排。",
-        "feesAdvice": "餐饮消费按各家菜单结算。"
+        "feesAdvice": "餐饮消费按各家菜单结算。",
+        "prepare": "先从步道看看朝西的视线，再决定桌位。想在日落时用餐，可向餐厅预约能看海的有顶外座。"
       }
-    }
+    },
+    "nextStop": "kk-esplanade"
   },
   "kota-kinabalu-wetlands": {
     "minutes": "45–75",
@@ -199,7 +219,8 @@
           "Pause at wider viewpoints and return"
         ],
         "question": "What should I bring for birdwatching?",
-        "answer": "Bring binoculars and walk quietly. Pause where the boardwalk widens so other visitors can pass."
+        "answer": "Bring binoculars and walk quietly. Pause where the boardwalk widens so other visitors can pass.",
+        "prepare": "Pick a morning visit for a quieter boardwalk. Take binoculars, water and insect repellent, and use wider spots when stopping to look for birds."
       },
       "ms": {
         "steps": [
@@ -208,7 +229,8 @@
           "Singgah di ruang tinjau yang luas dan kembali"
         ],
         "question": "Apa yang perlu dibawa untuk melihat burung?",
-        "answer": "Bawa teropong dan berjalan dengan senyap. Berhenti di bahagian laluan yang lebar supaya pelawat lain boleh lalu."
+        "answer": "Bawa teropong dan berjalan dengan senyap. Berhenti di bahagian laluan yang lebar supaya pelawat lain boleh lalu.",
+        "prepare": "Pilih lawatan pagi untuk laluan papan yang lebih tenang. Bawa teropong, air dan penghalau serangga, dan berhenti di bahagian yang lebar untuk melihat burung."
       },
       "zh": {
         "steps": [
@@ -217,9 +239,11 @@
           "在较宽处观察后折返"
         ],
         "question": "观鸟需要带什么？",
-        "answer": "带望远镜，沿途放轻脚步。在栈道较宽处停下，给其他游客让路。"
+        "answer": "带望远镜，沿途放轻脚步。在栈道较宽处停下，给其他游客让路。",
+        "prepare": "把湿地排在早上，从容走木栈道。带望远镜、饮水和驱虫用品，在较宽处停下来观鸟。"
       }
-    }
+    },
+    "nextStop": "city-mosque"
   },
   "city-mosque": {
     "minutes": "25–45",
@@ -231,7 +255,8 @@
           "Finish at an exterior viewpoint"
         ],
         "question": "Can I visit on a Friday morning?",
-        "answer": "Friday is closed to sightseeing. Use another day and plan around the published visitor sessions."
+        "answer": "Friday is closed to sightseeing. Use another day and plan around the published visitor sessions.",
+        "prepare": "Build your trip around one visitor session. Wear modest clothes before arriving at Jalan Pasir and leave time for registration."
       },
       "ms": {
         "steps": [
@@ -240,7 +265,8 @@
           "Akhiri di sudut pandang luaran"
         ],
         "question": "Bolehkah datang pagi Jumaat?",
-        "answer": "Lawatan pelancong ditutup pada Jumaat. Pilih hari lain mengikut waktu lawatan yang diterbitkan."
+        "answer": "Lawatan pelancong ditutup pada Jumaat. Pilih hari lain mengikut waktu lawatan yang diterbitkan.",
+        "prepare": "Pilih satu sesi pelawat. Pakai pakaian sopan sebelum tiba di Jalan Pasir dan sediakan masa untuk pendaftaran."
       },
       "zh": {
         "steps": [
@@ -249,9 +275,11 @@
           "最后找一个外观机位"
         ],
         "question": "周五上午能参观吗？",
-        "answer": "周五暂停观光，请换一天，按公布的访客时段安排。"
+        "answer": "周五暂停观光，请换一天，按公布的访客时段安排。",
+        "prepare": "先选一个访客开放场次。到 Jalan Pasir 前穿好得体衣物，并给现场登记留出时间。"
       }
-    }
+    },
+    "nextStop": "kota-kinabalu-wetlands"
   },
   "sabah-state-mosque": {
     "minutes": "20–40",
@@ -263,7 +291,8 @@
           "Move to a public angle for the minaret"
         ],
         "question": "What should I wear for a visit?",
-        "answer": "Wear clothes that cover the shoulders and legs, then follow staff instructions before entering prayer areas."
+        "answer": "Wear clothes that cover the shoulders and legs, then follow staff instructions before entering prayer areas.",
+        "prepare": "Keep indoor sightseeing outside worship periods and use the forecourt for the first view of the dome. The Sembulan memorial is a separate stop."
       },
       "ms": {
         "steps": [
@@ -272,7 +301,8 @@
           "Cari sudut awam untuk melihat menara"
         ],
         "question": "Apakah pakaian untuk lawatan?",
-        "answer": "Pakai pakaian yang menutup bahu dan kaki, kemudian ikut arahan petugas sebelum memasuki ruang solat."
+        "answer": "Pakai pakaian yang menutup bahu dan kaki, kemudian ikut arahan petugas sebelum memasuki ruang solat.",
+        "prepare": "Rancang lawatan dalaman di luar waktu ibadat dan lihat kubah dari halaman dahulu. Tugu peringatan Sembulan ialah persinggahan tersendiri."
       },
       "zh": {
         "steps": [
@@ -281,9 +311,11 @@
           "换到公共区域看宣礼塔"
         ],
         "question": "参观应该怎么穿？",
-        "answer": "选能遮住肩部和腿部的衣物，进入礼拜区前遵循现场着装指引。"
+        "answer": "选能遮住肩部和腿部的衣物，进入礼拜区前遵循现场着装指引。",
+        "prepare": "把入内参观排在礼拜时段之外，先从前场看穹顶。森布兰的双六纪念碑可另作一站。"
       }
-    }
+    },
+    "nextStop": "double-six-monument"
   },
   "sabah-state-museum-heritage-village": {
     "minutes": "60–120",
@@ -295,7 +327,8 @@
           "Add the railway gallery if open"
         ],
         "question": "Can I step inside every heritage house?",
-        "answer": "Use the signed paths and enter only houses open to visitors. Compare closed houses from the path."
+        "answer": "Use the signed paths and enter only houses open to visitors. Compare closed houses from the path.",
+        "prepare": "Give the open heritage houses the longest part of your visit. Wear walking shoes for the outdoor paths and keep an indoor gallery visit separate."
       },
       "ms": {
         "steps": [
@@ -304,7 +337,8 @@
           "Tambah Galeri Keretapi jika dibuka"
         ],
         "question": "Bolehkah masuk ke setiap rumah warisan?",
-        "answer": "Ikut laluan bertanda dan masuk hanya ke rumah yang dibuka. Lihat rumah yang ditutup dari laluan."
+        "answer": "Ikut laluan bertanda dan masuk hanya ke rumah yang dibuka. Lihat rumah yang ditutup dari laluan.",
+        "prepare": "Luangkan masa paling lama di rumah warisan yang dibuka. Pakai kasut berjalan untuk laluan luar dan asingkan lawatan galeri dalaman."
       },
       "zh": {
         "steps": [
@@ -313,9 +347,11 @@
           "铁路展馆开放时再加一站"
         ],
         "question": "每栋传统民居都能进去吗？",
-        "answer": "沿指定路径走，只进入开放的房屋。关闭的民居从外面比较结构。"
+        "answer": "沿指定路径走，只进入开放的房屋。关闭的民居从外面比较结构。",
+        "prepare": "把最多时间留给开放的文化村民居。园区以户外步行为主，穿好走的鞋，展馆则单独留时间。"
       }
-    }
+    },
+    "nextStop": "sabah-art-gallery"
   },
   "sabah-art-gallery": {
     "minutes": "45–75",
@@ -327,7 +363,8 @@
           "Return to the forecourt for the motif panels"
         ],
         "question": "Is the building worth a stop without a long gallery visit?",
-        "answer": "Yes. The basket silhouette and patterned panels are visible from the accessible forecourt."
+        "answer": "Yes. The basket silhouette and patterned panels are visible from the accessible forecourt.",
+        "prepare": "Give the exterior a few minutes before entering. Check the exhibition room listings first and prioritise the galleries that fit your time."
       },
       "ms": {
         "steps": [
@@ -336,7 +373,8 @@
           "Kembali ke halaman untuk melihat panel motif"
         ],
         "question": "Berbaloi singgah jika tiada masa lama di galeri?",
-        "answer": "Ya. Bentuk bakul dan panel bercorak dapat dilihat dari halaman yang dibuka."
+        "answer": "Ya. Bentuk bakul dan panel bercorak dapat dilihat dari halaman yang dibuka.",
+        "prepare": "Luangkan beberapa minit melihat bangunan luar dahulu. Semak senarai bilik pameran dan utamakan galeri yang sesuai dengan masa anda."
       },
       "zh": {
         "steps": [
@@ -345,9 +383,11 @@
           "回到前场观察外墙饰板"
         ],
         "question": "没时间久逛展厅，还值得去吗？",
-        "answer": "值得。从开放前场就能看到篮形轮廓和有纹样的饰板。"
+        "answer": "值得。从开放前场就能看到篮形轮廓和有纹样的饰板。",
+        "prepare": "进馆前先在前场看几分钟建筑。入馆后先看展厅目录，按时间挑最想看的当期展览。"
       }
-    }
+    },
+    "nextStop": "petrosains-playsmart-kota-kinabalu"
   },
   "double-six-monument": {
     "minutes": "25–50",
@@ -359,7 +399,8 @@
           "Continue to the gallery entrance"
         ],
         "question": "What should I read before entering the gallery?",
-        "answer": "Start with the outdoor inscription for the date and names. Use those details to follow the events inside."
+        "answer": "Start with the outdoor inscription for the date and names. Use those details to follow the events inside.",
+        "prepare": "Read the outdoor inscription before entering the gallery. Leave the main path clear when stopping to read or photograph the memorial."
       },
       "ms": {
         "steps": [
@@ -368,7 +409,8 @@
           "Terus ke pintu galeri"
         ],
         "question": "Apa yang patut dibaca sebelum masuk galeri?",
-        "answer": "Mulakan dengan inskripsi luar untuk tarikh dan nama. Gunakannya untuk memahami peristiwa di galeri."
+        "answer": "Mulakan dengan inskripsi luar untuk tarikh dan nama. Gunakannya untuk memahami peristiwa di galeri.",
+        "prepare": "Baca inskripsi luar sebelum masuk galeri. Beri laluan semasa berhenti untuk membaca atau mengambil gambar tugu."
       },
       "zh": {
         "steps": [
@@ -377,9 +419,11 @@
           "再走向展馆入口"
         ],
         "question": "进展馆前先看什么？",
-        "answer": "先读室外碑文上的日期和姓名，再带着这些信息看馆内叙事。"
+        "answer": "先读室外碑文上的日期和姓名，再带着这些信息看馆内叙事。",
+        "prepare": "先读室外碑文再进展馆。停下来阅读或拍照时，给通道留出空间。"
       }
-    }
+    },
+    "nextStop": "sabah-state-mosque"
   },
   "tanjung-aru-beach": {
     "minutes": "45–90",
@@ -393,7 +437,8 @@
         "question": "How do I arrange a ride after sunset?",
         "answer": "Agree on a pickup at the public entrance before walking onto the sand. Keep the entrance name handy for your driver.",
         "hoursAdvice": "Arrive before sunset so you can identify the public exit in daylight.",
-        "feesAdvice": "Use the public beach approach. Food, rides and resort services are separate expenses."
+        "feesAdvice": "Use the public beach approach. Food, rides and resort services are separate expenses.",
+        "prepare": "Leave enough daylight to choose a dry-sand viewing point and find the exit. Keep footwear handy for the walk back to the road."
       },
       "ms": {
         "steps": [
@@ -404,7 +449,8 @@
         "question": "Bagaimana mengatur kenderaan selepas senja?",
         "answer": "Tetapkan jemputan di pintu awam sebelum ke pasir. Simpan nama pintu itu untuk pemandu.",
         "hoursAdvice": "Tiba sebelum matahari terbenam supaya pintu keluar awam mudah dilihat.",
-        "feesAdvice": "Gunakan laluan pantai awam. Makanan, kenderaan dan perkhidmatan resort ialah belanja berasingan."
+        "feesAdvice": "Gunakan laluan pantai awam. Makanan, kenderaan dan perkhidmatan resort ialah belanja berasingan.",
+        "prepare": "Tiba ketika masih cerah untuk memilih sudut di pasir kering dan mencari pintu keluar. Simpan kasut untuk berjalan semula ke jalan."
       },
       "zh": {
         "steps": [
@@ -415,9 +461,11 @@
         "question": "看完日落怎么叫车回城？",
         "answer": "上沙滩前先约好在公共入口上车，把入口名称发给司机。",
         "hoursAdvice": "日落前到场，趁天亮先认清公共出入口。",
-        "feesAdvice": "从公共入口进沙滩，餐饮、交通和度假设施各自结算。"
+        "feesAdvice": "从公共入口进沙滩，餐饮、交通和度假设施各自结算。",
+        "prepare": "趁天亮选好干沙上的观景处，先认清出口。回到道路那一段要走路，把鞋留在手边。"
       }
-    }
+    },
+    "nextStop": "kk-esplanade"
   },
   "aquarium-marine-museum": {
     "minutes": "45–75",
@@ -429,7 +477,8 @@
           "Finish at the live aquarium tanks"
         ],
         "question": "What should I do if I arrive during the midday break?",
-        "answer": "Plan your entry for the next afternoon session. Friday’s morning session ends earlier than the other open days."
+        "answer": "Plan your entry for the next afternoon session. Friday’s morning session ends earlier than the other open days.",
+        "prepare": "Plan for a morning or afternoon session rather than entering at midday. Tell the driver to go to Institut Marin Borneo inside the campus."
       },
       "ms": {
         "steps": [
@@ -438,7 +487,8 @@
           "Akhiri di tangki akuarium hidup"
         ],
         "question": "Bagaimana jika tiba ketika rehat tengah hari?",
-        "answer": "Atur kemasukan pada sesi petang. Sesi pagi Jumaat berakhir lebih awal daripada hari buka yang lain."
+        "answer": "Atur kemasukan pada sesi petang. Sesi pagi Jumaat berakhir lebih awal daripada hari buka yang lain.",
+        "prepare": "Pilih sesi pagi atau petang dan elakkan rehat tengah hari. Beritahu pemandu supaya menuju Institut Marin Borneo di dalam kampus."
       },
       "zh": {
         "steps": [
@@ -447,9 +497,11 @@
           "最后走到活体水族展缸"
         ],
         "question": "午休时间抵达怎么办？",
-        "answer": "改在下午开放时段入场。周五上午场结束较早。"
+        "answer": "改在下午开放时段入场。周五上午场结束较早。",
+        "prepare": "选上午或下午的开放时段，避开午间休息。上车时就告诉司机去校内的 Institut Marin Borneo。"
       }
-    }
+    },
+    "nextStop": "menara-tun-mustapha"
   },
   "menara-tun-mustapha": {
     "minutes": "20–35",
@@ -463,7 +515,8 @@
         "question": "Do I need a ticket for the exterior stop?",
         "answer": "View the tower from the public approach. Ask separately about any indoor or gallery visit.",
         "hoursAdvice": "Plan a daylight exterior stop. Gallery or office access is arranged separately.",
-        "feesAdvice": "The public exterior viewpoint and any separately arranged indoor visit are distinct."
+        "feesAdvice": "The public exterior viewpoint and any separately arranged indoor visit are distinct.",
+        "prepare": "Treat this as an exterior architecture stop. Use public viewpoints for the tower silhouette and keep building entrances clear."
       },
       "ms": {
         "steps": [
@@ -474,7 +527,8 @@
         "question": "Perlukah tiket untuk melihat bahagian luar?",
         "answer": "Lihat dari laluan awam. Tanya secara berasingan tentang lawatan dalaman atau galeri.",
         "hoursAdvice": "Rancang lawatan luar pada waktu siang. Akses galeri atau pejabat diatur secara berasingan.",
-        "feesAdvice": "Sudut pandang awam di luar dan lawatan dalaman ialah dua urusan berasingan."
+        "feesAdvice": "Sudut pandang awam di luar dan lawatan dalaman ialah dua urusan berasingan.",
+        "prepare": "Rancang sebagai lawatan seni bina luar. Gunakan sudut awam untuk melihat siluet menara dan jangan menghalang pintu bangunan."
       },
       "zh": {
         "steps": [
@@ -485,9 +539,11 @@
         "question": "只看外观需要买票吗？",
         "answer": "沿公共入口看外观即可。要进室内或展馆，请另问参观安排。",
         "hoursAdvice": "白天看建筑外观。参观展馆或进入办公区域另行安排。",
-        "feesAdvice": "外观行程从公共视角看塔楼，室内参观单独查询。"
+        "feesAdvice": "外观行程从公共视角看塔楼，室内参观单独查询。",
+        "prepare": "这站以看建筑外观为主。在公共位置取全景，别占着办公楼出入口停留。"
       }
-    }
+    },
+    "nextStop": "aquarium-marine-museum"
   },
   "petrosains-playsmart-kota-kinabalu": {
     "minutes": "45–75",
@@ -499,7 +555,8 @@
           "Return to the simulators after the demonstration area"
         ],
         "question": "Can I plan a visit on a public holiday?",
-        "answer": "PlaySmart closes on public holidays. Pick another date and allow for shorter weekend hours."
+        "answer": "PlaySmart closes on public holidays. Pick another date and allow for shorter weekend hours.",
+        "prepare": "Give children time at one hands-on station before moving to another. Weekend sessions end earlier, so start with the activity they most want to try."
       },
       "ms": {
         "steps": [
@@ -508,7 +565,8 @@
           "Kembali ke simulator selepas kawasan demonstrasi"
         ],
         "question": "Bolehkah datang pada cuti umum?",
-        "answer": "PlaySmart tutup pada cuti umum. Pilih tarikh lain dan ambil kira waktu lebih singkat pada hujung minggu."
+        "answer": "PlaySmart tutup pada cuti umum. Pilih tarikh lain dan ambil kira waktu lebih singkat pada hujung minggu.",
+        "prepare": "Beri kanak-kanak masa di satu stesen sebelum berpindah. Sesi hujung minggu tamat lebih awal, jadi mulakan dengan aktiviti kegemaran mereka."
       },
       "zh": {
         "steps": [
@@ -517,9 +575,11 @@
           "看完演示区再去模拟器"
         ],
         "question": "公共假日能去吗？",
-        "answer": "PlaySmart 在公共假日关闭。改日到访时也请留意周末开放时间较短。"
+        "answer": "PlaySmart 在公共假日关闭。改日到访时也请留意周末开放时间较短。",
+        "prepare": "先让孩子玩完整一个互动项目再换下一站。周末结束较早，把最想玩的体验放在前面。"
       }
-    }
+    },
+    "nextStop": "sabah-art-gallery"
   },
   "mari-mari-cultural-village": {
     "minutes": "120–180",
@@ -531,7 +591,8 @@
           "Finish with the scheduled demonstration or performance"
         ],
         "question": "What should I tell the driver when booking the return?",
-        "answer": "Use the cultural village reception in Inanam as your pickup point. Agree on the collection time around your booked tour."
+        "answer": "Use the cultural village reception in Inanam as your pickup point. Agree on the collection time around your booked tour.",
+        "prepare": "Book a session that leaves time for the drive to Inanam. Wear covered shoes for uneven woodland paths and carry insect repellent."
       },
       "ms": {
         "steps": [
@@ -540,7 +601,8 @@
           "Akhiri dengan demonstrasi atau persembahan berjadual"
         ],
         "question": "Apakah lokasi untuk menempah kenderaan pulang?",
-        "answer": "Gunakan tempat sambutan kampung budaya di Inanam dan tetapkan waktu mengikut tempahan lawatan."
+        "answer": "Gunakan tempat sambutan kampung budaya di Inanam dan tetapkan waktu mengikut tempahan lawatan.",
+        "prepare": "Tempah sesi yang memberi masa cukup untuk perjalanan ke Inanam. Pakai kasut bertutup untuk laluan hutan tidak rata dan bawa penghalau serangga."
       },
       "zh": {
         "steps": [
@@ -549,9 +611,11 @@
           "用预约场次的演示或表演收尾"
         ],
         "question": "回程要把哪里设成上车点？",
-        "answer": "把 Inanam 的文化村接待处设为上车点，按导览预计结束时间与司机约好。"
+        "answer": "把 Inanam 的文化村接待处设为上车点，按导览预计结束时间与司机约好。",
+        "prepare": "选场次时先算好前往 Inanam 的车程。林地小径有起伏，穿包脚鞋并带驱虫用品。"
       }
-    }
+    },
+    "nextStop": "aquascape-center-kk"
   },
   "mari-mari-sepanggar-island": {
     "minutes": "180–300",
@@ -565,7 +629,8 @@
         "question": "What should I keep handy on the island?",
         "answer": "Keep your boat confirmation and return time offline, and carry drinking water in a dry bag.",
         "hoursAdvice": "Plan around the operator’s outbound and return boats.",
-        "feesAdvice": "Use the booking for the boat transfer and selected beach activities. Check what is included before choosing extras."
+        "feesAdvice": "Use the booking for the boat transfer and selected beach activities. Check what is included before choosing extras.",
+        "prepare": "Pack your boat confirmation, water and a dry bag. Agree on your return boat before leaving the mainland and note the pickup on arrival."
       },
       "ms": {
         "steps": [
@@ -576,7 +641,8 @@
         "question": "Apakah yang patut dibawa di pulau?",
         "answer": "Simpan butiran tempahan dan waktu pulang di luar talian. Bawa air minum dalam beg kalis air.",
         "hoursAdvice": "Rancang mengikut bot pergi dan pulang pengendali.",
-        "feesAdvice": "Gunakan tempahan untuk perjalanan bot dan aktiviti pantai pilihan. Semak kandungan pakej sebelum menambah aktiviti."
+        "feesAdvice": "Gunakan tempahan untuk perjalanan bot dan aktiviti pantai pilihan. Semak kandungan pakej sebelum menambah aktiviti.",
+        "prepare": "Bawa butiran bot, air dan beg kalis air. Tetapkan bot pulang sebelum meninggalkan tanah besar dan kenal pasti tempat jemput apabila tiba."
       },
       "zh": {
         "steps": [
@@ -587,9 +653,11 @@
         "question": "上岛要把什么随身带着？",
         "answer": "离线保存船票和回程时间，把饮用水装进防水袋随身携带。",
         "hoursAdvice": "按船家往返船班安排当天行程。",
-        "feesAdvice": "船运和海滩项目按套餐选择，订额外活动前先看套餐内容。"
+        "feesAdvice": "船运和海滩项目按套餐选择，订额外活动前先看套餐内容。",
+        "prepare": "带好船票、饮水和防水袋。出发前约定回程船，上岛后先认清上船地点。"
       }
-    }
+    },
+    "nextStop": "jesselton-point-waterfront"
   },
   "aquascape-center-kk": {
     "minutes": "45–90",
@@ -601,7 +669,8 @@
           "Ask at reception about feeding or a staffed session"
         ],
         "question": "Can I feed the fish on my own?",
-        "answer": "Join the staffed feeding session when offered. Keep outside food out of the tanks."
+        "answer": "Join the staffed feeding session when offered. Keep outside food out of the tanks.",
+        "prepare": "Start indoors with the freshwater exhibits. Ask about the timing and booking of feeding or swimming activities at reception."
       },
       "ms": {
         "steps": [
@@ -610,7 +679,8 @@
           "Tanya kaunter tentang sesi memberi makanan"
         ],
         "question": "Bolehkah memberi ikan makan sendiri?",
-        "answer": "Sertai sesi bersama petugas apabila ditawarkan. Jangan masukkan makanan luar ke tangki."
+        "answer": "Sertai sesi bersama petugas apabila ditawarkan. Jangan masukkan makanan luar ke tangki.",
+        "prepare": "Mulakan dengan pameran air tawar. Tanya di kaunter tentang waktu dan tempahan sesi memberi makan atau berenang."
       },
       "zh": {
         "steps": [
@@ -619,9 +689,11 @@
           "在接待处询问喂鱼活动"
         ],
         "question": "可以自己带食物喂鱼吗？",
-        "answer": "参加由工作人员安排的喂鱼活动，别把外带食物投入水槽。"
+        "answer": "参加由工作人员安排的喂鱼活动，别把外带食物投入水槽。",
+        "prepare": "先进淡水展区。想看喂鱼或参加与鱼同游，先在接待处问当天场次和预约要求。"
       }
-    }
+    },
+    "nextStop": "mari-mari-cultural-village"
   },
   "monsopiad-heritage-village": {
     "minutes": "60–90",
@@ -635,7 +707,8 @@
         "question": "Which stop best explains rice storage?",
         "answer": "Start at the raised granary and compare it with the tools displayed in the main house.",
         "hoursAdvice": "Book the visit through the heritage village and reserve time for the granary and main house.",
-        "feesAdvice": "Ask the village for its current admission and guided visit options when choosing your session."
+        "feesAdvice": "Ask the village for its current admission and guided visit options when choosing your session.",
+        "prepare": "Begin with the granary and main house when travelling with children. Decide separately whether to include the burial-related display."
       },
       "ms": {
         "steps": [
@@ -646,7 +719,8 @@
         "question": "Di mana belajar tentang penyimpanan padi?",
         "answer": "Mulakan di jelapang bertiang dan bandingkan dengan alat yang dipamerkan di rumah utama.",
         "hoursAdvice": "Tempah melalui kampung warisan dan luangkan masa untuk jelapang serta rumah utama.",
-        "feesAdvice": "Tanya kampung tentang pilihan tiket dan lawatan berpandu semasa memilih sesi."
+        "feesAdvice": "Tanya kampung tentang pilihan tiket dan lawatan berpandu semasa memilih sesi.",
+        "prepare": "Mulakan di jelapang dan rumah utama apabila bersama kanak-kanak. Tentukan secara berasingan sama ada mahu melihat pameran berkaitan pengebumian."
       },
       "zh": {
         "steps": [
@@ -657,9 +731,11 @@
         "question": "在哪里最容易看懂稻谷怎么储存？",
         "answer": "先看架高谷仓，再与主屋展示的处理稻米工具对照。",
         "hoursAdvice": "通过文化村安排到访，给谷仓与主屋各留一段参观时间。",
-        "feesAdvice": "选场次时向文化村查询入场与导览选项。"
+        "feesAdvice": "选场次时向文化村查询入场与导览选项。",
+        "prepare": "带孩子先看谷仓与主屋，涉及人体遗存的展陈另作选择。"
       }
-    }
+    },
+    "nextStop": "kdca-cultural-village"
   },
   "lok-kawi-wildlife-park": {
     "minutes": "90–150",
@@ -671,7 +747,8 @@
           "Add the botanical trail separately"
         ],
         "question": "Can I plan around an animal presentation?",
-        "answer": "Ask at the entrance about that day’s presentation schedule before choosing your first enclosure."
+        "answer": "Ask at the entrance about that day’s presentation schedule before choosing your first enclosure.",
+        "prepare": "Bring cash for walk-in admission, plus water and insect repellent for the outdoor paths. Pick the enclosures you want to see before adding the botanical route."
       },
       "ms": {
         "steps": [
@@ -680,7 +757,8 @@
           "Tambah denai botani secara berasingan"
         ],
         "question": "Bolehkah merancang mengikut persembahan haiwan?",
-        "answer": "Tanya jadual persembahan hari itu di pintu masuk sebelum memilih kandang pertama."
+        "answer": "Tanya jadual persembahan hari itu di pintu masuk sebelum memilih kandang pertama.",
+        "prepare": "Bawa wang tunai untuk tiket di pintu masuk, air dan penghalau serangga untuk laluan luar. Pilih kandang yang ingin dilihat sebelum menambah denai botani."
       },
       "zh": {
         "steps": [
@@ -689,9 +767,11 @@
           "另留时间走植物园步道"
         ],
         "question": "想看动物展示怎么排路线？",
-        "answer": "进门先问当天的展示时刻，再选择最顺路的展区作为第一站。"
+        "answer": "进门先问当天的展示时刻，再选择最顺路的展区作为第一站。",
+        "prepare": "现场购票带现金，走户外路线带饮水和驱虫用品。先挑想看的动物区，再决定要不要加走植物园。"
       }
-    }
+    },
+    "nextStop": "monsopiad-heritage-village"
   },
   "kdca-cultural-village": {
     "minutes": "60–120",
@@ -705,7 +785,8 @@
         "question": "What should I ask about before taking a group?",
         "answer": "Tell KDCA your group size and ask which guided activities are included in the selected slot.",
         "hoursAdvice": "Use the session agreed with KDCA for guided activities and demonstrations.",
-        "feesAdvice": "Grounds access and guided programmes are separate arrangements. Book the activities you need."
+        "feesAdvice": "Grounds access and guided programmes are separate arrangements. Book the activities you need.",
+        "prepare": "Give the association your group size when booking. Put one guided programme first so there is time to ask about the architecture rather than rushing all the stops."
       },
       "ms": {
         "steps": [
@@ -716,7 +797,8 @@
         "question": "Apa yang perlu ditanya sebelum membawa kumpulan?",
         "answer": "Beritahu KDCA saiz kumpulan dan tanya aktiviti berpandu dalam slot pilihan.",
         "hoursAdvice": "Ikut sesi yang dipersetujui dengan KDCA untuk aktiviti dan demonstrasi berpandu.",
-        "feesAdvice": "Akses kawasan dan program berpandu diatur secara berasingan. Tempah aktiviti yang diperlukan."
+        "feesAdvice": "Akses kawasan dan program berpandu diatur secara berasingan. Tempah aktiviti yang diperlukan.",
+        "prepare": "Maklumkan saiz kumpulan kepada persatuan ketika menempah. Mulakan dengan satu program berpandu supaya sempat bertanya tentang seni bina."
       },
       "zh": {
         "steps": [
@@ -727,9 +809,11 @@
         "question": "团队到访前要确认什么？",
         "answer": "提前告诉协会人数，问清选定时段包含哪些导览和演示活动。",
         "hoursAdvice": "导览和演示按与 KDCA 约好的场次参加。",
-        "feesAdvice": "参观场地与参加活动分别安排，按需求预约导览或演示。"
+        "feesAdvice": "参观场地与参加活动分别安排，按需求预约导览或演示。",
+        "prepare": "预约时告诉协会同行人数。优先约一场完整导览，留时间问清传统民居的构造与用途。"
       }
-    }
+    },
+    "nextStop": "monsopiad-heritage-village"
   },
   "st-michaels-church": {
     "minutes": "25–45",
@@ -741,7 +825,8 @@
           "Visit the gallery only with an appointment"
         ],
         "question": "Is the approach flat?",
-        "answer": "The church sits above the village. Use the signed uphill approach and allow time for the incline."
+        "answer": "The church sits above the village. Use the signed uphill approach and allow time for the incline.",
+        "prepare": "Cover shoulders and knees for the church interior. Book the gallery in advance and allow extra time for the uphill approach from the village."
       },
       "ms": {
         "steps": [
@@ -750,7 +835,8 @@
           "Masuk galeri hanya dengan janji temu"
         ],
         "question": "Adakah laluan masuk rata?",
-        "answer": "Gereja terletak di atas kampung. Ikut laluan mendaki bertanda dan peruntukkan masa untuk cerun."
+        "answer": "Gereja terletak di atas kampung. Ikut laluan mendaki bertanda dan peruntukkan masa untuk cerun.",
+        "prepare": "Tutup bahu dan lutut untuk masuk gereja. Tempah galeri lebih awal dan beri masa tambahan untuk laluan mendaki dari kampung."
       },
       "zh": {
         "steps": [
@@ -759,9 +845,11 @@
           "有预约再参观展馆"
         ],
         "question": "入口道路平坦吗？",
-        "answer": "教堂位于村落上方。沿标示入口上坡，行程中给这段坡道多留一点时间。"
+        "answer": "教堂位于村落上方。沿标示入口上坡，行程中给这段坡道多留一点时间。",
+        "prepare": "入内穿遮住肩和膝盖的衣服。想看展馆要预约，从村里走上坡也要多留一点时间。"
       }
-    }
+    },
+    "nextStop": "pogunon-community-museum"
   },
   "pogunon-community-museum": {
     "minutes": "30–60",
@@ -773,7 +861,8 @@
           "Finish at the burial and ceramic displays"
         ],
         "question": "Where should a driver leave the main road?",
-        "answer": "Use the Kampung Pogunon turnoff from the Penampang–Tambunan road, then follow the museum signs."
+        "answer": "Use the Kampung Pogunon turnoff from the Penampang–Tambunan road, then follow the museum signs.",
+        "prepare": "Locate the museum sign before asking your driver to leave. Keep voices low at the burial displays and follow the photography policy."
       },
       "ms": {
         "steps": [
@@ -782,7 +871,8 @@
           "Akhiri di pameran pengebumian dan seramik"
         ],
         "question": "Di mana pemandu patut meninggalkan jalan utama?",
-        "answer": "Ambil simpang Kampung Pogunon dari jalan Penampang–Tambunan dan ikut tanda muzium."
+        "answer": "Ambil simpang Kampung Pogunon dari jalan Penampang–Tambunan dan ikut tanda muzium.",
+        "prepare": "Cari papan tanda muzium sebelum melepaskan pemandu. Rendahkan suara di pameran pengebumian dan ikut peraturan fotografi."
       },
       "zh": {
         "steps": [
@@ -791,9 +881,11 @@
           "最后看葬瓮与陶瓷展陈"
         ],
         "question": "从主路哪里转进博物馆？",
-        "answer": "走兵南邦至担布南公路，在 Kampung Pogunon 路口转入村道，再跟博物馆指示走。"
+        "answer": "走兵南邦至担布南公路，在 Kampung Pogunon 路口转入村道，再跟博物馆指示走。",
+        "prepare": "看见博物馆标牌再让司机离开。墓葬展区放轻声音，拍摄前遵守现场规定。"
       }
-    }
+    },
+    "nextStop": "st-michaels-church"
   },
   "tagal-tinopikon-park": {
     "minutes": "90–150",
@@ -807,7 +899,8 @@
         "question": "Can I visit without going into the water?",
         "answer": "Yes. Watch fish from the bank and ask the hosts which dry sections of the route are included.",
         "hoursAdvice": "Meet the village hosts at the agreed time before following the river route.",
-        "feesAdvice": "Choose the hosted river or waterfall activities when arranging your visit."
+        "feesAdvice": "Choose the hosted river or waterfall activities when arranging your visit.",
+        "prepare": "Have the host explain the Tagal rules before following the river. Bring a change of clothes for any booked water activity."
       },
       "ms": {
         "steps": [
@@ -818,7 +911,8 @@
         "question": "Bolehkah melawat tanpa masuk air?",
         "answer": "Boleh. Lihat ikan dari tebing dan tanya hos bahagian kering yang termasuk dalam laluan.",
         "hoursAdvice": "Temui hos kampung pada waktu dipersetujui sebelum mengikuti laluan sungai.",
-        "feesAdvice": "Pilih aktiviti sungai atau air terjun bersama hos ketika membuat tempahan."
+        "feesAdvice": "Pilih aktiviti sungai atau air terjun bersama hos ketika membuat tempahan.",
+        "prepare": "Minta hos menerangkan peraturan tagal sebelum menyusuri sungai. Bawa pakaian ganti untuk aktiviti air yang ditempah."
       },
       "zh": {
         "steps": [
@@ -829,9 +923,11 @@
         "question": "不下水也能参观吗？",
         "answer": "可以从岸上看鱼，再问接待人员线路有哪些可以全程在陆上完成的路段。",
         "hoursAdvice": "按约定时间先找村里接待人员，再前往河边路线。",
-        "feesAdvice": "预约时选定河边或瀑布体验，按接待人员安排参加。"
+        "feesAdvice": "预约时选定河边或瀑布体验，按接待人员安排参加。",
+        "prepare": "去河边前先请接待人员说明 Tagal 规定。有预约涉水项目就带一套替换衣物。"
       }
-    }
+    },
+    "nextStop": "tolungan-riverside"
   },
   "tolungan-riverside": {
     "minutes": "60–120",
@@ -845,7 +941,8 @@
         "question": "Can I bring my own fish feed?",
         "answer": "Use the food authorised by the site and follow the local Tagal rules at the river.",
         "hoursAdvice": "Plan a daylight visit and speak with the local team before river activities.",
-        "feesAdvice": "Ask the site about entry and shelter charges for your group."
+        "feesAdvice": "Ask the site about entry and shelter charges for your group.",
+        "prepare": "Make the confluence your first viewpoint, then pick a shelter for a break. After rain, keep riverside activities to the locations opened by the hosts."
       },
       "ms": {
         "steps": [
@@ -856,7 +953,8 @@
         "question": "Bolehkah membawa makanan ikan sendiri?",
         "answer": "Gunakan makanan yang dibenarkan tapak dan patuhi peraturan tagal di sungai.",
         "hoursAdvice": "Rancang lawatan pada waktu siang dan hubungi pasukan tempatan sebelum aktiviti sungai.",
-        "feesAdvice": "Tanya pengelola tentang bayaran masuk dan pondok untuk kumpulan anda."
+        "feesAdvice": "Tanya pengelola tentang bayaran masuk dan pondok untuk kumpulan anda.",
+        "prepare": "Jadikan pertemuan sungai sudut tinjau pertama dan pilih pondok untuk berehat. Selepas hujan, gunakan lokasi tepi sungai yang dibuka oleh hos."
       },
       "zh": {
         "steps": [
@@ -867,9 +965,11 @@
         "question": "可以自带鱼饲料吗？",
         "answer": "遵循当地 Tagal 规定，只用园方许可的鱼食。",
         "hoursAdvice": "在白天安排河边停留，参加河道活动前先找现场接待。",
-        "feesAdvice": "入园与凉亭费用按团队人数向园方查询。"
+        "feesAdvice": "入园与凉亭费用按团队人数向园方查询。",
+        "prepare": "先看两河交汇，再到凉亭休息。雨后把河边活动安排在园方开放的区域。"
       }
-    }
+    },
+    "nextStop": "tagal-tinopikon-park"
   },
   "kamagi-riverside-retreat-recreation": {
     "minutes": "90–180",
@@ -881,7 +981,8 @@
           "Add the orchard walk with the hosts"
         ],
         "question": "Can I turn a day visit into an overnight stay?",
-        "answer": "Ask the retreat about overnight facilities before leaving town. Day-use shelters and overnight arrangements are booked separately."
+        "answer": "Ask the retreat about overnight facilities before leaving town. Day-use shelters and overnight arrangements are booked separately.",
+        "prepare": "Reserve a day-use shelter for a group. Pack out your rubbish and use a staffed route when adding the orchard or riverside walk."
       },
       "ms": {
         "steps": [
@@ -890,7 +991,8 @@
           "Tambah lawatan dusun bersama hos"
         ],
         "question": "Bolehkah lawatan siang ditukar kepada bermalam?",
-        "answer": "Tanya pusat tentang kemudahan bermalam sebelum bertolak. Pondok harian dan penginapan ditempah secara berasingan."
+        "answer": "Tanya pusat tentang kemudahan bermalam sebelum bertolak. Pondok harian dan penginapan ditempah secara berasingan.",
+        "prepare": "Tempah pondok kegunaan siang untuk kumpulan. Bawa keluar sampah dan ikut laluan bersama petugas untuk lawatan dusun atau sungai."
       },
       "zh": {
         "steps": [
@@ -899,9 +1001,11 @@
           "再随接待人员去果园"
         ],
         "question": "日间游能临时改成过夜吗？",
-        "answer": "出城前先问园方过夜安排。日用凉亭与住宿需要分别确认。"
+        "answer": "出城前先问园方过夜安排。日用凉亭与住宿需要分别确认。",
+        "prepare": "团体先预订日用凉亭。野餐垃圾带走，想逛果园或加走河边步道就按现场人员指引。"
       }
-    }
+    },
+    "nextStop": "tolungan-riverside"
   },
   "rumah-terbalik-3d-wonders-museum": {
     "minutes": "60–100",
@@ -913,7 +1017,8 @@
           "Use your ticket to plan the adjacent 3D exhibits"
         ],
         "question": "What should I see before entering the house?",
-        "answer": "Look at the inverted roof and the car from the forecourt. Then compare the outside with the furnishings inside."
+        "answer": "Look at the inverted roof and the car from the forecourt. Then compare the outside with the furnishings inside.",
+        "prepare": "See the inverted house first, then match your remaining time to the 3D museum or train ride ticket. Save the Tamparuli bridge for a separate stop in town."
       },
       "ms": {
         "steps": [
@@ -922,7 +1027,8 @@
           "Gunakan butiran tiket untuk merancang pameran 3D di sebelah"
         ],
         "question": "Apa yang patut dilihat sebelum masuk rumah?",
-        "answer": "Lihat bumbung dan kereta terbalik dari laman. Kemudian bandingkan bahagian luar dengan perabot di dalam."
+        "answer": "Lihat bumbung dan kereta terbalik dari laman. Kemudian bandingkan bahagian luar dengan perabot di dalam.",
+        "prepare": "Lihat rumah terbalik dahulu, kemudian pilih muzium 3D atau kereta api mengikut baki masa dan tiket. Singgah di jambatan Tamparuli secara berasingan di pekan."
       },
       "zh": {
         "steps": [
@@ -931,9 +1037,11 @@
           "按票种安排邻近的 3D 展馆"
         ],
         "question": "进屋前有哪些细节值得先看？",
-        "answer": "从前场看翻转的屋顶和倒挂汽车，进屋后再比较室内陈设。"
+        "answer": "从前场看翻转的屋顶和倒挂汽车，进屋后再比较室内陈设。",
+        "prepare": "先看倒立屋，再按剩余时间和票种选 3D 展馆或小火车。担波罗里吊桥另作为镇区一站。"
       }
-    }
+    },
+    "nextStop": "tamparuli-bridge"
   },
   "tamparuli-bridge": {
     "minutes": "20–40",
@@ -946,7 +1054,8 @@
         ],
         "question": "Where can I safely stop for photos?",
         "answer": "Use the bridgeheads. Keep the deck clear while residents are crossing.",
-        "hoursAdvice": "Cross in daylight for clear views of the deck and both approaches. Follow the bridgehead signs after heavy rain."
+        "hoursAdvice": "Cross in daylight for clear views of the deck and both approaches. Follow the bridgehead signs after heavy rain.",
+        "prepare": "Walk from the town-side bridgehead. Keep the narrow deck clear and save longer photo stops for the riverbank."
       },
       "ms": {
         "steps": [
@@ -956,7 +1065,8 @@
         ],
         "question": "Di mana selamat berhenti untuk bergambar?",
         "answer": "Gunakan kepala jambatan dan beri laluan kepada penduduk di atas dek.",
-        "hoursAdvice": "Melintas pada waktu siang untuk melihat dek dan kedua-dua laluan masuk. Ikut tanda di kepala jambatan selepas hujan lebat."
+        "hoursAdvice": "Melintas pada waktu siang untuk melihat dek dan kedua-dua laluan masuk. Ikut tanda di kepala jambatan selepas hujan lebat.",
+        "prepare": "Berjalan dari kepala jambatan sebelah pekan. Beri laluan di dek sempit dan berhenti lebih lama untuk bergambar di tebing."
       },
       "zh": {
         "steps": [
@@ -966,9 +1076,11 @@
         ],
         "question": "在哪里停下来拍照比较合适？",
         "answer": "在两端桥头停留拍照，过桥时把通道留给其他行人。",
-        "hoursAdvice": "白天过桥，便于看清桥面和两端入口。大雨过后按桥头告示通行。"
+        "hoursAdvice": "白天过桥，便于看清桥面和两端入口。大雨过后按桥头告示通行。",
+        "prepare": "从镇区桥头上桥。桥面窄，长时间拍照就在河岸停留。"
       }
-    }
+    },
+    "nextStop": "rumah-terbalik-3d-wonders-museum"
   },
   "rasa-ria-reserve": {
     "minutes": "90–150",
@@ -982,7 +1094,8 @@
         "question": "What footwear should I bring?",
         "answer": "Wear shoes suited to forest trails and ask the reserve about terrain when booking your programme.",
         "hoursAdvice": "Each ranger-led activity has its own departure time. Select a session before travelling to Pantai Dalit.",
-        "feesAdvice": "Use the reserve’s activity list for package prices and day-visitor booking."
+        "feesAdvice": "Use the reserve’s activity list for package prices and day-visitor booking.",
+        "prepare": "Book a ranger-led session and get the reserve check-in point before leaving for Pantai Dalit. Use shoes with grip for forest trails."
       },
       "ms": {
         "steps": [
@@ -993,7 +1106,8 @@
         "question": "Kasut apa yang sesuai?",
         "answer": "Pakai kasut denai hutan dan tanya keadaan permukaan semasa menempah program.",
         "hoursAdvice": "Setiap aktiviti bersama renjer mempunyai waktu berlepas sendiri. Pilih sesi sebelum pergi ke Pantai Dalit.",
-        "feesAdvice": "Rujuk senarai aktiviti untuk harga pakej dan tempahan pelawat harian."
+        "feesAdvice": "Rujuk senarai aktiviti untuk harga pakej dan tempahan pelawat harian.",
+        "prepare": "Tempah sesi bersama renjer dan dapatkan tempat daftar masuk sebelum ke Pantai Dalit. Pakai kasut bercengkaman untuk denai hutan."
       },
       "zh": {
         "steps": [
@@ -1004,9 +1118,11 @@
         "question": "要穿哪类鞋？",
         "answer": "穿适合林道的鞋，订活动时同时问清当日路线地面状况。",
         "hoursAdvice": "护林员带领的项目各有集合时间，去 Pantai Dalit 前先选场次。",
-        "feesAdvice": "套餐价格和非住店游客的预约方式见保护区活动页。"
+        "feesAdvice": "套餐价格和非住店游客的预约方式见保护区活动页。",
+        "prepare": "去 Pantai Dalit 前先订护林员导览并保存报到点。走森林步道要穿抓地力好的鞋。"
       }
-    }
+    },
+    "nextStop": "tamparuli-bridge"
   },
   "murug-turug-waterfalls": {
     "minutes": "120–240",
@@ -1020,7 +1136,8 @@
         "question": "Can the group change to a shorter route?",
         "answer": "Discuss the change with the guide at the briefing. Choose the route before entering the forest.",
         "hoursAdvice": "Meet the guide for the booked briefing before entering the forest.",
-        "feesAdvice": "Book a route package with the local committee and choose the trail length at the briefing."
+        "feesAdvice": "Book a route package with the local committee and choose the trail length at the briefing.",
+        "prepare": "Choose the route length at the guide briefing. Bring water and shoes that grip on wet ground, and leave more time for the forest return than a town walk."
       },
       "ms": {
         "steps": [
@@ -1031,7 +1148,8 @@
         "question": "Bolehkah kumpulan menukar ke laluan pendek?",
         "answer": "Bincang dengan pemandu semasa taklimat. Tentukan laluan sebelum masuk hutan.",
         "hoursAdvice": "Temui pemandu pada taklimat yang ditempah sebelum memasuki hutan.",
-        "feesAdvice": "Tempah pakej dengan jawatankuasa tempatan dan pilih jarak denai semasa taklimat."
+        "feesAdvice": "Tempah pakej dengan jawatankuasa tempatan dan pilih jarak denai semasa taklimat.",
+        "prepare": "Pilih jarak laluan semasa taklimat. Bawa air dan kasut bercengkaman di tanah basah, serta beri lebih masa untuk pulang dari hutan."
       },
       "zh": {
         "steps": [
@@ -1042,9 +1160,11 @@
         "question": "团队能临时换成较短路线吗？",
         "answer": "在出发简报时向导游提出，进林前就把线路定下来。",
         "hoursAdvice": "进林前按预约时间与导游会合并听简报。",
-        "feesAdvice": "向当地管理委员会预约路线套餐，在简报时确定徒步长度。"
+        "feesAdvice": "向当地管理委员会预约路线套餐，在简报时确定徒步长度。",
+        "prepare": "听完导游简报再选路线长度。带饮水和能踩湿地的防滑鞋，森林返程比镇区散步多留时间。"
       }
-    }
+    },
+    "nextStop": "tamparuli-bridge"
   },
   "mara-kara-hill": {
     "minutes": "90–180",
@@ -1058,7 +1178,8 @@
         "question": "When should I book the return ride?",
         "answer": "Agree on the pickup after selecting your route. Allow for a slower pace on steep sections.",
         "hoursAdvice": "Begin after meeting the operator at the village visitor centre.",
-        "feesAdvice": "Ask for the route package and transport arrangements when booking."
+        "feesAdvice": "Ask for the route package and transport arrangements when booking.",
+        "prepare": "Ask about gradient and stream crossings before choosing the route. Agree on a turnaround and pickup time with the whole group."
       },
       "ms": {
         "steps": [
@@ -1069,7 +1190,8 @@
         "question": "Bila patut menempah kenderaan pulang?",
         "answer": "Sepakati waktu jemput selepas memilih laluan. Peruntukkan masa tambahan untuk cerun curam.",
         "hoursAdvice": "Mulakan selepas bertemu pengendali di pusat pelawat kampung.",
-        "feesAdvice": "Tanya pakej laluan dan urusan pengangkutan ketika membuat tempahan."
+        "feesAdvice": "Tanya pakej laluan dan urusan pengangkutan ketika membuat tempahan.",
+        "prepare": "Tanya tentang kecerunan dan lintasan sungai sebelum memilih laluan. Sepakati masa berpatah balik dan jemputan dengan seluruh kumpulan."
       },
       "zh": {
         "steps": [
@@ -1080,9 +1202,11 @@
         "question": "什么时候约返程车？",
         "answer": "选定路线后再约上车时间，给陡坡和体力较弱的同伴多留一些余量。",
         "hoursAdvice": "先在村里游客中心与运营方会合，再按约定线路出发。",
-        "feesAdvice": "预约时一起确认徒步套餐及往返接送。"
+        "feesAdvice": "预约时一起确认徒步套餐及往返接送。",
+        "prepare": "选线前问清坡度和渡溪情况。全队先约好折返点时间与回程上车时间。"
       }
-    }
+    },
+    "nextStop": "tamparuli-bridge"
   },
   "atkinson-clock-tower": {
     "minutes": "20–45",
@@ -1094,7 +1218,8 @@
           "Read trail signs before continuing uphill"
         ],
         "question": "Can I make this a short stop after the market?",
-        "answer": "Yes. Walk from Jalan Gaya to the square, view the tower from below and treat the Signal Hill trail as a separate extension."
+        "answer": "Yes. Walk from Jalan Gaya to the square, view the tower from below and treat the Signal Hill trail as a separate extension.",
+        "prepare": "Start from Lorong Dewan on foot and separate the clock tower stop from the ticketed Signal Hill trail. Bring water and grippy shoes if continuing uphill."
       },
       "ms": {
         "steps": [
@@ -1103,7 +1228,8 @@
           "Baca tanda denai sebelum meneruskan pendakian"
         ],
         "question": "Sesuai untuk singgah sekejap selepas pasar?",
-        "answer": "Ya. Berjalan dari Jalan Gaya ke dataran, lihat menara dari bawah dan jadikan denai Bukit Bendera sambungan berasingan."
+        "answer": "Ya. Berjalan dari Jalan Gaya ke dataran, lihat menara dari bawah dan jadikan denai Bukit Bendera sambungan berasingan.",
+        "prepare": "Mulakan berjalan dari Lorong Dewan dan asingkan persinggahan menara daripada denai Bukit Bendera bertiket. Bawa air dan kasut bercengkaman jika terus mendaki."
       },
       "zh": {
         "steps": [
@@ -1112,8 +1238,10 @@
           "阅读步道告示再决定是否上坡"
         ],
         "question": "逛完市集能顺路短暂停留吗？",
-        "answer": "可以。从加雅街步行到广场看钟楼，把继续爬信号山另排成延伸路线。"
+        "answer": "可以。从加雅街步行到广场看钟楼，把继续爬信号山另排成延伸路线。",
+        "prepare": "步行从 Lorong Dewan 一侧上来，把看钟楼和购买信号山步道票分开安排。继续爬坡要带水、穿防滑鞋。"
       }
-    }
+    },
+    "nextStop": "kk-esplanade"
   }
 }

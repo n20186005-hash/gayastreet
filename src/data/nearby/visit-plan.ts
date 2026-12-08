@@ -3,8 +3,10 @@ import type { NearbyLocale } from './labels';
 
 interface VisitPlan {
   minutes: string;
+  nextStop: string;
   copy: Record<NearbyLocale, {
     steps: string[];
+    prepare: string;
     question: string;
     answer: string;
     hoursAdvice?: string;
@@ -16,6 +18,10 @@ export const visitPlans: Record<string, VisitPlan> = plans;
 
 export const planningLabels = {
   en: {
+    prepareQuestion: 'What should I plan before going?',
+    nextStop: 'Combine this visit with',
+    moreGuides: 'Nearby attraction guides',
+    snapshotMonth: 'Source snapshot',
     sourceDate: 'Source read',
     explore: 'Explore',
     advice: 'Plan your visit',
@@ -33,6 +39,10 @@ export const planningLabels = {
     ticketLink: 'Admission and bookings',
   },
   ms: {
+    prepareQuestion: 'Apakah yang perlu dirancang sebelum pergi?',
+    nextStop: 'Gabungkan lawatan ini dengan',
+    moreGuides: 'Panduan tarikan berdekatan',
+    snapshotMonth: 'Tarikh data sumber',
     sourceDate: 'Sumber dibaca',
     explore: 'Terokai',
     advice: 'Rancang lawatan',
@@ -50,6 +60,10 @@ export const planningLabels = {
     ticketLink: 'Kemasukan dan tempahan',
   },
   zh: {
+    prepareQuestion: '到访前要怎么安排？',
+    nextStop: '顺游建议',
+    moreGuides: '更多周边专页',
+    snapshotMonth: '数据所属月份',
     sourceDate: '来源读取日期',
     explore: '探索',
     advice: '游览建议',

@@ -43,19 +43,19 @@ export const visitorFacts: Partial<Record<string, Record<NearbyLocale, Facts>>> 
     zh: { hours: '周二至周日开放，展馆须预约。参观请安排在堂区礼拜时段之外。' },
   },
   'kota-kinabalu-wetlands': {
-    en: { hours: 'Tuesday–Sunday 08:00–18:00. Closed Monday.' },
-    ms: { hours: 'Selasa–Ahad 08:00–18:00. Tutup pada Isnin.' },
-    zh: { hours: '周二至周日 08:00–18:00，周一关闭。' },
+    en: { hours: 'Tuesday–Sunday 08:00–18:00. Closed Monday.', fees: 'Malaysian adult RM10, student or child RM5. International adult RM20, student or child RM15. Children under 6 enter free.' },
+    ms: { hours: 'Selasa–Ahad 08:00–18:00. Tutup pada Isnin.', fees: 'Dewasa warganegara RM10, pelajar atau kanak-kanak RM5. Dewasa antarabangsa RM20, pelajar atau kanak-kanak RM15. Umur bawah 6 tahun percuma.' },
+    zh: { hours: '周二至周日 08:00–18:00，周一关闭。', fees: '马来西亚公民成人 RM10、学生或儿童 RM5。国际游客成人 RM20、学生或儿童 RM15。6 岁以下免费。' },
   },
   'aquascape-center-kk': {
-    en: { hours: 'Tuesday–Sunday 09:00–17:00. Closed Monday.' },
-    ms: { hours: 'Selasa–Ahad 09:00–17:00. Tutup pada Isnin.' },
-    zh: { hours: '周二至周日 09:00–17:00，周一关闭。' },
+    en: { hours: 'Tuesday–Sunday 09:00–17:00. Closed Monday. Fish-feeding show at 15:00.', fees: 'Swimming with fish is a separate RM120 activity for ages 12 and up. Book at least two days ahead.' },
+    ms: { hours: 'Selasa–Ahad 09:00–17:00. Tutup pada Isnin. Pertunjukan memberi makan ikan pada 15:00.', fees: 'Berenang dengan ikan dikenakan RM120 untuk umur 12 tahun ke atas. Tempah sekurang-kurangnya dua hari lebih awal.' },
+    zh: { hours: '周二至周日 09:00–17:00，周一关闭。15:00 有喂鱼展示。', fees: '与鱼同游单独收费，每人 RM120，限 12 岁及以上，并须至少提前两天预约。' },
   },
   'lok-kawi-wildlife-park': {
-    en: { fees: 'Malaysian adults RM10 and children RM5. International adults RM20 and children RM10.' },
-    ms: { fees: 'Dewasa warganegara RM10 dan kanak-kanak RM5. Dewasa antarabangsa RM20 dan kanak-kanak RM10.' },
-    zh: { fees: '马来西亚公民成人 RM10、儿童 RM5。国际游客成人 RM20、儿童 RM10。' },
+    en: { fees: 'Malaysian adults RM10 and children RM5. International adults RM20 and children RM10. Buy at the gate and bring cash.' },
+    ms: { fees: 'Dewasa warganegara RM10 dan kanak-kanak RM5. Dewasa antarabangsa RM20 dan kanak-kanak RM10. Beli di pintu masuk dan bawa wang tunai.' },
+    zh: { fees: '马来西亚公民成人 RM10、儿童 RM5。国际游客成人 RM20、儿童 RM10。到入口现场购票，请携带现金。' },
   },
   'city-mosque': {
     en: { hours: 'Saturday–Thursday 08:00–12:00, 14:00–15:30 and 16:00–17:00. Closed to sightseeing on Friday.', fees: 'RM5 per visitor, according to Sabah Tourism Board.' },
@@ -97,4 +97,8 @@ export const visitorFactSources: Partial<Record<string, string>> = {
   'rumah-terbalik-3d-wonders-museum': 'https://rumahterbalik.com/contact-us/',
   'rasa-ria-reserve': 'https://www.rasariareserve.com/activities.aspx',
   'pogunon-community-museum': 'https://museum.sabah.gov.my/exhibition/71',
+};
+
+export const visitorFeeSources: Partial<Record<string, string>> = {
+  'kota-kinabalu-wetlands': 'https://www.kklovesyou.com/en/things-to-do/weekly/kk-wetland-free-guided-tour',
 };
